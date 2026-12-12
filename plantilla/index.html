@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{NOMBRE}} — {{LEMA}}</title>
+<meta name="description" content="{{LEMA}}. Noticias de economía mundial en español e inglés, actualizadas automáticamente.">
+<meta property="og:title" content="{{NOMBRE}}">
+<meta property="og:description" content="{{LEMA}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{URL}}">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{{NOMBRE}}" href="feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="barra contenedor">
+    <span>{{FECHA_LARGA}}</span>
+    <span class="estado"><i class="pulso"></i>Actualizado <time id="actualizado" datetime="{{ACTUALIZADO_ISO}}">{{ACTUALIZADO}}</time> · {{N_FUENTES}} fuentes · {{TOTAL}} noticias</span>
+    <a href="feed.xml" class="rss">RSS</a>
+  </div>
+  <div class="cabecera-titulo contenedor">
+    <h1><a href="./">{{NOMBRE}}</a></h1>
+    <p class="lema">{{LEMA}}</p>
+  </div>
+</header>
+
+<nav class="filtros" aria-label="Filtros">
+  <div class="contenedor filtros-fila">
+    <div class="chips" role="group" aria-label="Temas">
+      <button class="chip activo" data-tema="">Todo</button>{{CHIPS}}
+    </div>
+    <div class="controles">
+      <div class="idiomas" role="group" aria-label="Idioma">
+        <button data-idioma="" class="activo">Todos</button><button data-idioma="es">ES</button><button data-idioma="en">EN</button>
+      </div>
+      <input id="buscar" type="search" placeholder="Buscar: Fed, petróleo, Colombia…" aria-label="Buscar noticias">
+    </div>
+  </div>
+</nav>
+
+<main class="contenedor">
+  <section id="portada" class="portada" aria-label="Destacadas">
+    {{DESTACADO}}
+  </section>
+
+  <div class="cuerpo">
+    <section aria-labelledby="titulo-lista">
+      <div class="seccion-cabecera">
+        <h2 id="titulo-lista">Últimas noticias</h2>
+        <span id="contador"></span>
+      </div>
+      <div id="lista" class="lista">
+{{LISTA}}
+      </div>
+      <p id="vacio" class="vacio" hidden>No hay noticias con esos filtros.</p>
+      <button id="mas" class="mas" hidden>Ver más noticias</button>
+    </section>
+
+    <aside class="lateral">
+      <div class="caja">
+        <h4>Fuentes</h4>
+        <ul class="fuentes">{{FUENTES}}</ul>
+      </div>
+      <div class="caja">
+        <h4>Suscríbete</h4>
+        <p>Recibe estas noticias en tu lector favorito con nuestro <a href="feed.xml">canal RSS</a>.</p>
+      </div>
+      <div class="caja nota-legal">
+        <h4>Cómo funciona</h4>
+        <p>Esta página se actualiza sola cada hora. Un robot recoge los titulares de medios económicos de referencia, los clasifica por tema y enlaza siempre a la noticia original.</p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="pie-pagina">
+  <div class="contenedor">
+    <span>© {{ANIO}} {{NOMBRE}}</span>
+    <span>Titulares y extractos pertenecen a sus respectivos medios.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
