@@ -1,0 +1,16 @@
+[
+  {"nombre": "La República", "url": "https://www.larepublica.co/rss/economia", "idioma": "es", "region": "Colombia"},
+  {"nombre": "Portafolio", "url": "https://www.portafolio.co/rss/economia.xml", "idioma": "es", "region": "Colombia"},
+  {"nombre": "BBC Mundo", "url": "https://feeds.bbci.co.uk/mundo/temas/economia/rss.xml", "idioma": "es", "region": "Global"},
+  {"nombre": "El País Economía", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada", "idioma": "es", "region": "España"},
+  {"nombre": "Cinco Días", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada", "idioma": "es", "region": "España"},
+  {"nombre": "Expansión", "url": "https://e00-expansion.uecdn.es/rss/economia.xml", "idioma": "es", "region": "España"},
+  {"nombre": "El Economista", "url": "https://www.eleconomista.es/rss/rss-economia.php", "idioma": "es", "region": "España"},
+  {"nombre": "BBC Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "idioma": "en", "region": "Global"},
+  {"nombre": "CNBC Economy", "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html", "idioma": "en", "region": "EE. UU."},
+  {"nombre": "CNBC World", "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html", "idioma": "en", "region": "Global"},
+  {"nombre": "The Guardian", "url": "https://www.theguardian.com/business/economics/rss", "idioma": "en", "region": "Global"},
+  {"nombre": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories", "idioma": "en", "region": "EE. UU."},
+  {"nombre": "Financial Times", "url": "https://www.ft.com/world-economy?format=rss", "idioma": "en", "region": "Global"},
+  {"nombre": "New York Times", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml", "idioma": "en", "region": "EE. UU."}
+]

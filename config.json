@@ -1,0 +1,21 @@
+{
+  "nombre_sitio": "Pulso Económico",
+  "lema": "Economía mundial, actualizada cada hora",
+  "url_sitio": "https://bur1995-cpu.github.io/Econom-a-Nomada/",
+  "zona_horaria": "America/Bogota",
+  "dias_archivo": 14,
+  "max_en_pagina": 400,
+  "max_por_fuente": 40,
+  "longitud_resumen": 230,
+  "temas": {
+    "Mercados": ["bolsa", "bolsas", "wall street", "s&p", "s&p 500", "nasdaq", "dow jones", "ibex", "acciones", "bonos", "stocks", "stock market", "shares", "equities", "bond", "bonds", "treasury", "treasuries", "yields", "rendimiento", "inversores", "investors", "nikkei", "ftse", "dax"],
+    "Bancos centrales": ["reserva federal", "fed", "bce", "ecb", "banco central", "central bank", "tasas de interes", "tipos de interes", "interest rate", "interest rates", "rate cut", "rate hike", "powell", "lagarde", "banxico", "banco de la republica", "bank of england", "bank of japan", "politica monetaria", "monetary policy"],
+    "Inflación y empleo": ["inflacion", "inflation", "ipc", "cpi", "precios al consumidor", "consumer prices", "desempleo", "unemployment", "empleo", "jobs", "payrolls", "salario", "salarios", "wages", "paro", "mercado laboral", "labor market", "labour market"],
+    "Comercio": ["arancel", "aranceles", "tariff", "tariffs", "comercio exterior", "trade war", "trade deal", "exportaciones", "importaciones", "exports", "imports", "omc", "wto", "cadena de suministro", "supply chain"],
+    "Energía y materias primas": ["petroleo", "oil", "crudo", "brent", "wti", "opep", "opec", "gas natural", "natural gas", "oro", "gold", "cobre", "copper", "materias primas", "commodities", "cafe", "coffee", "litio", "lithium", "energia", "energy"],
+    "Divisas y cripto": ["dolar", "dollar", "euro", "yen", "yuan", "divisa", "divisas", "tipo de cambio", "tasa de cambio", "currency", "currencies", "forex", "bitcoin", "cripto", "criptomonedas", "crypto", "stablecoin"],
+    "América Latina": ["colombia", "mexico", "brasil", "brazil", "argentina", "chile", "peru", "venezuela", "ecuador", "latinoamerica", "america latina", "latin america", "latam", "bogota", "petro", "milei", "lula", "sheinbaum"],
+    "Empresas": ["resultados trimestrales", "beneficios", "ganancias", "earnings", "profit", "fusion", "adquisicion", "merger", "acquisition", "ipo", "salida a bolsa", "despidos", "layoffs", "ceo"],
+    "Fiscal y deuda": ["presupuesto", "budget", "deficit", "deuda publica", "public debt", "impuesto", "impuestos", "tax", "taxes", "reforma tributaria", "fmi", "imf", "banco mundial", "world bank", "pib", "gdp", "recesion", "recession", "crecimiento economico", "economic growth"]
+  }
+}
