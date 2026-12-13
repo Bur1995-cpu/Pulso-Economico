@@ -1,5 +1,71 @@
 [
 {
+"titulo": "\"Mis expectativas al frente de Fedegán son la apertura del mercado de Estados Unidos\"",
+"enlace": "https://www.larepublica.co/economia/entrevista-augusto-beltran-presidente-de-fedegan-4545958",
+"resumen": "Augusto Beltrán, presidente de Fedegán, explicó los retos que asumirá en la presidencia del gremio para los próximos años, entre ellos, el fortalecimiento de las exportaciones",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-13T18:41:50+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Andi propuso subir los aportes a salud y no los del Sena y el Icbf para no frenar el empleo formal",
+"enlace": "https://www.larepublica.co/economia/andi-propuso-subir-los-aportes-a-salud-y-no-los-del-sena-y-el-icbf-para-no-frenar-el-empleo-formal-4545941",
+"resumen": "Luz Stella Murgas advirtió que el alza de parafiscales que trae la Ley de Rescate elevaría 20,8% los costos de nómina de las compañías",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-13T18:20:11+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "National leaders head to Miami",
+"enlace": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
+"resumen": "G20 summit kicks off in Florida, Lutnick to be grilled on Nvidia, inflation stations",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T18:15:08+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Las exportaciones del agro a Estados Unidos podrían crecer US$2.300 millones al año",
+"enlace": "https://www.larepublica.co/economia/las-exportaciones-del-agro-a-estados-unidos-podrian-crecer-us-2-300-millones-al-ano-4545867",
+"resumen": "Colombia apenas aporta 2,6% de las importaciones agroindustriales de la primera economía del mundo, pese a que esa demanda creció 22% entre 2021 y 2025",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-13T18:13:08+00:00",
+"temas": [
+"Comercio",
+"América Latina"
+]
+},
+{
+"titulo": "John McCarthy, el científico estadounidense que hace más de 70 años acuñó el término \"inteligencia artificial\" y predijo la actual revolución de la IA",
+"enlace": "https://www.bbc.com/mundo/articles/cqm2dml7xv2wo?at_medium=RSS&at_campaign=rss",
+"resumen": "McCarthy imaginó máquinas capaces de razonar y aprender; hoy, en plena revolución de la IA, una de sus grandes preguntas sigue sin respuesta: ¿qué significa realmente ser inteligente?",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dd08/live/ee82cbc0-dcfa-11f1-9ef0-4b5930e2f80e.jpg",
+"fecha": "2026-12-13T18:11:56+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Santa Fe vs. Bucaramanga: las cifras económicas detrás de la final del fútbol colombiano",
 "enlace": "https://www.portafolio.co/economia/santa-fe-vs-bucaramanga-las-cifras-economicas-detras-de-la-final-del-futbol-colombiano-508220",
 "resumen": "La final del fútbol colombiano también mueve recursos en transporte, vigilancia y logística.",
