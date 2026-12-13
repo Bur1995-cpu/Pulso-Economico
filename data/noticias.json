@@ -1,5 +1,253 @@
 [
 {
+"titulo": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
+"enlace": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
+"resumen": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a7a/live/8ba5ef80-da2c-11f1-ab60-69d917fc430c.jpg",
+"fecha": "2026-12-13T05:19:41+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
+"enlace": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
+"resumen": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T05:00:17+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Kremlin-backed fintech laundered $10bn using Tether",
+"enlace": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
+"resumen": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T05:00:09+00:00",
+"temas": [
+"Comercio",
+"Divisas y cripto"
+]
+},
+{
+"titulo": "AI boom drives record rise in computer prices",
+"enlace": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
+"resumen": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T05:00:09+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Timur Turlov, un rey financiero que se tambalea sobre los escaques",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-13/timur-turlov-un-rey-financiero-que-se-tambalea-sobre-los-escaques.html",
+"resumen": "La SEC acusa al presidente de la FIDE y fundador de Freedom Holding de vender a clientes acciones que nunca compró y de ocultarlo",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JDFKBHU6P5EDPIBAOGBUTRW4UI.jpg?auth=1da5d1433a30369503b7676ca74542106fe2cb3d75d695771efc6d9c7e779f9b",
+"fecha": "2026-12-13T04:40:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Las claves: ING y CaixaBank no tenían prisa por llegar a un acuerdo por Cetelem",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-13/las-claves-ing-y-caixabank-no-tenian-prisa-por-llegar-a-un-acuerdo-por-cetelem.html",
+"resumen": "El prestamista no está sacando al auge el partido suficiente como para salir de pérdidas",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/OROQVZY3SRKATIYJGK63A3PETM.jpg?auth=6ce5829a8a0ae5239bde3332e4a2f2bcabfeab19fbdba09320bffff62478a403",
+"fecha": "2026-12-13T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Una red de contrapoderes en manos de progresistas embridará al nuevo Gobierno",
+"enlace": "https://elpais.com/economia/2026-12-13/una-red-de-contrapoderes-en-manos-de-progresistas-embridara-al-nuevo-gobierno.html",
+"resumen": "Los distintos órganos fiscalizadores del poder económico han sido nombrados por el Ejecutivo de Sánchez, poniendo a prueba la resistencia de los contrapesos del sistema",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ZYXKLDBQUTPIKKN3UATLXW4OJM.jpg?auth=ce7440ef6fe268e19d40ca78d015200ee1240f48722003316c5db59eb7392e61",
+"fecha": "2026-12-13T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La difícil misión de cambiar los pisos turísticos al alquiler residencial: “Con una casa gano más que mi hermano con dos”",
+"enlace": "https://elpais.com/economia/2026-12-13/la-dificil-mision-de-cambiar-los-pisos-turisticos-al-alquiler-residencial-con-una-casa-gano-mas-que-mi-hermano-con-dos.html",
+"resumen": "Los expertos piden evaluar los riesgos, además de la rentabilidad, al diseñar la respuesta política. Las grandes empresas del sector reclaman más vigilancia",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "",
+"fecha": "2026-12-13T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Miles de aspirantes para 159 plazas de controlador aéreo: “Casi siempre se cobran seis cifras”",
+"enlace": "https://elpais.com/economia/2026-12-13/miles-de-aspirantes-para-159-plazas-de-controlador-aereo-casi-siempre-se-cobran-seis-cifras.html",
+"resumen": "Enaire saca una convocatoria récord en uno de los empleos públicos mejor pagados. Candidatos, trabajadores en activo y formadores explican cómo es el proceso selectivo",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/LKHJ4ALJXRG6DIHKASON5LD44M.jpg?auth=1bc9fcb46b3f1656f7a9a72bd324d604a59907ecfdef915d982bf42540c145b5",
+"fecha": "2026-12-13T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Escuchar al empleado antes de despedirle: una obligación que se queda en papel mojado",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/escuchar-al-empleado-antes-de-despedirle-una-obligacion-que-se-queda-en-papel-mojado.html",
+"resumen": "La audiencia previa aún genera dudas sobre cuánto tiempo dar al trabajador o cómo comunicar los hechos",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/QG2K7ABGIZADTA22GPYA3HWS6U.jpg?auth=fc2fcdddac6acd6ee604a8205d9d6693a5f713454cff3f86c6fa1c26375c6ca8",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "España y Europa: cuarenta años de integración, crecimiento y competitividad",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/espana-y-europa-cuarenta-anos-de-integracion-crecimiento-y-competitividad.html",
+"resumen": "Necesitamos empresas más productivas, con capacidad para ganar escala, innovar e internacionalizarse",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/PVYXUIHBZJFR7NUBB4VPESLJDI.jpg?auth=e42763f46fd58bffcceaba3b8bb3c74af6b517f9b1b5b07c2ff5f2fe384fcbae",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El trilema de descarbonizar, competir e innovar en Europa",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/el-trilema-de-descarbonizar-competir-e-innovar-en-europa.html",
+"resumen": "La pregunta no es si el recorte de emisiones cuesta, sino cómo se diseña la regulación para que la carga sea asumible",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/7MEFZYGZCBHJNKAMLC44M5KNTA.jpg?auth=37d06b8e675a1c8167eb45b9c3c02f24e83c9c120c86e75c71c3960c71024d23",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "No matarán a la gallina de los huevos de oro",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/no-mataran-a-la-gallina-de-los-huevos-de-oro.html",
+"resumen": "El Partido Demócrata ante el dilema de cumplir las promesas de limitar los centros de datos o no",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/AFXKKYNEMVF3NLTI42W4ZY2XRI.JPG?auth=d0b8962530e3c4e25c2d6f0eae419fef342b1473b794f827316e1d433ab64060",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "El modelo exportador español y el reto China 2.0",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/el-modelo-exportador-espanol-y-el-reto-china-20.html",
+"resumen": "La competitividad del sector exterior se enfrenta a la ofensiva asiática y la división europea",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/6RL5EHOAVFK6RKOVIKGS6SNWFE.jpg?auth=7f14909bc7a89527d30e412202bf6accb501d1b469713ed67a735f5c793439ee",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Regalos para todos",
+"enlace": "https://elpais.com/economia/negocios/2026-12-13/regalos-para-todos.html",
+"resumen": "PMG Promogift reúne del 12 al 14 de enero en Ifema Madrid a más de 150 empresas de 11 países para mostrar las novedades del obsequio corporativo",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/I7BEHCJMMREWVMNPTVJFOQJMZM.jpg?auth=2033f31b1401541007fd17a1aebbdcb6f15572b9c2762e73748839e69a3e055b",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Compañías para invertir en 2027 con el gancho del dividendo",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-13/companias-para-invertir-en-2027-con-el-gancho-del-dividendo.html",
+"resumen": "Los analistas señalan a Santander, Bankinter, BBVA, Enagás, Naturgy, Redeia, Aena, Inditex y Colonial entre las compañías más atractivas",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/4NOQZOT6HJBAPOLIJQAI2MA5FA.jpg?auth=ea00494c44d2a4726c9b5e1c6caeaf9518a909edc3b5ddddaa496e82b6e29de7",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las marcas independientes se hacen un hueco en el mercado de relojes de lujo",
+"enlace": "https://cincodias.elpais.com/fortunas/2026-12-13/las-marcas-independientes-se-hacen-un-hueco-en-el-mercado-de-relojes-de-lujo.html",
+"resumen": "El encarecimiento de las firmas más conocidas y la mayor facilidad para darse a conocer y vender por internet están entre los motivos de este auge",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/NAINS2RNGJFVXHU4DQ75SSYX5M.jpg?auth=dfec035785951420afbd679262b2fb39b0132d5a24d8d0a9567a4cba1a7572fe",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Olivier de Berranger (LFDE): “El mejor resultado para Francia sería un presidente sin mayoría parlamentaria”",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-13/olivier-de-berranger-lfde-el-mejor-resultado-para-francia-seria-un-presidente-sin-mayoria-parlamentaria.html",
+"resumen": "El consejero delegado de esta boutique francesa asegura que su escenario central pasa por un Gobierno técnico en Francia que esté en minoría en la Asamblea Nacional y pueda impulsar algunas reformas sin caer en los extremos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/PEHE4XDKSFBPFDMRHQDDKQ76T4.jpg?auth=ed199aecd91146300127993ddcc1d0d4cd95302335c30098751a01ce0ec1af2c",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Los empresarios riojanos se enfrentan a un reto común: quién tomará el relevo",
+"enlace": "https://cincodias.elpais.com/extras/2026-12-13/los-empresarios-riojanos-se-enfrentan-a-un-reto-comun-quien-tomara-el-relevo.html",
+"resumen": "El principal problema es la dimensión de las compañías. Talento, inversión y productividad, entre las principales tareas pendientes, según los expertos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/X4HHTSHDPNH5XNTRZ2WMMXDM4A.jpg?auth=e256fbb1b0dc30479c16c9daad7fd91085ef6491ead2dd5213e2e91e257ca7a0",
+"fecha": "2026-12-13T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Vance declares end of globalism as he hones populist pitch",
 "enlace": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
 "resumen": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
