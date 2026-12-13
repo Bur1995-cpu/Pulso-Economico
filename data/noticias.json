@@ -1,5 +1,44 @@
 [
 {
+"titulo": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+"enlace": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+"resumen": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d15/live/a5433570-f4b1-11f1-adce-d13ac0b54061.jpg",
+"fecha": "2026-12-13T07:12:23+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+"enlace": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+"resumen": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T06:00:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Auto industry slump gives booming defense sector a hiring boost",
+"enlace": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+"resumen": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-13T06:00:01+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
 "titulo": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
 "enlace": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
 "resumen": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
@@ -2175,6 +2214,19 @@
 ]
 },
 {
+"titulo": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+"enlace": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+"resumen": "Local investors play a significant role in Indian equity markets, together owning more than 43% of the free float market cap of companies listed on India's major exchange.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-11T07:02:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "UK economy stalled in October as consumers faced higher energy costs",
 "enlace": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
 "resumen": "ONS figures show Britain’s GDP remained flat after modest increase in previous month Britain’s economy unexpectedly stalled in October despite a boom in AI-related activity, as households come under pressure amid the fallout from…",
@@ -3506,6 +3558,20 @@
 "fecha": "2026-12-10T07:16:33+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+"enlace": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+"resumen": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-10T05:41:52+00:00",
+"temas": [
+"Comercio",
+"Fiscal y deuda"
 ]
 },
 {
