@@ -170,6 +170,21 @@ def fusionar(nuevas: list[dict]) -> list[dict]:
     return salida
 
 
+def leer_trm() -> list[dict]:
+    """TRM oficial (Superintendencia Financiera) desde datos.gov.co, últimos 45 registros."""
+    try:
+        r = requests.get("https://www.datos.gov.co/resource/32sa-8pi3.json",
+                         params={"$limit": 45, "$order": "vigenciadesde DESC"},
+                         headers={"User-Agent": AGENTE}, timeout=25)
+        r.raise_for_status()
+        serie = [{"fecha": d["vigenciadesde"][:10], "valor": round(float(d["valor"]), 2)} for d in r.json()]
+        print(f"  ✓ TRM                  {serie[0]['valor']} ({serie[0]['fecha']})")
+        return serie
+    except Exception as exc:
+        print(f"  ✗ TRM                  {str(exc)[:120]}")
+        return []
+
+
 # ---------------------------------------------------------------- generación
 def esc(t: str) -> str:
     return html.escape(t or "", quote=True)
@@ -266,6 +281,10 @@ def generar(noticias: list[dict], estados: list[dict]) -> None:
     (SALIDA / "estado.json").write_text(
         json.dumps({"actualizado": AHORA.isoformat(), "fuentes": estados}, ensure_ascii=False, indent=1), "utf-8")
     (SALIDA / "feed.xml").write_text(rss(visibles[:60]), "utf-8")
+    (SALIDA / "mercado.json").write_text(
+        json.dumps({"actualizado": AHORA.isoformat(), "trm": leer_trm()}, ensure_ascii=False), "utf-8")
+    if (RAIZ / "app").is_dir():  # la app de herramientas se publica en /app/
+        shutil.copytree(RAIZ / "app", SALIDA / "app")
 
 
 def rss(noticias: list[dict]) -> str:

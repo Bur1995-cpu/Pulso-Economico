@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pulso Económico — Herramientas de dinero</title>
+<meta name="description" content="Calculadoras de crédito, ahorro y CDT, dólar hoy (TRM) y noticias económicas. Gratis.">
+<meta name="theme-color" content="#0e5a45">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pulso">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,600;6..72,700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --papel:#f5f2ea; --papel2:#ece7db; --carta:#fffdf8; --tinta:#15171b; --tinta2:#4a4d55; --tinta3:#7b7e86;
+  --linea:#ddd7c8; --acento:#0e5a45; --acento2:#dbe9e2; --rojo:#a33a22; --rojo2:#f4ddd5;
+  --serif:"Newsreader",Georgia,serif; --sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --abajo: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) { :root {
+  --papel:#121416; --papel2:#1c1f22; --carta:#191c1f; --tinta:#ecebe6; --tinta2:#b4b5b0; --tinta3:#85878a;
+  --linea:#2c3034; --acento:#5fc4a0; --acento2:#173a2f; --rojo:#e2876f; --rojo2:#3a211b; } }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; background: var(--papel); color: var(--tinta); font: 16px/1.45 var(--sans); }
+body { max-width: 520px; margin: 0 auto; min-height: 100vh; padding-bottom: calc(84px + var(--abajo)); }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+.num { font-variant-numeric: tabular-nums; }
+
+header { display: flex; align-items: center; gap: 10px; padding: 16px 18px 10px; position: sticky; top: 0; z-index: 5;
+  background: color-mix(in srgb, var(--papel) 94%, transparent); backdrop-filter: blur(10px); }
+header svg { width: 32px; height: 32px; flex-shrink: 0; }
+header h1 { font: 700 21px var(--serif); margin: 0; letter-spacing: -.01em; }
+header small { display: block; font-size: 12px; color: var(--tinta3); font-weight: 500; margin-top: -2px; }
+#instalar { margin-left: auto; background: var(--acento); color: #fff; border: 0; border-radius: 99px; padding: 7px 14px; font-size: 13px; font-weight: 600; }
+
+.vista { display: none; padding: 6px 18px 24px; animation: entra .25s ease; }
+.vista.activa { display: block; }
+@keyframes entra { from { opacity: 0; transform: translateY(6px); } }
+h2 { font: 700 26px/1.1 var(--serif); margin: 18px 0 12px; letter-spacing: -.01em; }
+h3 { font: 600 12px var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--tinta3); margin: 26px 0 10px; }
+
+.carta { background: var(--carta); border: 1px solid var(--linea); border-radius: 18px; padding: 18px; }
+.trm .et { font-size: 13px; font-weight: 600; color: var(--tinta2); display: flex; justify-content: space-between; }
+.trm .valor { font: 700 44px/1.1 var(--serif); letter-spacing: -.02em; margin: 6px 0 2px; }
+.cambio { font-size: 14px; font-weight: 600; }
+.sube { color: var(--rojo); } .baja { color: var(--acento); }
+#grafico-trm { width: 100%; height: 64px; display: block; margin-top: 12px; }
+
+.atajos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.atajo { text-align: left; background: var(--carta); border: 1px solid var(--linea); border-radius: 16px; padding: 14px; }
+.atajo .ico { width: 38px; height: 38px; border-radius: 11px; background: var(--acento2); color: var(--acento); display: grid; place-items: center; margin-bottom: 10px; }
+.atajo b { display: block; font-size: 15px; } .atajo span { font-size: 12.5px; color: var(--tinta3); }
+
+.noticia { display: block; padding: 13px 0; border-bottom: 1px solid var(--linea); }
+.noticia:last-child { border-bottom: 0; }
+.noticia .meta { font-size: 11.5px; color: var(--tinta3); display: flex; gap: 8px; margin-bottom: 3px; }
+.noticia .meta b { color: var(--acento); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; font-size: 10.5px; }
+.noticia h4 { font: 600 17px/1.25 var(--serif); margin: 0; }
+.vacio { color: var(--tinta3); font-size: 14px; padding: 12px 0; }
+
+.segmentos { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 4px -18px 16px; padding: 0 18px; }
+.segmentos::-webkit-scrollbar { display: none; }
+.segmentos button { flex-shrink: 0; background: transparent; border: 1px solid var(--linea); border-radius: 99px; padding: 8px 15px; font-size: 14px; font-weight: 500; color: var(--tinta2); }
+.segmentos button.activo { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.calc { display: none; } .calc.activa { display: block; }
+.campo { margin-bottom: 14px; }
+.campo label { display: block; font-size: 13px; font-weight: 600; color: var(--tinta2); margin-bottom: 6px; }
+.entrada { display: flex; align-items: center; background: var(--carta); border: 1.5px solid var(--linea); border-radius: 14px; padding: 0 14px; transition: border-color .15s; }
+.entrada:focus-within { border-color: var(--acento); }
+.entrada span { color: var(--tinta3); font-weight: 600; font-size: 15px; }
+.entrada input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--tinta); font: 600 20px var(--sans); padding: 13px 8px; outline: none; font-variant-numeric: tabular-nums; }
+.fila2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 10px; }
+.entrada input { width: 100%; }
+.entrada span { white-space: nowrap; font-size: 14px; }
+.resultado { background: var(--acento); color: #fff; border-radius: 18px; padding: 18px; margin-top: 6px; }
+@media (prefers-color-scheme: dark) { .resultado { color: #0c1512; } }
+.resultado .et { font-size: 13px; font-weight: 600; opacity: .85; }
+.resultado .grande { font: 700 38px/1.15 var(--serif); letter-spacing: -.02em; margin: 2px 0 12px; }
+.resultado dl { display: grid; grid-template-columns: 1fr auto; gap: 6px 12px; margin: 0; font-size: 14px; }
+.resultado dt { opacity: .85; } .resultado dd { margin: 0; font-weight: 600; text-align: right; }
+.barra { display: flex; height: 10px; border-radius: 5px; overflow: hidden; margin: 4px 0 14px; background: #ffffff33; }
+.barra i { display: block; height: 100%; background: #fff; } .barra i + i { background: #ffffff66; }
+@media (prefers-color-scheme: dark) { .barra i { background: #0c1512; } .barra i + i { background: #0c151266; } }
+.nota { font-size: 12.5px; color: var(--tinta3); margin-top: 12px; }
+#grafico-ahorro { width: 100%; height: 120px; display: block; margin-top: 4px; }
+.cambiar { display: flex; justify-content: center; margin: -4px 0 10px; }
+.cambiar button { background: var(--acento2); color: var(--acento); border: 0; border-radius: 99px; width: 44px; height: 44px; font-size: 20px; }
+
+.reco { display: flex; gap: 12px; align-items: center; background: var(--carta); border: 1px solid var(--linea); border-radius: 16px; padding: 14px; margin-bottom: 10px; }
+.reco .ico { width: 42px; height: 42px; border-radius: 12px; background: var(--rojo2); color: var(--rojo); display: grid; place-items: center; flex-shrink: 0; font-size: 20px; }
+.reco b { display: block; font-size: 15px; } .reco span { font-size: 13px; color: var(--tinta3); }
+.reco .ir { margin-left: auto; color: var(--acento); font-weight: 700; }
+
+nav.tabs { position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); width: 100%; max-width: 520px; display: flex;
+  background: color-mix(in srgb, var(--carta) 94%, transparent); backdrop-filter: blur(12px); border-top: 1px solid var(--linea);
+  padding: 8px 8px calc(8px + var(--abajo)); z-index: 10; }
+nav.tabs button { flex: 1; background: none; border: 0; display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 11.5px; font-weight: 600; color: var(--tinta3); padding: 4px 0; }
+nav.tabs button svg { width: 24px; height: 24px; }
+nav.tabs button.activo { color: var(--acento); }
+.legal { font-size: 11.5px; color: var(--tinta3); text-align: center; margin-top: 30px; }
+</style>
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#0e5a45"/><path d="M4 18h6l3-8 5 14 3-6h7" fill="none" stroke="#f5f2ea" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div><h1>Pulso Económico</h1><small>Tu dinero, claro</small></div>
+  <button id="instalar" hidden>Instalar</button>
+</header>
+
+<!-- ============ INICIO ============ -->
+<main id="inicio" class="vista activa">
+  <div class="carta trm" style="margin-top:8px">
+    <div class="et"><span>Dólar hoy · TRM</span><span id="trm-fecha" class="num"></span></div>
+    <div class="valor num" id="trm-valor">—</div>
+    <div class="cambio num" id="trm-cambio"></div>
+    <svg id="grafico-trm" preserveAspectRatio="none"></svg>
+  </div>
+
+  <h3>Calcula en segundos</h3>
+  <div class="atajos">
+    <button class="atajo" data-ir="credito"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></div><b>Crédito</b><span>¿Cuánto pagaré al mes?</span></button>
+    <button class="atajo" data-ir="ahorro"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><b>Ahorro</b><span>¿Cuánto tendré?</span></button>
+    <button class="atajo" data-ir="cdt"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16v10H4z"/><path d="M2 10l10-6 10 6"/><path d="M8 14v3M12 14v3M16 14v3"/></svg></div><b>CDT</b><span>¿Cuánto me rinde?</span></button>
+    <button class="atajo" data-ir="dolar"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7h12l-3-3M17 17H5l3 3"/></svg></div><b>Dólar ↔ Peso</b><span>Convierte con la TRM</span></button>
+  </div>
+
+  <div id="reco-inicio"></div>
+
+  <h3>Últimas noticias</h3>
+  <div class="carta" style="padding:4px 16px"><div id="noticias-inicio"><p class="vacio">Cargando noticias…</p></div></div>
+  <p class="legal">Cálculos aproximados con fines informativos. No constituyen asesoría financiera.</p>
+</main>
+
+<!-- ============ CALCULADORAS ============ -->
+<main id="calcular" class="vista">
+  <h2>Calculadoras</h2>
+  <div class="segmentos" id="segmentos">
+    <button data-calc="credito" class="activo">Crédito</button><button data-calc="ahorro">Ahorro</button><button data-calc="cdt">CDT</button><button data-calc="dolar">Dólar</button>
+  </div>
+
+  <section class="calc activa" id="calc-credito">
+    <div class="campo"><label>¿Cuánto te prestan?</label><div class="entrada"><span>$</span><input data-k="cr_monto" inputmode="numeric" class="dinero" value="10000000"></div></div>
+    <div class="fila2">
+      <div class="campo"><label>Tasa efectiva anual</label><div class="entrada"><input data-k="cr_tasa" inputmode="decimal" value="24"><span>% E.A.</span></div></div>
+      <div class="campo"><label>Plazo</label><div class="entrada"><input data-k="cr_plazo" inputmode="numeric" value="36"><span>meses</span></div></div>
+    </div>
+    <div class="resultado">
+      <div class="et">Cuota mensual</div><div class="grande num" id="cr-cuota"></div>
+      <div class="barra"><i id="cr-b1"></i><i id="cr-b2"></i></div>
+      <dl class="num"><dt>Capital</dt><dd id="cr-capital"></dd><dt>Intereses</dt><dd id="cr-intereses"></dd><dt>Total a pagar</dt><dd id="cr-total"></dd></dl>
+    </div>
+    <p class="nota">Cuota fija (sistema francés). No incluye seguros ni otros cobros del banco.</p>
+    <div data-reco="credito"></div>
+  </section>
+
+  <section class="calc" id="calc-ahorro">
+    <div class="fila2">
+      <div class="campo"><label>Ahorro inicial</label><div class="entrada"><span>$</span><input data-k="ah_ini" inputmode="numeric" class="dinero" value="1000000"></div></div>
+      <div class="campo"><label>Aporte mensual</label><div class="entrada"><span>$</span><input data-k="ah_mes" inputmode="numeric" class="dinero" value="300000"></div></div>
+    </div>
+    <div class="fila2">
+      <div class="campo"><label>Rentabilidad anual</label><div class="entrada"><input data-k="ah_tasa" inputmode="decimal" value="9"><span>% E.A.</span></div></div>
+      <div class="campo"><label>Tiempo</label><div class="entrada"><input data-k="ah_anios" inputmode="numeric" value="5"><span>años</span></div></div>
+    </div>
+    <div class="resultado">
+      <div class="et">Tendrías al final</div><div class="grande num" id="ah-final"></div>
+      <svg id="grafico-ahorro" preserveAspectRatio="none"></svg>
+      <dl class="num" style="margin-top:10px"><dt>Lo que aportas</dt><dd id="ah-aportado"></dd><dt>Lo que ganas</dt><dd id="ah-ganancia"></dd></dl>
+    </div>
+    <p class="nota">Supone que la rentabilidad se mantiene igual todo el tiempo.</p>
+    <div data-reco="ahorro"></div>
+  </section>
+
+  <section class="calc" id="calc-cdt">
+    <div class="campo"><label>¿Cuánto vas a invertir?</label><div class="entrada"><span>$</span><input data-k="cd_monto" inputmode="numeric" class="dinero" value="5000000"></div></div>
+    <div class="fila2">
+      <div class="campo"><label>Tasa efectiva anual</label><div class="entrada"><input data-k="cd_tasa" inputmode="decimal" value="10"><span>% E.A.</span></div></div>
+      <div class="campo"><label>Plazo</label><div class="entrada"><input data-k="cd_dias" inputmode="numeric" value="360"><span>días</span></div></div>
+    </div>
+    <div class="campo"><label>Retención en la fuente sobre rendimientos</label><div class="entrada"><input data-k="cd_ret" inputmode="decimal" value="4"><span>%</span></div></div>
+    <div class="resultado">
+      <div class="et">Recibes al vencimiento</div><div class="grande num" id="cd-final"></div>
+      <dl class="num"><dt>Rendimiento</dt><dd id="cd-rend"></dd><dt>Retención</dt><dd id="cd-ret"></dd><dt>Ganancia neta</dt><dd id="cd-neto"></dd></dl>
+    </div>
+    <p class="nota">Las tasas son de ejemplo: consulta la que ofrece tu banco. La retención puede cambiar según la ley vigente.</p>
+    <div data-reco="inversion"></div>
+  </section>
+
+  <section class="calc" id="calc-dolar">
+    <div class="campo"><label id="dl-et1">Dólares (USD)</label><div class="entrada"><span id="dl-s1">US$</span><input data-k="dl_monto" inputmode="decimal" value="100"></div></div>
+    <div class="cambiar"><button id="dl-cambiar" aria-label="Invertir conversión">⇅</button></div>
+    <div class="campo"><label>TRM (pesos por dólar)</label><div class="entrada"><span>$</span><input data-k="dl_trm" inputmode="decimal" id="dl-trm"></div></div>
+    <div class="resultado">
+      <div class="et" id="dl-et2">Equivale en pesos</div><div class="grande num" id="dl-res"></div>
+    </div>
+    <p class="nota">La TRM es la tasa oficial del día. Las casas de cambio y los bancos compran y venden a precios distintos.</p>
+  </section>
+</main>
+
+<!-- ============ NOTICIAS ============ -->
+<main id="noticias" class="vista">
+  <h2>Noticias</h2>
+  <div class="segmentos" id="idiomas"><button data-l="" class="activo">Todas</button><button data-l="es">Español</button><button data-l="en">Inglés</button></div>
+  <div id="noticias-lista"><p class="vacio">Cargando noticias…</p></div>
+</main>
+
+<nav class="tabs">
+  <button data-vista="inicio" class="activo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</button>
+  <button data-vista="calcular"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M8 6h8M8 11h2M14 11h2M8 15h2M14 15h2M8 19h2M14 19h2"/></svg>Calcular</button>
+  <button data-vista="noticias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h13v16H6a2 2 0 0 1-2-2z"/><path d="M17 8h3v10a2 2 0 0 1-2 2"/><path d="M8 8h5M8 12h5M8 16h3"/></svg>Noticias</button>
+</nav>
+
+<script>
+/* =====================================================================
+   RECOMENDADOS (aquí ganas dinero)
+   Cuando tengas tus enlaces de afiliado (Hotmart, etc.), agrégalos así:
+   { titulo: "Curso de inversión para principiantes",
+     texto: "Aprende a invertir desde cero",
+     enlace: "https://go.hotmart.com/TU-ENLACE",
+     tema: "inversion" }        // temas: credito | ahorro | inversion | general
+   Mientras la lista esté vacía, la sección no se muestra.
+   ===================================================================== */
+const RECOMENDADOS = [];
+
+const SITIO = "https://bur1995-cpu.github.io/Pulso-Economico/";
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const COP = new Intl.NumberFormat("es-CO", { style: "currency", currency: "COP", maximumFractionDigits: 0 });
+const USD = new Intl.NumberFormat("es-CO", { style: "currency", currency: "USD", maximumFractionDigits: 2 });
+const N2 = new Intl.NumberFormat("es-CO", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const guardar = (k, v) => { try { localStorage.setItem("pe_" + k, v); } catch (e) {} };
+const leer = (k) => { try { return localStorage.getItem("pe_" + k); } catch (e) { return null; } };
+
+// ---------- navegación
+function irA(vista) {
+  $$(".vista").forEach((v) => v.classList.toggle("activa", v.id === vista));
+  $$("nav.tabs button").forEach((b) => b.classList.toggle("activo", b.dataset.vista === vista));
+  window.scrollTo(0, 0);
+}
+function abrirCalc(c) {
+  $$(".calc").forEach((s) => s.classList.toggle("activa", s.id === "calc-" + c));
+  $$("#segmentos button").forEach((b) => b.classList.toggle("activo", b.dataset.calc === c));
+  guardar("calc", c);
+}
+$$("nav.tabs button").forEach((b) => b.onclick = () => irA(b.dataset.vista));
+$$("#segmentos button").forEach((b) => b.onclick = () => abrirCalc(b.dataset.calc));
+$$(".atajo").forEach((b) => b.onclick = () => { abrirCalc(b.dataset.ir); irA("calcular"); });
+
+// ---------- números
+const num = (el) => {
+  let t = el.value.trim();
+  if (el.classList.contains("dinero")) t = t.replace(/\D/g, "");
+  else t = t.replace(/\./g, "").replace(",", ".");
+  return parseFloat(t) || 0;
+};
+function formatearDinero(el) {
+  const d = el.value.replace(/\D/g, "");
+  el.value = d ? Number(d).toLocaleString("es-CO") : "";
+}
+const v = (k) => num($(`[data-k="${k}"]`));
+const mensual = (ea) => Math.pow(1 + ea / 100, 1 / 12) - 1;
+
+// ---------- calculadoras
+function credito() {
+  const P = v("cr_monto"), n = Math.max(1, Math.round(v("cr_plazo"))), i = mensual(v("cr_tasa"));
+  const cuota = i ? P * i / (1 - Math.pow(1 + i, -n)) : P / n;
+  const total = cuota * n, inter = total - P;
+  $("#cr-cuota").textContent = COP.format(cuota);
+  $("#cr-capital").textContent = COP.format(P);
+  $("#cr-intereses").textContent = COP.format(inter);
+  $("#cr-total").textContent = COP.format(total);
+  $("#cr-b1").style.width = (total ? P / total * 100 : 0) + "%";
+  $("#cr-b2").style.width = (total ? inter / total * 100 : 0) + "%";
+}
+function ahorro() {
+  const ini = v("ah_ini"), mes = v("ah_mes"), i = mensual(v("ah_tasa")), meses = Math.max(1, Math.round(v("ah_anios") * 12));
+  let saldo = ini; const puntos = [[0, ini, ini]];
+  for (let m = 1; m <= meses; m++) {
+    saldo = saldo * (1 + i) + mes;
+    if (m % 12 === 0 || m === meses) puntos.push([m, saldo, ini + mes * m]);
+  }
+  const aportado = ini + mes * meses;
+  $("#ah-final").textContent = COP.format(saldo);
+  $("#ah-aportado").textContent = COP.format(aportado);
+  $("#ah-ganancia").textContent = COP.format(saldo - aportado);
+  dibujarAhorro(puntos, meses);
+}
+function dibujarAhorro(p, meses) {
+  const svg = $("#grafico-ahorro"), W = 300, H = 120, max = Math.max(...p.map((x) => x[1])) || 1;
+  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  const xy = (m, val) => `${(m / meses * W).toFixed(1)},${(H - 4 - val / max * (H - 10)).toFixed(1)}`;
+  const linea = (k) => p.map((x) => xy(x[0], x[k])).join(" ");
+  const color = getComputedStyle($(".resultado")).color;
+  svg.innerHTML =
+    `<polygon points="0,${H} ${linea(1)} ${W},${H}" fill="${color}" opacity=".18"/>` +
+    `<polygon points="0,${H} ${linea(2)} ${W},${H}" fill="${color}" opacity=".22"/>` +
+    `<polyline points="${linea(1)}" fill="none" stroke="${color}" stroke-width="2.5" vector-effect="non-scaling-stroke"/>`;
+}
+function cdt() {
+  const P = v("cd_monto"), ea = v("cd_tasa") / 100, dias = v("cd_dias"), ret = v("cd_ret") / 100;
+  const rend = P * (Math.pow(1 + ea, dias / 365) - 1), r = rend * ret;
+  $("#cd-final").textContent = COP.format(P + rend - r);
+  $("#cd-rend").textContent = COP.format(rend);
+  $("#cd-ret").textContent = "− " + COP.format(r);
+  $("#cd-neto").textContent = COP.format(rend - r);
+}
+let dePesos = leer("dl_dir") === "1";
+function dolar() {
+  const m = v("dl_monto"), trm = v("dl_trm");
+  $("#dl-et1").textContent = dePesos ? "Pesos (COP)" : "Dólares (USD)";
+  $("#dl-s1").textContent = dePesos ? "$" : "US$";
+  $("#dl-et2").textContent = dePesos ? "Equivale en dólares" : "Equivale en pesos";
+  $("#dl-res").textContent = !trm ? "—" : dePesos ? USD.format(m / trm) : COP.format(m * trm);
+}
+$("#dl-cambiar").onclick = () => { dePesos = !dePesos; guardar("dl_dir", dePesos ? "1" : "0"); dolar(); };
+const calcular = () => { credito(); ahorro(); cdt(); dolar(); };
+
+// entradas: recordar valores y recalcular al escribir
+$$("input[data-k]").forEach((el) => {
+  const g = leer(el.dataset.k); if (g !== null) el.value = g;
+  if (el.classList.contains("dinero")) formatearDinero(el);
+  el.addEventListener("input", () => {
+    if (el.classList.contains("dinero")) formatearDinero(el);
+    guardar(el.dataset.k, el.value); calcular();
+  });
+  el.addEventListener("focus", () => el.select());
+});
+
+// ---------- recomendados (afiliados)
+function pintarRecomendados() {
+  const tarjeta = (r) => `<a class="reco" href="${r.enlace}" target="_blank" rel="noopener sponsored"><div class="ico">★</div><div><b>${r.titulo}</b><span>${r.texto || ""}</span></div><span class="ir">›</span></a>`;
+  $$("[data-reco]").forEach((caja) => {
+    const lista = RECOMENDADOS.filter((r) => r.tema === caja.dataset.reco || r.tema === "general").slice(0, 2);
+    caja.innerHTML = lista.length ? `<h3>Te puede servir</h3>${lista.map(tarjeta).join("")}` : "";
+  });
+  $("#reco-inicio").innerHTML = RECOMENDADOS.length ? `<h3>Recomendados</h3>${RECOMENDADOS.slice(0, 3).map(tarjeta).join("")}` : "";
+}
+
+// ---------- datos en vivo (los genera el robot cada hora)
+async function traer(archivo) {
+  for (const url of ["../" + archivo, SITIO + archivo]) {
+    try { const r = await fetch(url, { cache: "no-cache" }); if (r.ok) return await r.json(); } catch (e) {}
+  }
+  return null;
+}
+function pintarTRM(datos) {
+  const serie = (datos && datos.trm) || [];
+  if (!serie.length) { $("#trm-valor").textContent = "Sin datos"; return; }
+  const hoy = serie[0], ayer = serie[1];
+  $("#trm-valor").textContent = "$" + N2.format(hoy.valor);
+  $("#trm-fecha").textContent = new Date(hoy.fecha + "T12:00").toLocaleDateString("es-CO", { day: "numeric", month: "short" });
+  if (ayer) {
+    const d = (hoy.valor - ayer.valor) / ayer.valor * 100;
+    $("#trm-cambio").innerHTML = `<span class="${d >= 0 ? "sube" : "baja"}">${d >= 0 ? "▲" : "▼"} ${N2.format(Math.abs(d))}%</span> <span style="color:var(--tinta3);font-weight:500">frente al día anterior</span>`;
+  }
+  const s = serie.slice(0, 30).reverse(), W = 300, H = 64;
+  const min = Math.min(...s.map((x) => x.valor)), max = Math.max(...s.map((x) => x.valor)), r = max - min || 1;
+  const pts = s.map((x, k) => `${(k / (s.length - 1 || 1) * W).toFixed(1)},${(H - 4 - (x.valor - min) / r * (H - 8)).toFixed(1)}`).join(" ");
+  const g = $("#grafico-trm"); g.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  g.innerHTML = `<polyline points="${pts}" fill="none" stroke="var(--acento)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>`;
+  const campo = $("#dl-trm");
+  if (!leer("dl_trm_manual")) { campo.value = N2.format(hoy.valor); dolar(); }
+}
+$("#dl-trm").addEventListener("input", () => guardar("dl_trm_manual", "1"));
+
+let NOTICIAS = [];
+const hace = (iso) => {
+  const min = Math.round((Date.now() - new Date(iso)) / 60000);
+  return min < 60 ? `hace ${Math.max(min, 1)} min` : min < 1440 ? `hace ${Math.round(min / 60)} h` : `hace ${Math.round(min / 1440)} d`;
+};
+const esc = (t) => String(t || "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const itemNoticia = (n) => `<a class="noticia" href="${esc(n.enlace)}" target="_blank" rel="noopener"><div class="meta"><b>${esc(n.temas[0])}</b><span>${esc(n.fuente)} · ${hace(n.fecha)}</span></div><h4>${esc(n.titulo)}</h4></a>`;
+function pintarNoticias(idioma = "") {
+  if (!NOTICIAS.length) { $("#noticias-inicio").innerHTML = $("#noticias-lista").innerHTML = '<p class="vacio">No se pudieron cargar las noticias. Revisa tu conexión.</p>'; return; }
+  $("#noticias-inicio").innerHTML = NOTICIAS.slice(0, 5).map(itemNoticia).join("");
+  const lista = NOTICIAS.filter((n) => !idioma || n.idioma === idioma).slice(0, 60);
+  $("#noticias-lista").innerHTML = `<div class="carta" style="padding:4px 16px">${lista.map(itemNoticia).join("")}</div>`;
+}
+$$("#idiomas button").forEach((b) => b.onclick = () => {
+  $$("#idiomas button").forEach((x) => x.classList.toggle("activo", x === b)); pintarNoticias(b.dataset.l);
+});
+
+// ---------- instalar como app
+let aviso;
+addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); aviso = e; $("#instalar").hidden = false; });
+$("#instalar").onclick = async () => { if (aviso) { aviso.prompt(); await aviso.userChoice; aviso = null; $("#instalar").hidden = true; } };
+if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+// ---------- arranque
+abrirCalc(leer("calc") || "credito");
+calcular();
+pintarRecomendados();
+traer("mercado.json").then(pintarTRM);
+traer("noticias.json").then((d) => { NOTICIAS = Array.isArray(d) ? d : []; pintarNoticias(); });
+</script>
+</body>
+</html>
