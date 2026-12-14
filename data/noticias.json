@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Trump acoge el G20 aspirando a impulsar la IA y la energía barata",
+"enlace": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html",
+"resumen": "EEUU busca volver a convertir la cita en un cónclave económico que permita acelerar la revolución tecnológica, reducir la regulación y elevar la producción energética Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972078094529.jpg",
+"fecha": "2026-12-14T00:23:35+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+"enlace": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+"resumen": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
+"fecha": "2026-12-14T00:01:45+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Ley de rescate llegará a plenarias del Congreso para su debate el 15 de diciembre",
 "enlace": "https://www.larepublica.co/economia/ley-de-rescate-llegara-a-plenarias-del-congreso-para-su-debate-el-15-de-diciembre-4546018",
 "resumen": "El proyecto será anunciado este lunes 14 de diciembre en las sesiones de Cámara y Senado, con el propósito de iniciar su debate el martes 15",
@@ -8,6 +34,19 @@
 "region": "Colombia",
 "imagen": "",
 "fecha": "2026-12-13T23:37:53+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Should India's bank customers be worried about their money?",
+"enlace": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+"resumen": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+"fecha": "2026-12-13T23:34:11+00:00",
 "temas": [
 "Economía"
 ]
@@ -5674,19 +5713,6 @@
 "Bancos centrales",
 "Inflación y empleo",
 "Fiscal y deuda"
-]
-},
-{
-"titulo": "Why a bottled water scare has exposed India's struggle for safe drinking water",
-"enlace": "https://www.bbc.co.uk/news/articles/ckregv25130do?at_medium=RSS&at_campaign=rss",
-"resumen": "India's biggest water brand has pushed back after regulators said they found a sample from it to be unsafe.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b550/live/e15f3410-ea42-11f1-9fc4-ef897a334b75.jpg",
-"fecha": "2026-11-30T00:20:52+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
