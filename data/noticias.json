@@ -1,5 +1,450 @@
 [
 {
+"titulo": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+"enlace": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+"resumen": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T05:37:05+00:00",
+"temas": [
+"Mercados",
+"Empresas"
+]
+},
+{
+"titulo": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+"enlace": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+"resumen": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T05:34:32+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+"enlace": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+"resumen": "Despite the enthusiastic announcements from both sides, details around the deal are scant.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T05:03:54+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Concertación se abre paso con avance de la Ley de Rescate para segundo debate",
+"enlace": "https://www.larepublica.co/economia/ley-de-rescate-llega-a-segundo-debate-con-40-billones-menos-en-recaudacion-4546782",
+"resumen": "Mientras el gobierno aprieta el acelerador para que el proyecto de ley sea aprobado antes de fin de año, el Carf advierte que el recaudo será mucho menor al esperado",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T05:02:40+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Gremios y las centrales obreras están divididos en $97.000 para definir el salario mínimo",
+"enlace": "https://www.larepublica.co/economia/gremios-y-las-centrales-obreras-estan-divididos-en-97-000-para-definir-el-salario-minimo-4546145",
+"resumen": "El alza salarial sigue sin definirse luego de que ambas partes revelaron sus contrapropuestas. Los empresarios subieron a 8,86% y los trabajadores redujeron a 14,4%",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T05:01:35+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "El déficit comercial de Colombia con China es 11 veces más alto que con Estados Unidos",
+"enlace": "https://www.larepublica.co/economia/el-deficit-comercial-de-colombia-con-china-es-11-veces-mas-alto-que-con-estados-unidos-4546905",
+"resumen": "El país asiático ha estado en el centro de la polémica por las recientes tensiones diplomáticas con el Gobierno de Abelardo de la Espriella",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T05:01:24+00:00",
+"temas": [
+"América Latina",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Las Viviendas de Interés Social completan cerca de 42 meses de caídas en iniciaciones",
+"enlace": "https://www.larepublica.co/economia/vivienda-vis-completa-unos-42-meses-de-caidas-en-iniciaciones-4546826",
+"resumen": "A octubre, las obras nuevas de vivienda social disminuyeron 15,2%, mientras que las iniciaciones cayeron cerca de 11,7% en los últimos 12 meses",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T05:01:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Chinese borrowing costs sink to record lows as investors bet on deflation",
+"enlace": "https://www.ft.com/content/9ec23ddf-39b0-4ed0-ae4c-31348ee693df?syn-25a6b1a6=1",
+"resumen": "Ten-year yields have hit 1.5% as China defies global bond sell-off",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T05:00:17+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "French business chief warns of worsening jobs market",
+"enlace": "https://www.ft.com/content/ed92223d-10d4-49c2-b15c-81d942bbe8e9?syn-25a6b1a6=1",
+"resumen": "Medef boss says rising unemployment could inject some ‘realism’ into 2027 presidential election campaign",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T05:00:09+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Four takeaways from Trump’s G20 summit",
+"enlace": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
+"resumen": "US president hosts world leaders in Florida with Russia’s Putin appearing via video link",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T04:55:50+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El sindicato de Vox reúne solo el 0,09% de la representación sindical seis años después de su fundación",
+"enlace": "https://elpais.com/economia/2026-12-15/el-sindicato-de-vox-reune-solo-el-009-de-la-representacion-sindical-seis-anos-despues-de-su-fundacion.html",
+"resumen": "El partido de ultraderecha refuerza sus mensajes obreristas y logra respaldo electoral en amplias capas de la clase trabajadora, pero su brazo sindical no prospera en las empresas",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/W7TVONXMERC2JNAJUKHDN6ZNRA.jpeg?auth=c8cc1b8d7a51aac3339c43bd4bda76df5b7ddbc970245dd4d775fe027cc8a976",
+"fecha": "2026-12-15T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Ana Cardona en Ecovidrio, Alberto Baselga en Telpark y otros nombramientos de la semana",
+"enlace": "https://cincodias.elpais.com/fortunas/2026-12-15/ana-cardona-en-ecovidrio-alberto-baselga-en-telpark-y-otros-nombramientos-de-la-semana.html",
+"resumen": "",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/AN5F33QULBFSNGBPVPDNUYLEMQ.jpg?auth=8bfb439dcf7fe665c5d94e1495662a9689bf0eb9f14189022a3cf77248242d02",
+"fecha": "2026-12-15T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Autopistas solo para líderes y un cangrejo colosal: así es la cumbre del G-20 organizada por Trump",
+"enlace": "https://elpais.com/us/2026-12-15/autopistas-solo-para-lideres-y-un-cangrejo-colosal-asi-es-la-cumbre-del-g-20-organizada-por-trump.html",
+"resumen": "El consejero delegado de Nvidia, Jensen Huang, brilló por su ausencia en la cena de gala del G-20 en Mar-a-Lago, en la que los grandes empresarios tecnológicos de EEUU se codearon con los jefes de Estado y de Gobierno del mundo",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SV6XVLQVN5M3BGKRBQLI2RCQBI.jpg?auth=baf8f898c10e1ed604d326ea6325ea2ea70609da0804fd7b1fb659c0a6b79750",
+"fecha": "2026-12-15T04:44:23+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La nueva norma de crédito al consumo llega con la cartera en máximos",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-15/la-nueva-norma-de-credito-al-consumo-llega-con-la-cartera-en-maximos.html",
+"resumen": "La situación obliga a priorizar la solvencia sobre el volumen concedido",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JGLBW7CZBJHEFNGY4QY63FQ7LU.png?auth=b2c33b87a07df5525cdda5daba68b54b83efc3196ba617d9fae5bebad91d105b",
+"fecha": "2026-12-15T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las claves: Amodei advierte de los grandes peligros de la IA si no hay alguien como él al mando",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-15/las-claves-amodei-advierte-de-los-grandes-peligros-de-la-ia-si-no-hay-alguien-como-el-al-mando.html",
+"resumen": "Las democracias no están exentas de utilizar mal la tecnología",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/OBDMEYGWOFMBXATFMUAGFNMYJU.jpg?auth=060fa09ec704dacdd31f3eb808f418156824da61890a893f89572f467693455c",
+"fecha": "2026-12-15T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Japón desafía a los catastrofistas de la demografía",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-15/japon-desafia-a-los-catastrofistas-de-la-demografia.html",
+"resumen": "El país demuestra que el declive de la población no conduce necesariamente al hundimiento económico",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/L6NI3NWJPRPM3AEUTJYUP6HOQA.jpg?auth=9b70f1902b374fe29b25a7ce3a4cd92b0b71cbbabfee5d557652909569b1d32e",
+"fecha": "2026-12-15T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Un cierto alivio en el drama de los desahucios",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-15/un-cierto-alivio-en-el-drama-de-los-desahucios.html",
+"resumen": "La falta de datos de calidad impide explicar el descenso de los lanzamientos, que no puede atribuirse a una mejora de la crisis de la vivienda",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/5KCCUUSCLBB63HTZ3RB332QWBQ.jpg?auth=a04c273f0d036a9aa05c1ae9369c1223b09c2beeaeeb53b708e18bf8b8bda230",
+"fecha": "2026-12-15T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Sylvain Broyer (S&P): “La incertidumbre sobre Francia podría prolongarse hasta el verano”",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/sylvain-broyer-sp-la-incertidumbre-sobre-francia-podria-prolongarse-hasta-el-verano.html",
+"resumen": "El economista jefe para Europa de S&P Global Ratings avisa que la comunicación ante los mercados será el gran reto de Cos en el BCE y ve el acceso a la vivienda como el gran desafío del nuevo Gobierno español",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/L72BFX7HEVGUJL6HOPM6TT4HWM.JPG?auth=8daf45062d0c4115e12d10b259e1908c6818bcffa9954ee23d59d53f6ae13c56",
+"fecha": "2026-12-15T04:30:01+00:00",
+"temas": [
+"Mercados",
+"Bancos centrales"
+]
+},
+{
+"titulo": "María Chivite: “Las empresas que descarbonicen o inviertan en zonas despobladas tendrán deducciones fiscales”",
+"enlace": "https://cincodias.elpais.com/extras/navarra/2026-12-15/maria-chivite-las-empresas-que-descarbonicen-o-inviertan-en-zonas-despobladas-tendran-deducciones-fiscales.html",
+"resumen": "“Hay inversores industriales interesados en la comunidad”. “Hemos logrado reducir un 5% el precio de los alquileres”",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/XHGEDGDDDBAU5DZGXZHFAWDVYY.jpg?auth=58a1613d39ca973ddaeff58b2a2b7dccb7b0f9d5c93f080c0870dafecd815a14",
+"fecha": "2026-12-15T04:30:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Medio siglo de traspasos de poderes: de los “cajones de facturas impagadas” a las 93 exigencias de Feijóo",
+"enlace": "https://elpais.com/espana/elecciones-generales/2026-12-15/medio-siglo-de-traspasos-de-poderes-de-los-cajones-de-facturas-impagadas-a-las-93-exigencias-de-feijoo.html",
+"resumen": "Los cambios de inquilino de La Moncloa con un Ejecutivo en funciones se han dado sin grandes movimientos políticos, pero no sin polémicas por la transparencia en el intercambio de información",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/DTUX4YO3XVH2XPE6OWBAQSACVI.jpg?auth=bfd46c5c632a5e8ac2a06bdc2a5b416fea22caeea12094d3cd4ff08130564392",
+"fecha": "2026-12-15T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las compañías de agroalimentación navarras afrontan el reto de recuperar rentabilidad",
+"enlace": "https://cincodias.elpais.com/extras/navarra/2026-12-15/las-companias-de-agroalimentacion-navarras-afrontan-el-reto-de-recuperar-rentabilidad.html",
+"resumen": "El sector acelera sus inversiones para responder a los sobrecostes. La presión de las importaciones y las exigencias regulatorias obligan a las empresas a innovar",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/A5W3OYVGX5BWXKRSOX24RWS77I.jpg?auth=80ae41bc06275f53925b9a004c5e033823edbfdaf0802a8cf5999605ec749e0a",
+"fecha": "2026-12-15T04:30:01+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Polarbox, la empresa de Lepe que hizo de una nevera ‘vintage’ un éxito mundial",
+"enlace": "https://elpais.com/economia/negocios/2026-12-15/polarbox-la-empresa-de-lepe-que-hizo-de-una-nevera-vintage-un-exito-mundial.html",
+"resumen": "La firma fabrica en Huelva refrigeradores coloridos que vende en más de 70 países y con los que prevé alcanzar una facturación de nueve millones de euros",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/UVN7PUYY2BDAVM33T6SOOTXTKY.jpg?auth=c4f0de9bfcfc29ba5b9b8c23940e29643c24c6757777cebe2971ce15def6a1a2",
+"fecha": "2026-12-15T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Alquilo un piso y una plaza de garaje por un precio global. ¿Puedo actualizar la renta de cada inmueble por separado?",
+"enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-15/alquilo-un-piso-y-una-plaza-de-garaje-por-un-precio-global-puedo-actualizar-la-renta-de-cada-inmueble-por-separado.html",
+"resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/AEULBYLZMVACVA7G4IPPXQNQPE.JPG?auth=6fae3ee04523f23742e7c8057c2c06f596fa0b66ca948819f102122e61a1ff73",
+"fecha": "2026-12-15T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Los millonarios de la generación Z: entre el arte, los relojes, los bolsos y el vino",
+"enlace": "https://elpais.com/economia/negocios/2026-12-15/los-millonarios-de-la-generacion-z-entre-mas-arte-o-comprarse-una-casa.html",
+"resumen": "Los jóvenes adinerados se empiezan a separar de la pintura y buscan segmentos que encajen con la fortuna que heredarán de sus familias",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/GVY66UPBNNCOTMQKB7HI6TP47M.jpg?auth=4399ebf56341dbc88989fb4caa7c620f78412756bf2c182f671d3ecef5f59d81",
+"fecha": "2026-12-15T04:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Louzán premia a sus afines con 162.387 euros para que gestionen el hotel de la selección y arrojan unas pérdidas de medio millón de euros",
+"enlace": "https://elpais.com/deportes/futbol/2026-12-15/louzan-premia-a-sus-afines-con-162387-euros-para-que-gestionen-el-hotel-de-la-seleccion-y-arrojan-unas-perdidas-de-medio-millon-de-euros.html",
+"resumen": "El presidente de la extremeña, Sergio Merchán, reconoce los cobros y asegura que es a repartir entre el nuevo consejo de administración, impuesto tras la llegada del máximo mandatario del fútbol español",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/W5AVHVVX5NC7XMUIPAEPDZQOPM.jpg?auth=6d7c083bebaf733b65d42e640f5dddd568292593d4df6d4520a956d6821250c7",
+"fecha": "2026-12-15T04:30:00+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "\"Los cubanos viven en un estado continuo de alerta y supervivencia\": la crisis silenciosa que provoca el colapso económico de la isla",
+"enlace": "https://www.bbc.com/mundo/articles/c64gnjx5yw25o?at_medium=RSS&at_campaign=rss",
+"resumen": "La política de \"máxima presión\" del gobierno de Trump sobre Cuba ha empeorado una crisis energética que ya era grave.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+"fecha": "2026-12-15T04:29:32+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "España refuerza las reglas contra el blanqueo de capitales y pone el foco en las criptomonedas",
+"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-15/espana-refuerza-las-reglas-contra-el-blanqueo-de-capitales-y-pone-el-foco-en-las-criptomonedas.html",
+"resumen": "El futuro Gobierno tendrá hasta julio de 2027 para adaptar la ley al marco europeo y crear un fichero estatal de titulares de cuentas de activos digitales",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/TDMMUFDHO5HOPLI3JCWZGA7UFA.jpg?auth=1478c55fe40c963020efec293f3291ad290f50ae9bcd6395adbb8b743911d292",
+"fecha": "2026-12-15T04:25:00+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
+"titulo": "China’s economic activity falters in November",
+"enlace": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+"resumen": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T04:15:18+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Indra prepara la batalla del espacio europeo frente a Elon Musk para dar telefonía por satélite",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-15/indra-prepara-la-batalla-del-espacio-europeo-frente-a-elon-musk-para-dar-telefonia-por-satelite.html",
+"resumen": "Hispasat negocia con la Comisión Europea y teje alianzas industriales para disputar a Starlink el mercado de la telefonía satelital directa al móvil, en un proyecto estratégico que movilizará una inversión de varios miles de…",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ARBYGQNSNNDOHBVXCK24XL6WO4.jpg?auth=c21f63b6ba6eb9af32a8f1b918ca68d092c1932c45395f2e9888f9795f3e4e53",
+"fecha": "2026-12-15T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las constructoras españolas ven difícil acceder al plan nuclear francés mientras se colocan en Polonia y Reino Unido",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-15/las-constructoras-espanolas-ven-dificil-acceder-al-plan-nuclear-frances-mientras-se-colocan-en-polonia-y-reino-unido.html",
+"resumen": "Tubacex, IDOM y ENSA están entre las referencias que han trazado relación con la gala EDF para aprovechar la millonaria inversión proyectada en nuevos reactores",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/RFZRLQ4LXVLMXL3XXMNJW46KEY.jpg?auth=0fb33f4ab9a4f01a27a792840785b7f94a31af6299776925155ed17c71651d52",
+"fecha": "2026-12-15T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Pepa y Morenés se anticipan al mercado al poner a la venta su negocio de logística en exteriores",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-15/pepa-y-morenes-se-anticipan-al-mercado-al-poner-a-la-venta-su-negocio-de-logistica-en-exteriores.html",
+"resumen": "La gestora Stoneshield ha creado en los últimos tiempos una plataforma que ahora busca traspasar por 180 millones",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/3S2YOUCMPJF3DGOK5UMSSJED4A.png?auth=c6f3ab26e04e41a59b819f3d32f2a7bb77c6b943a487ee2d76bcb2c2cacb8afe",
+"fecha": "2026-12-15T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Wallbox ficha a un ex CaixaBank como director financiero tras su nuevo desplome bursátil",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-15/wallbox-ficha-a-un-ex-caixabank-como-director-financiero-tras-su-nuevo-desplome-bursatil.html",
+"resumen": "Las acciones de la empresa, participada por el Estado, han caído más de un 37% durante el último mes",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/43HQ4FP72FPA7CIKMTIVSTT3FE.jpg?auth=0c7f4132787132b19da6c45a4d105fca9dcc181509074ba4f831591540e26281",
+"fecha": "2026-12-15T04:15:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Del ahorro a la inversión: el desafío de poner el dinero a trabajar",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/del-ahorro-a-la-inversion-el-desafio-de-poner-el-dinero-a-trabajar.html",
+"resumen": "Expertos de Bestinver, la CNMV e IE Business School coinciden en que la educación financiera, el asesoramiento profesional y la planificación a largo plazo son claves para vencer el temor a invertir",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/2OC53IRRIZG7TG6VKTPHVK55FI.jpg?auth=4f461627ddeadeb8f3704b2806ce52c56ba02a8564d5296631f5ef25cae1925e",
+"fecha": "2026-12-15T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "US signs trade deals with Vietnam and India at G20",
+"enlace": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+"resumen": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+"fecha": "2026-12-15T04:05:57+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
 "titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
 "enlace": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
 "resumen": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
@@ -8430,19 +8875,6 @@
 "fecha": "2026-12-01T08:27:32+00:00",
 "temas": [
 "Comercio"
-]
-},
-{
-"titulo": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-"enlace": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
-"resumen": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-01T05:07:54+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
