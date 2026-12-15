@@ -1,5 +1,110 @@
 [
 {
+"titulo": "China's economy shows continued weakness in November as key economic indicators disappoint",
+"enlace": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+"resumen": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+"fuente": "CNBC Economy",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "",
+"fecha": "2026-12-15T03:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Read the email threatening to end the Lakers' TV deal",
+"enlace": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
+"resumen": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T03:17:51+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "De la Espriella rompe relaciones con Cuba y Nicaragua, y pide a sus diplomáticos abandonar Colombia",
+"enlace": "https://www.bbc.com/mundo/articles/cr62py335jvxo?at_medium=RSS&at_campaign=rss",
+"resumen": "De la Espriella acusó a los gobiernos de ambos países de violar los derechos humanos y refugiar a criminales.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/370b/live/9a54b820-f833-11f1-8da4-ff7f7dcc36e1.png",
+"fecha": "2026-12-15T03:07:18+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Juan Daniel Oviedo lanza advertencia por cambios al Soat y al diésel en la Ley de Rescate",
+"enlace": "https://www.portafolio.co/economia/gobierno/juan-daniel-oviedo-lanza-advertencia-por-cambios-al-soat-y-al-diesel-en-la-ley-de-rescate-508316",
+"resumen": "El exdirector del Dane cuestionó los artículos que trasladan decisiones del Gobierno a otras instancias.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/02/6b107db462619.r_d.857-247-0.jpeg",
+"fecha": "2026-12-15T02:13:09+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Abelardo de la Espriella informó que Colombia rompió relaciones con Cuba y Nicaragua",
+"enlace": "https://www.larepublica.co/economia/ruptura-de-relaciones-de-colombia-con-cuba-y-nicaragua-4547023",
+"resumen": "El presidente además explicó que recuperó 22.000 kilómetros cuadrados de aérea marítima en la delimitación de San Andrés, Providencia y Santa Catalina y un recorte de estado de $17 billones",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T01:59:04+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Ponencia de la Ley de Rescate propone nuevos impuestos al sistema eléctrico nacional",
+"enlace": "https://www.larepublica.co/economia/nueva-ponencia-de-la-ley-de-rescate-propone-nuevos-impuestos-al-sistema-electrico-4546919",
+"resumen": "Los ponentes plantean crear una nueva subcuenta dentro del Fondes, además de posponer los gravámenes a la cerveza y suprimir la exención del IVA a vehículos de carga",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-15T01:48:01+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Gobierno anuncia nuevo recorte de $3,2 billones y eleva ajuste del gasto a $17 billones",
+"enlace": "https://www.portafolio.co/economia/gobierno/gobierno-anuncia-nuevo-recorte-de-3-2-billones-y-eleva-ajuste-del-gasto-a-17-billones-508315",
+"resumen": "Abelardo De La Espriella firmó un decreto para reducir el gasto público.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0a35380d75f.r_d.1496-429-0.jpeg",
+"fecha": "2026-12-15T01:46:46+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Ley de Rescate Económico cambia antes de su votación: estos son los ajustes que llegarían al segundo debate",
+"enlace": "https://www.portafolio.co/economia/gobierno/ley-de-rescate-economico-cambia-antes-de-su-votacion-estos-son-los-ajustes-que-llegarian-al-segundo-debate-508314",
+"resumen": "Los cambios llegan en materia de ajustes en IVA, impuestos al consumo y suman dos artículos sobre energía.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/10/6b1b512c7adf7.r_d.577-331-0.webp",
+"fecha": "2026-12-15T01:28:05+00:00",
+"temas": [
+"Energía y materias primas",
+"Fiscal y deuda"
+]
+},
+{
 "titulo": "Ley de Competitividad no se votará en 2026: Gobierno prioriza proyecto de Rescate Económico",
 "enlace": "https://www.portafolio.co/economia/gobierno/ley-de-competitividad-no-se-votara-en-2026-gobierno-prioriza-proyecto-de-rescate-economico-508313",
 "resumen": "El ministro de Comercio confirmó que la votación quedó para el próximo año.",
