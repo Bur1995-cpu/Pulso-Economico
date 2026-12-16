@@ -1,5 +1,100 @@
 [
 {
+"titulo": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+"enlace": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
+"resumen": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T07:34:44+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Inflation unexpectedly held steady at 3.6% in November",
+"enlace": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+"resumen": "Figure comes ahead of Bank of England interest rate decision this week",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T07:33:25+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Las Bolsas no levantan cabeza y se prepararan para otra apertura negativa",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-16/la-bolsa-y-el-ibex-35.html",
+"resumen": "Los futuros del EuroStoxx 50 caen alrededor de medio punto porcentual mientras que los del Nasdaq avanzan un 1%",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/4CUMFVU665EYFKJZ2JBBRD5LYY.jpg?auth=7fad4ecf093e0db6b12327d3bcdc93faeebc73f10631937f14dbd8c19ce8cfc3",
+"fecha": "2026-12-16T07:27:43+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "UK inflation rate remains at 3.6%",
+"enlace": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+"resumen": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/09501600-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+"fecha": "2026-12-16T07:11:53+00:00",
+"temas": [
+"Inflación y empleo",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+"enlace": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+"resumen": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T07:10:07+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
+"enlace": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
+"resumen": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/ea5332e3e991ceb9035c58396b722bdda77ff23d/372_0_3044_2435/master/3044.jpg?width=140&quality=85&auto=format&fit=max&s=3fff82dbe661f0da7face828ee2944e1",
+"fecha": "2026-12-16T07:03:28+00:00",
+"temas": [
+"Inflación y empleo",
+"Bancos centrales",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+"enlace": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+"resumen": "El ‘Boletín Oficial del Estado’ detalla el suelo y el máximo de las prestaciones. También prorroga las cuotas de autónomos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/3YJJ7BGSS5HMVJZ44ZJS4KPFGY.jpg?auth=8aa0b6e10dc0d248ac4e62ecb785e24e6ea2adc944ca37324f7f0a64578ce37d",
+"fecha": "2026-12-16T06:50:20+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "'December is our harvest' - the traders making hay at the busiest time of year",
 "enlace": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
 "resumen": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
