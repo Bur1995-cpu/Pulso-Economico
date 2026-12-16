@@ -1,5 +1,45 @@
 [
 {
+"titulo": "Panorama en Colombia de cara al aumento de más de 10% del salario mínimo para 2027",
+"enlace": "https://www.larepublica.co/economia/panorama-en-colombia-de-cara-al-aumento-de-mas-de-10-del-salario-minimo-para-2027-4547982",
+"resumen": "Prodatos hizo un informe en la que alertó que esta subida es desigual para diferentes regiones, a pesar de un aumento de número de ocupados en el último año",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-16T02:18:23+00:00",
+"temas": [
+"Inflación y empleo",
+"América Latina"
+]
+},
+{
+"titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
+"enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
+"resumen": "El gobierno de Miguel Díaz-Canel no divulgó los nombres de los beneficiarios, pero dos medios reportaron la liberación de al menos cuatro presos políticos, entre ellos manifestantes del 11 de julio de 2021.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1f1a/live/43b17cd0-f8f4-11f1-b96f-392499922075.jpg",
+"fecha": "2026-12-16T01:42:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+"enlace": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+"resumen": "Trump said he discussed the allegations against Nvidia CEO Jensen Huang with Xi Jinping and blamed the controversy for hurting the U.S. economy.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T01:14:13+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
 "titulo": "Garamendi denuncia un “desfase” inversor de 20.000 millones en la red ferroviaria",
 "enlace": "https://www.expansion.com/economia/2026/12/16/garamendi-denuncia-desfase-inversor-20-000-millones-red-ferroviaria.html",
 "resumen": "El sector turístico es uno de los grandes motores de impulso de la economía española gracias a la “extraordinaria capacidad” de sus empresas para competir y atraer demanda en los mercados internacionales. Leer",
@@ -52,6 +92,19 @@
 ]
 },
 {
+"titulo": "Every UK household to pay £150 levy to fund the BBC",
+"enlace": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+"resumen": "Andy Burnham’s plan for broadcaster leaves him open to charge that he is raising costs for some struggling with the cost of living",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T00:18:37+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Tesco plans grocery deliveries by drone",
 "enlace": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
 "resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
@@ -60,6 +113,19 @@
 "region": "Global",
 "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
 "fecha": "2026-12-16T00:16:03+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Asia’s capex supercycle lives on",
+"enlace": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+"resumen": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T00:01:03+00:00",
 "temas": [
 "Economía"
 ]
