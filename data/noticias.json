@@ -1,5 +1,109 @@
 [
 {
+"titulo": "Garamendi denuncia un “desfase” inversor de 20.000 millones en la red ferroviaria",
+"enlace": "https://www.expansion.com/economia/2026/12/16/garamendi-denuncia-desfase-inversor-20-000-millones-red-ferroviaria.html",
+"resumen": "El sector turístico es uno de los grandes motores de impulso de la economía española gracias a la “extraordinaria capacidad” de sus empresas para competir y atraer demanda en los mercados internacionales. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/04/17963872154789.jpg",
+"fecha": "2026-12-16T01:03:26+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+"enlace": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+"resumen": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+"fuente": "CNBC Economy",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "",
+"fecha": "2026-12-16T01:02:27+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Continúa la tensión entre Colombia y China: Cancillería lanza fuerte advertencia al embajador y cuestiona su papel",
+"enlace": "https://www.portafolio.co/economia/gobierno/continua-la-tension-entre-colombia-y-china-cancilleria-lanza-fuerte-advertencia-al-embajador-y-cuestiona-su-papel-508399",
+"resumen": "La Cancillería rechazó sus pronunciamientos por considerarlos una injerencia en asuntos internos.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/15/6b21da6947609.png",
+"fecha": "2026-12-16T00:34:07+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
+"enlace": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
+"resumen": "El presidente de Estados Unidos se abre a pactar salvaguardas para la IA con China, vaticina un cambio de régimen en Cuba en los próximos dos años y carga contra Zelenski por no convocar elecciones. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973809869034.jpg",
+"fecha": "2026-12-16T00:29:50+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Tesco plans grocery deliveries by drone",
+"enlace": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+"resumen": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90c7/live/dc3c7570-f883-11f1-9aef-8f395e25563d.jpg",
+"fecha": "2026-12-16T00:16:03+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "SIC multa a Claro con más de $2.800 millones por usar números telefónicos para publicidad: ¿qué dijo la compañía?",
+"enlace": "https://www.portafolio.co/economia/sic-multa-a-claro-con-mas-de-2-800-millones-por-usar-numeros-telefonicos-para-publicidad-que-dijo-la-compania-508397",
+"resumen": "La multa se produce por utilizar números del Plan Nacional de Numeración para contactar usuarios sin autorización.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/03/04/69a83e95c1e93.r_d.325-213-1.jpeg",
+"fecha": "2026-12-15T23:51:48+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Sánchez estudia renovar las ayudas por la guerra de Irán en su último Consejo de Ministros el lunes",
+"enlace": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
+"resumen": "Moncloa asegura que los decretos aprobados el próximo lunes serán llevados al Pleno resultante del 29-N, que se constituirá el miércoles. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973776380785.jpg",
+"fecha": "2026-12-15T23:34:03+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Jim Cramer shares three rules for navigating this brutal stock market",
+"enlace": "https://www.cnbc.com/2026/12/15/jim-cramer-shares-three-rules-for-navigating-this-brutal-stock-market.html",
+"resumen": "CNBC's Jim Cramer urged investors to exercise patience in a volatile stock market.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-15T23:28:08+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
 "enlace": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
 "resumen": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
@@ -8,6 +112,32 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-15T23:16:17+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+"enlace": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
+"resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/838e/live/f4521670-f8dc-11f1-bb3a-cfb239a1c471.jpg",
+"fecha": "2026-12-15T23:15:48+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Dentro del G20: Trump blinda más de 100 kilómetros de Florida para una cumbre con la que hace caja",
+"enlace": "https://www.expansion.com/economia/2026/12/16/g20-trump-blinda-100-kilometros-florida-cumbre-caja.html",
+"resumen": "El presidente de EEUU ha organizado la cumbre de líderes en su club de golf de Miami, donde todos los productos y servicios se venden bajo la marca Trump. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764586277.jpg",
+"fecha": "2026-12-15T23:14:26+00:00",
 "temas": [
 "Economía"
 ]
@@ -36,6 +166,19 @@
 "fecha": "2026-12-15T23:07:00+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Bogotá propone acelerar los procesos por hurto de celulares y fleteo: así funcionaría la nueva ley",
+"enlace": "https://www.portafolio.co/economia/regiones/bogota-propone-acelerar-los-procesos-por-hurto-de-celulares-y-fleteo-asi-funcionaria-la-nueva-ley-508396",
+"resumen": "El proyecto busca reducir de dos años o más a pocos meses los procesos por delitos de alto impacto.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/05/17/6647bdad62138.png",
+"fecha": "2026-12-15T23:06:44+00:00",
+"temas": [
+"América Latina"
 ]
 },
 {
@@ -11261,19 +11404,6 @@
 "temas": [
 "Bancos centrales",
 "Inflación y empleo"
-]
-},
-{
-"titulo": "Could hackers take control of your car?",
-"enlace": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-"resumen": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
-"fecha": "2026-12-02T00:49:42+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
