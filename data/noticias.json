@@ -1,5 +1,84 @@
 [
 {
+"titulo": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+"enlace": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+"resumen": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T19:33:04+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
+"titulo": "Aena sufrió un ataque informático el lunes 14 sin impacto en la operación de los aeropuertos",
+"enlace": "https://elpais.com/economia/2026-12-16/aena-sufrio-un-ataque-informatico-el-lunes-14-sin-impacto-en-la-operacion-de-los-aeropuertos.html",
+"resumen": "La compañía pública denuncia el caso, en el que se ha visto comprometida al menos la plataforma de reservas de los aparcamientos",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/L6PFDV4ZIFDJZIKXXI4A6AAWQA.JPG?auth=834c47bd8a716411310ef85ba3bd6c8b99bf2bcb549e0894d4a0a860f8bddb8a",
+"fecha": "2026-12-16T19:24:29+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+"enlace": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+"resumen": "A missed RMD costs the average person more than $1,000 in IRS penalties that could be avoided.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-64287415",
+"fecha": "2026-12-16T19:12:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Repsol se alía con las indias Reliance y ONGC Videsh para reactivar operaciones en Venezuela",
+"enlace": "https://elpais.com/america/2026-12-16/repsol-se-alia-con-las-indias-reliance-y-ongc-videsh-para-reactivar-operaciones-en-venezuela.html",
+"resumen": "La empresa española detalla que el acuerdo le permitirá “elevar la producción bruta de crudo en el país en un 50% en un año y triplicarla en un periodo de tres años”",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/EDOG4IO4XRLENL4JRGAYFGCMDQ.jpg?auth=29e583f28f3c524ed0ea969e4dbc70fc92380e4897cb88bb1eae55e3865515df",
+"fecha": "2026-12-16T18:53:43+00:00",
+"temas": [
+"Energía y materias primas",
+"América Latina"
+]
+},
+{
+"titulo": "Banano colombiano: exportaciones crecen, pero las pérdidas por clima cambian el rumbo del sector en 2026",
+"enlace": "https://www.portafolio.co/economia/agro/banano-colombiano-exportaciones-crecen-pero-las-perdidas-por-clima-cambian-el-rumbo-del-sector-en-508455",
+"resumen": "Asbama reportó una caída de 31,9 % en las ventas externas del Caribe entre julio y septiembre de este año.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/29/6ae3af0b62ef4.png",
+"fecha": "2026-12-16T18:53:39+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Bond-market warnings about an economic slowdown are growing louder by the day",
+"enlace": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+"resumen": "Credit spreads are pushing higher, as pain in markets spreads beyond stocks.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-98106607",
+"fecha": "2026-12-16T18:49:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
 "enlace": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
 "resumen": "El supervisor reclama cambios en la información a los clientes y una revisión de las políticas",
@@ -129,6 +208,19 @@
 "temas": [
 "América Latina",
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "MPR preview: Bank of Japan’s December meeting",
+"enlace": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
+"resumen": "The FT’s guide on what to look out for on December 18",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T18:10:07+00:00",
+"temas": [
+"Bancos centrales"
 ]
 },
 {
@@ -525,6 +617,19 @@
 {
 "titulo": "La Dian confirmó una nueva subasta de artículos y joyas aprhendidas o decomisadas",
 "enlace": "https://www.larepublica.co/economia/la-dian-confirmo-una-nueva-subasta-de-joyas-aprhendidas-o-decomisadas-4548198",
+"resumen": "Esta subasta incluye una variedad de bienes que han sido aprehendidos, decomisados o declarados en abandono a favor de la Nación",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-16T16:13:02+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La Dian confirmó una nueva subasta de artículos y joyas aprehendidas o decomisadas",
+"enlace": "https://www.larepublica.co/economia/la-dian-confirmo-una-nueva-subasta-de-joyas-aprehendidas-o-decomisadas-4548198",
 "resumen": "Esta subasta incluye una variedad de bienes que han sido aprehendidos, decomisados o declarados en abandono a favor de la Nación",
 "fuente": "La República",
 "idioma": "es",
