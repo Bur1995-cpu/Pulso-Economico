@@ -1,5 +1,58 @@
 [
 {
+"titulo": "Andy Burnham advierte de que un ciberataque asistido por IA podría bloquear las retiradas de efectivo de los cajeros",
+"enlace": "https://elpais.com/economia/2026-12-16/andy-burnham-advierte-de-que-un-ciberataque-asistido-por-ia-podria-bloquear-las-retiradas-de-efectivo-de-los-cajeros.html",
+"resumen": "El primer ministro británico afirma que su Gobierno está haciendo “todo lo posible para evitar que eso suceda”",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/UUSJSCXWERJITLMZFHVVNGBKXM.jpg?auth=9763c597275c2b12778cd733aa6b39e5d3bd486a53422266ef00086cd2c1ef37",
+"fecha": "2026-12-16T08:37:49+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La compraventa de viviendas se desploma un 22,4% en octubre",
+"enlace": "https://elpais.com/economia/vivienda/2026-12-16/la-compraventa-de-viviendas-se-desploma-un-224-en-octubre.html",
+"resumen": "Las 52.172 operaciones registradas dejan el balance de los diez primeros meses del año un 5,7% por debajo del que se dio en 2025, según el INE",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ZBWIPOHQRJDQLLSV5IMHERE4DA.jpg?auth=27dacf00871fb8aa7af5f587ec3338c1f43fb347bc64cf71b2597282d5b965c0",
+"fecha": "2026-12-16T08:22:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "November inflation data adds to case for a BoE December hold",
+"enlace": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+"resumen": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-16T07:59:50+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Renta 4 cierra uno de los dos ‘hedge funds’ españoles de criptomonedas",
+"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-16/renta-4-cierra-uno-de-los-dos-hedge-funds-espanoles-de-criptomonedas.html",
+"resumen": "La gestora liquida su vehículo al quedarse por debajo del patrimonio mínimo. La firma asegura que el interés de los inversores ha virado hacia la compraventa directa de los activos digitales",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/HMP7AMGMPVEEZHRONIAMCWUUFQ.jpg?auth=c88aea60c8ddb0c032115e024106d0dac13f737265f2c7aa9ca7a4a262971d1e",
+"fecha": "2026-12-16T07:59:32+00:00",
+"temas": [
+"Mercados",
+"Divisas y cripto"
+]
+},
+{
 "titulo": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
 "enlace": "https://www.cnbc.com/2026/12/16/us-treasurys-bonds-yields.html",
 "resumen": "Bond yields were flat Wednesday after yields fell for two straight sessions.",
@@ -482,6 +535,19 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/HERRN53NQZFR5A5255V6CBHUJU.jpg?auth=327d68f40837bd9be02f987990a9aa037931d4f848fcc3eb2e27dab3a8863bc4",
+"fecha": "2026-12-16T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+"enlace": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html",
+"resumen": "La sentencia de Kitchen recalca que la trama buscaba robar a Bárcenas material “incriminatorio” del partido y grabaciones del entonces presidente del Gobierno",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/W3IPUQJVVJGIRIK7S64EZBRHH4.jpg?auth=eed5ea136f2d00b0f78a6d8be8756ef35b158de3ba24579789ae20534e1ae880",
 "fecha": "2026-12-16T04:30:01+00:00",
 "temas": [
 "Economía"
@@ -1205,6 +1271,19 @@
 "temas": [
 "Mercados",
 "Comercio"
+]
+},
+{
+"titulo": "Las tres reglas de otro de los empresarios que han triunfado",
+"enlace": "https://elpais.com/economia/branded/el-poder-de-las-empresas/2026-12-15/las-tres-reglas-de-otro-de-los-empresarios-que-han-triunfado.html",
+"resumen": "‘El poder de las empresas, el pódcast de los que hacen’, cierra temporada con un resumen de los caminos que han llevado al éxito a dos docenas de emprendedores. Sus reflexiones conforman un valioso manual sobre qué hacer y qué no…",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/U43ONYLGZBCDPLQ6QWCIH745HU.jpg?auth=3f93d7f0f42ccdc78d7246e503050b78d4397ec7ff64bfbd22c1f7cda31a238c",
+"fecha": "2026-12-15T20:22:55+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -12139,20 +12218,6 @@
 "fecha": "2026-12-02T09:18:21+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-"enlace": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-"resumen": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-02T08:28:24+00:00",
-"temas": [
-"Bancos centrales",
-"Inflación y empleo"
 ]
 }
 ]
