@@ -1,5 +1,110 @@
 [
 {
+"titulo": "FCC vende el 51% de Aqualia a su socio IFM por 2.900 millones",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-17/fcc-vende-el-51-de-aqualia-a-su-socio-ifm-por-2900-millones.html",
+"resumen": "El fondo australiano alcanza el 100% de la compañía de aguas y tiene un plan para invertir 1.000 millones en infraestrucuras hídricas en España",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/YGOMKPQ53ZJ2PJTIWDC4G6YTBA.jpg?auth=8f8dcb00acc40b82d72f0fc5b890d9a2004c16d4cb4269717001f7cf4e63c1d0",
+"fecha": "2026-12-17T06:50:50+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Thursday briefing: Britain struggles to stick to 10-year plans, so why do we bother?",
+"enlace": "https://www.theguardian.com/world/2026/dec/17/thursday-briefing-britain-struggles-to-stick-to-10-year-plans-so-why-do-we-bother",
+"resumen": "In today’s newsletter: Long-term plans have often been derided as political vanity projects, but with public services under pressure and voters weary of short-termism, Burnham hopes to prove his blueprint is different Good…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/a0c341b6885db98f21de735c4544233c88778090/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=ab9e911271ea5a2e78513b5a5dd803fd",
+"fecha": "2026-12-17T06:42:20+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "'Life saver' soft play centres close as costs rise",
+"enlace": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+"resumen": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b78/live/eb5bdf90-f951-11f1-a11e-7d1d67700488.jpg",
+"fecha": "2026-12-17T06:31:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+"enlace": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+"resumen": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
+"fecha": "2026-12-17T06:22:05+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Las Bolsas europeas apuntan a subidas del 1% en la preapertura",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-17/la-bolsa-y-el-ibex-35.html",
+"resumen": "El sector tecnológico recupera y la atención está hoy en la reunión del BCE y del Banco de Inglaterra",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691",
+"fecha": "2026-12-17T06:17:28+00:00",
+"temas": [
+"Mercados",
+"Bancos centrales"
+]
+},
+{
+"titulo": "El Gobierno vasco moviliza 1.000 millones de capital privado en el primer año de su plan de inversión empresarial",
+"enlace": "https://www.expansion.com/empresas/2026/12/17/gobierno-vasco-moviliza-1-000-millones-capital-privado-primer-ano-plan-inversion-empresarial.html",
+"resumen": "El Instituto Vasco de Finanzas ha desembolsado 500 millones en 33 operaciones y la estrategia Euskadi Eraldatuz 2030 alcanza ya un tercio del objetivo fijado Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17974873461009.jpg",
+"fecha": "2026-12-17T06:02:39+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+"enlace": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+"resumen": "With AI demand showing no signs of slowing, customers are assessing how to ensure data centers get built amid the changing financing environment.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T06:00:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Se reanuda la alta velocidad entre Sevilla y Madrid, con la tranquilidad entre los viajeros: “El alarmismo lo han puesto los políticos”",
+"enlace": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
+"resumen": "El primer tren que retoma el trayecto, tras 50 días suspendido por el accidente de Urda, sale puntual, aunque con menos pasajeros de lo habitual",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/HJTT3CAHMFCXNDJHMY2JXVVSAA.jpg?auth=05c48f3297f62e17df5f5fa77193e5a576b408ce1346181d8503dd7d91d8f841",
+"fecha": "2026-12-17T05:49:57+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "FirstFT: US and UK banks enjoy $2.2tn boost from deregulation",
 "enlace": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
 "resumen": "Also in today’s newsletter: Burnham’s 10-year plan for Britain and Gulf diplomacy",
