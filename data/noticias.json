@@ -1,5 +1,111 @@
 [
 {
+"titulo": "Nuevo acuerdo con EE.UU. beneficiaría a las flores y presionaría al arroz y al pollo",
+"enlace": "https://www.larepublica.co/economia/nuevo-acuerdo-con-ee-uu-beneficiaria-a-las-flores-y-presionaria-al-arroz-y-al-pollo-4549195",
+"resumen": "El balance de este nuevo anuncio con Estados Unidos, según el exministro de Agricultura, Andrés Valencia, deja ganadores y perdedores.",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-17T19:36:21+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Congreso otorga facultades de seis meses al Presidente para fusionar y suprimir entidades públicas ¿Cómo funciona?",
+"enlace": "https://www.portafolio.co/economia/gobierno/congreso-otorga-facultades-de-seis-meses-al-presidente-para-fusionar-y-suprimir-entidades-publicas-como-funciona-508552",
+"resumen": "El Gobierno deberá rendir informe al Congreso a los tres meses de vencerse sus facultades extraordinarias.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/27/6b0a35380d75f.r_d.1496-429-0.jpeg",
+"fecha": "2026-12-17T19:24:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Aumento del 10,1 % en el salario mínimo no sería el mayor golpe para las empresas: estos costos subirían más",
+"enlace": "https://www.portafolio.co/economia/empleo/aumento-del-10-1-en-el-salario-minimo-no-seria-el-mayor-golpe-para-las-empresas-estos-costos-subirian-mas-508549",
+"resumen": "El auxilio de transporte aumentó 18,1 %, mientras la reforma tributaria podría encarecer la contratación.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/12/30/69544c656044d.jpeg",
+"fecha": "2026-12-17T19:23:47+00:00",
+"temas": [
+"Inflación y empleo",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Nvidia options did something interesting during Lutnick's testimony",
+"enlace": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+"resumen": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T19:19:18+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
+"titulo": "Congreso avanza en la aprobación del articulado completo de la Ley de Rescate Económico",
+"enlace": "https://www.larepublica.co/economia/congreso-avanza-en-la-aprobacion-del-articulado-completo-de-la-ley-de-rescate-economico-4549176",
+"resumen": "En la sesión del miércoles se avanzó con poco más de 20% del articulado con la aprobación de las facultades especiales para el Presidente entre las principales",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-17T19:15:54+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cybersecurity stocks could see another huge year in 2027 — and these three are favored picks",
+"enlace": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
+"resumen": "Companies will have to beef up their defenses against cybersecurity attacks, favoring big names in the space.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-48367552",
+"fecha": "2026-12-17T19:15:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "La población de EE.UU. creció al ritmo más bajo registrado en su historia porque más personas se marchan del país de las que llegan",
+"enlace": "https://www.bbc.com/mundo/articles/c31744ppr581o?at_medium=RSS&at_campaign=rss",
+"resumen": "Los nuevos datos de la Oficina del Censo de Estados Unidos abarcan un período en el cual el presidente Donald Trump ejecutó una campaña contra la migración.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3a51/live/7667c650-fa31-11f1-b7e9-fba478f7680d.jpg",
+"fecha": "2026-12-17T19:06:23+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El salario mínimo subió 10,1%: contratar a un trabajador en Colombia podría costar más de $3 millones",
+"enlace": "https://www.portafolio.co/economia/el-salario-minimo-subio-10-1-contratar-a-un-trabajador-en-colombia-podria-costar-mas-de-3-millones-508548",
+"resumen": "Los empleadores no solo pagarán el sueldo básico, también deben cubrir seguridad social y prestaciones sociales.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/04/08/69d6d44100431.png",
+"fecha": "2026-12-17T18:47:22+00:00",
+"temas": [
+"Inflación y empleo",
+"América Latina"
+]
+},
+{
 "titulo": "A bordo del primer AVE Madrid-Sevilla tras la tragedia de Urda: “Hoy es más seguro que hace tres meses”",
 "enlace": "https://elpais.com/espana/2026-12-17/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-urda-hoy-es-mas-seguro-que-hace-tres-meses.html",
 "resumen": "La mayoría de los pasajeros viajó sin miedo, a pesar de que el tren se detuvo, por un problema técnico, a la altura de Adamuz, donde ocurrió el primer accidente en enero",
@@ -8,6 +114,19 @@
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/TPETR4HCNJIRVHWUZFHEGTVLKQ.jpg?auth=1637c289348247fd6f42c07d0440df7571a9f2e46d3a2cca897212a690090f05",
 "fecha": "2026-12-17T18:31:05+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+"enlace": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+"resumen": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T18:19:59+00:00",
 "temas": [
 "Economía"
 ]
@@ -805,6 +924,19 @@
 "fecha": "2026-12-17T13:22:44+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Al Congreso aún le queda por debatir más de 70% de la reforma tributaria",
+"enlace": "https://www.larepublica.co/economia/al-congreso-aun-le-queda-por-debatir-mas-de-70-de-la-reforma-tributaria-4548949",
+"resumen": "Después de aprobarse un bloque de 35 artículos en Cámara, quedan otros 126 a la espera de debate y decisión",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-17T13:22:44+00:00",
+"temas": [
+"Fiscal y deuda"
 ]
 },
 {
