@@ -1,5 +1,96 @@
 [
 {
+"titulo": "Micron beats on earnings as revenue more than quadruples",
+"enlace": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+"resumen": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T21:29:23+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
+"titulo": "Visa anuncia nuevo gerente general para Colombia: Gustavo Turquia asumirá el cargo en 2027",
+"enlace": "https://www.portafolio.co/economia/visa-anuncia-nuevo-gerente-general-para-colombia-gustavo-turquia-asumira-el-cargo-en-508563",
+"resumen": "Tendrá como objetivo fortalecer el negocio de pagos digitales y ampliar las oportunidades de crecimiento.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/17/6b244a60afde0.r_d.662-213-1.jpeg",
+"fecha": "2026-12-17T21:17:59+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+"enlace": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+"resumen": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T21:15:30+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "‘Caída es una palabra muy suave para lo que ocurrió con el Icetex’: rector de La Sabana sobre el crédito educativo",
+"enlace": "https://www.portafolio.co/economia/caida-es-una-palabra-muy-suave-para-lo-que-ocurrio-con-el-icetex-rector-de-la-sabana-sobre-el-credito-educativo-508546",
+"resumen": "La universidad sumó préstamos y ayudas a sus becas, y reporta más de 40 % de alumnos de estratos 1 a 3.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/17/6b243dd0172f1.png",
+"fecha": "2026-12-17T20:55:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+"enlace": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+"resumen": "Options dealers are primed to help push stocks higher.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-73876492",
+"fecha": "2026-12-17T20:43:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "\"Volver a tener competitividad en el acceso al mercado de las flores es buena noticia\"",
+"enlace": "https://www.larepublica.co/economia/volver-a-tener-competitividad-en-el-acceso-al-mercado-de-las-flores-es-buena-noticia-4549224",
+"resumen": "Para María Claudia Lacouture, presidenta de AmCham Colombia, el beneficio podría concentrarse inicialmente en las flores, las artesanías, los textiles y las confecciones",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-17T20:40:03+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "‘El mar no es problema, el problema es que no lo sabemos administrar’: director general marítimo de Colombia",
+"enlace": "https://www.portafolio.co/economia/gobierno/el-mar-no-es-problema-el-problema-es-que-no-lo-sabemos-administrar-director-general-maritimo-de-colombia-508545",
+"resumen": "Cerca de diez millones de personas están ligadas a la economía del mar en Colombia, según cálculos de la Dimar.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/17/6b243bcf92f59.png",
+"fecha": "2026-12-17T20:40:00+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "Salario mínimo 2027 traerá 222.000 pesos adicionales a trabajadores: tres recomendaciones para mejorar las finanzas",
 "enlace": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-traera-222-000-pesos-adicionales-a-trabajadores-tres-recomendaciones-para-mejorar-las-finanzas-508558",
 "resumen": "Fincomercio recomienda destinar parte del alza del mínimo en 2027 al ahorro familiar.",
@@ -16881,19 +16972,6 @@
 "fecha": "2026-12-04T00:14:54+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "The big November jobs report will be released Friday. Here's what to expect",
-"enlace": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-"resumen": "Nonfarm payrolls likely expanded by 86,000 during the month, following the October surge of 165,000.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-03T21:28:10+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
