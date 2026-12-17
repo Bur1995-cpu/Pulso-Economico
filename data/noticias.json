@@ -1,5 +1,137 @@
 [
 {
+"titulo": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+"enlace": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+"resumen": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T11:32:08+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El Santander recibe la autorización del BCE para aplicar el ‘compromiso danés’ en el negocio de seguros",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-17/el-santander-recibe-la-autorizacion-del-bce-para-aplicar-el-compromiso-danes-en-el-negocio-de-seguros.html",
+"resumen": "Permitirá al banco un tratamiento “más eficiente” del capital de la actividad aseguradora del grupo",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/MDMK3VB5Q5KF3AI67IFPCHPQ3E.jpg?auth=43d55c6e993fe690182fd2c68df2c2676da6ca13561ee11995841cfc5f2fe0cc",
+"fecha": "2026-12-17T11:30:51+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
+"titulo": "China abre una investigación preliminar sobre subsidios a tres empresas de la Unión Europea",
+"enlace": "https://elpais.com/economia/2026-12-17/china-abre-una-investigacion-preliminar-sobre-subsidios-a-tres-empresas-de-la-union-europea.html",
+"resumen": "La decisión se conoce después de que el presidente Xi Jinping advirtiera a Bruselas en contra de ir demasiado lejos para reducir dependencias en materiales críticos",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/EMYOWYSWO5PTZKOSB26WDLVB7E.jpg?auth=8b0fb65f3c7f086775db326b2d17cd0f36c839c103e3da11d5adae5c8b9491c9",
+"fecha": "2026-12-17T11:28:24+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Amazon’s CEO says AWS can become a $1 trillion business — if it can stomach a $220 billion bill first",
+"enlace": "https://www.marketwatch.com/story/amazons-ceo-says-aws-can-become-a-1-trillion-business-if-it-can-stomach-a-220-billion-bill-first-5507d5e1?mod=mw_rss_topstories",
+"resumen": "Andy Jassy, chief executive of Amazon said AWS and the company’s retail business could both deliver annual revenue of $1 trillion in the next 10 to 20 years.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-99631959",
+"fecha": "2026-12-17T11:26:00+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
+"titulo": "Bond investors aren’t getting paid enough for deficit risks and the AI debt market is ‘shaky,’ warns the founder of a $21 billion hedge fund",
+"enlace": "https://www.marketwatch.com/story/bond-investors-arent-getting-paid-enough-for-deficit-risks-and-the-ai-debt-market-is-shaky-warns-the-founder-of-a-21-billion-hedge-fund-4b7120b9?mod=mw_rss_topstories",
+"resumen": "Investors in bonds are getting far too little compensation for the risks they’re taking given ballooning deficits and sticky inflation, the founder of a $21 billion hedge-fund manager says.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-70723665",
+"fecha": "2026-12-17T11:26:00+00:00",
+"temas": [
+"Mercados",
+"Inflación y empleo",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Aseguradoras suman $2,87 billones tras terremoto; Risaralda concentra 42,2% de los pagos nacionales",
+"enlace": "https://www.portafolio.co/economia/gobierno/aseguradoras-suman-2-87-billones-tras-terremoto-risaralda-concentra-42-2-de-los-pagos-nacionales-508502",
+"resumen": "Cuatro regiones reúnen el 94,8% de indemnizaciones y anticipos reportados al 10 de diciembre por las aseguradoras.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/13/6af72b3b67f6c.png",
+"fecha": "2026-12-17T11:21:07+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "A cuentagotas avanza la aprobación de la Ley de Rescate Económico en plenarias del Congreso",
+"enlace": "https://www.portafolio.co/economia/crecimiento/a-cuentagotas-avanza-la-aprobacion-de-la-ley-de-rescate-economico-en-plenarias-del-congreso-508501",
+"resumen": "Senado y Cámara avanzan en la votación de los artículos, tras la aprobación de la ponencia. Así va el trámite.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/10/6b1b5142bcc17.webp",
+"fecha": "2026-12-17T11:16:02+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La Seguridad Social lo confirma: si un pensionista fallece, la pensión de ese mes se paga completa y la parte proporcional de la paga extra es para los herederos",
+"enlace": "https://www.expansion.com/economia/2026/12/17/seguridad-social-confirma-pensionista-fallece-pension-ese-mes-paga-completa-parte-proporcional-paga-extra-herederos.html",
+"resumen": "Cuando un pensionista fallece, aún le corresponde el último mes de su pensión y la parte proporcional de la paga extra. Ese dinero se suma a la herencia. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/17/17975057470550.jpg",
+"fecha": "2026-12-17T11:09:14+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
+"enlace": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+"resumen": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4397/live/27b8f070-fa08-11f1-9bd3-41cc38a77406.jpg",
+"fecha": "2026-12-17T11:04:38+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "\"Nos despedimos de ella porque pensábamos que se moría\": la bebé española salvada gracias a unos diminutos pulmones de una donante",
+"enlace": "https://www.bbc.com/mundo/articles/cmkg5548dg5eo?at_medium=RSS&at_campaign=rss",
+"resumen": "Julieta recibió un trasplante de ambos pulmones que le ha salvado la vida. Los órganos procedían de otra bebé que falleció a los tres días de nacer y que es considerada la donante más joven del mundo.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1d95/live/893353f0-fa0c-11f1-9bd3-41cc38a77406.jpg",
+"fecha": "2026-12-17T10:39:50+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "El ‘rally’ de Anthropic reabre la vía para la salida a Bolsa de OpenAI, que debe convencer de su crecimiento",
 "enlace": "https://elpais.com/economia/2026-12-17/el-rally-de-anthropic-reabre-la-via-para-la-salida-a-bolsa-de-openai-que-debe-convencer-de-su-crecimiento.html",
 "resumen": "La creadora de Claude supera en capitalización a Meta y Broadcom tras dispararse más de un 60% desde su debut en el mercado",
@@ -63,6 +195,19 @@
 "fecha": "2026-12-17T10:05:04+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "China signals extension of US trade war truce",
+"enlace": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
+"resumen": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-17T10:04:44+00:00",
+"temas": [
+"Comercio"
 ]
 },
 {
