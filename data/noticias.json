@@ -1,5 +1,32 @@
 [
 {
+"titulo": "Volvo acelera la reestructuración: vende a Geely su fábrica en Bélgica y una planta en China",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-18/volvo-acelera-la-reestructuracion-vende-a-geely-su-fabrica-en-belgica-y-una-planta-en-china.html",
+"resumen": "La futura empresa conjunta permitirá al grupo sueco concentrar su actividad en cinco plantas en todo el mundo y ganar en eficiencia y flexibilidad operativa",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/EDQQMCKUJRLBLGPFXRTU3MLUKY.jpg?auth=dbd068f07ead82b8a2ece77fd752826183c9fdbedd304a81c063f4126ca81762",
+"fecha": "2026-12-18T14:06:18+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Reforma tributaria: quiénes pagarán más por salud en 2027 y cuáles serán los nuevos porcentajes",
+"enlace": "https://www.portafolio.co/economia/reforma-tributaria-quienes-pagaran-mas-por-salud-en-2027-y-cuales-seran-los-nuevos-porcentajes-508589",
+"resumen": "Trabajadores que superen tres salarios mínimos tendrán incrementos en su cotización, con tarifas de hasta 6,5 %.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/06/02/6a1ef86e96bc1.jpeg",
+"fecha": "2026-12-18T13:49:24+00:00",
+"temas": [
+"Inflación y empleo",
+"Fiscal y deuda"
+]
+},
+{
 "titulo": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
 "enlace": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
 "resumen": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
@@ -49,6 +76,19 @@
 "fecha": "2026-12-18T13:30:41+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Colombia lidera en América Latina el uso de chatbots en tareas: el 45 % de los estudiantes los usa cada semana",
+"enlace": "https://www.portafolio.co/economia/colombia-lidera-en-america-latina-el-uso-de-chatbots-en-tareas-el-45-de-los-estudiantes-los-usa-cada-semana-508587",
+"resumen": "Una IA ajustada al currículo, que da pistas y no respuestas, subió 13 puntos porcentuales las tareas completadas.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/09/6b1983b0e436a.jpeg",
+"fecha": "2026-12-18T13:30:00+00:00",
+"temas": [
+"América Latina"
 ]
 },
 {
@@ -18535,19 +18575,6 @@
 "temas": [
 "Inflación y empleo",
 "Bancos centrales"
-]
-},
-{
-"titulo": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-"enlace": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-"resumen": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-04T13:57:27+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
