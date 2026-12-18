@@ -1,5 +1,135 @@
 [
 {
+"titulo": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+"enlace": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+"resumen": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-18T13:49:13+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Tasas de interés se mantendrán inalteradas en 12,25% en la última junta del año",
+"enlace": "https://www.larepublica.co/economia/tasas-de-interes-se-mantendran-inalteradas-en-12-25-en-la-ultima-junta-del-ano-4549725",
+"resumen": "De las 16 entidades consultadas, 11 (68,8%) proyectan que la tasa permanecerá en 12,25%. En contraste, cuatro analistas esperan un incremento de 25 puntos básicos",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-18T13:37:11+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
+"titulo": "Airbnb tendría plazo para pagar impuesto al consumo, pero clínicas no logran alivio en parafiscales",
+"enlace": "https://www.portafolio.co/economia/gobierno/airbnb-tendria-plazo-para-pagar-impuesto-al-consumo-pero-clinicas-no-logran-alivio-en-parafiscales-508586",
+"resumen": "Andrés Forero comparó las condiciones dadas a la plataforma con la situación financiera de prestadores de salud.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/08/26/66cc836364dbf.png",
+"fecha": "2026-12-18T13:31:28+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Free activities for families over Christmas",
+"enlace": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
+"resumen": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1a3/live/d0d68ad0-f64a-11f1-998e-cbcd9eefb829.jpg",
+"fecha": "2026-12-18T13:30:41+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La trágica muerte de una moderadora de redes sociales en España y la lucha de su familia por justicia",
+"enlace": "https://www.bbc.com/mundo/articles/ckjwjjje796eo?at_medium=RSS&at_campaign=rss",
+"resumen": "La familia de Inés Mendoza afirmó que falleció a causa del trauma sufrido debido a su trabajo como moderadora.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/06e7/live/523c9460-f9fd-11f1-b462-6bbda1ac84cb.jpg",
+"fecha": "2026-12-18T13:24:07+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Fenómeno de El Niño sigue presionando: en Colombia hay 827 municipios en alerta por incendios",
+"enlace": "https://www.portafolio.co/economia/regiones/fenomeno-de-el-nino-sigue-presionando-en-colombia-hay-827-municipios-en-alerta-por-incendios-508585",
+"resumen": "El Ideam reporta 62 poblaciones antioqueñas y 47 cundinamarquesas en máxima contingencia presupuestal.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/08/25/6a8da599a6da4.r_d.386-901-0.jpeg",
+"fecha": "2026-12-18T13:20:49+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Woman struggles to raise cash to keep elderly warm",
+"enlace": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+"resumen": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a741/live/03e944f0-fae5-11f1-a65d-436487679be5.jpg",
+"fecha": "2026-12-18T13:17:13+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+"enlace": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+"resumen": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-45418197",
+"fecha": "2026-12-18T13:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El Supremo frena las indemnizaciones masivas por la reforma de Montoro en el impuesto de hidrocarburos",
+"enlace": "https://elpais.com/economia/2026-12-18/el-supremo-frena-las-indemnizaciones-masivas-por-la-reforma-de-montoro-en-el-impuesto-de-hidrocarburos.html",
+"resumen": "El alto tribunal obliga a las empresas a demostrar que sufrieron un perjuicio para recuperar el sobrecoste del tramo autonómico del tributo, declarado ilegal por la justicia europea",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/IOIG3QXVERAEDG7HNL2VQZZXFE.jpg?auth=1fb5c2d03bff5e46c8820c9ae6610606c3afe66513eec76bfa2d446566eabeaa",
+"fecha": "2026-12-18T13:13:33+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Cruzar la calle, enamorarse y trabajar: llegar a la vida adulta con discapacidad intelectual",
+"enlace": "https://elpais.com/economia/formacion/2026-12-18/cruzar-la-calle-enamorarse-y-trabajar-llegar-a-la-vida-adulta-con-discapacidad-intelectual.html",
+"resumen": "La Fundación A LA PAR acompaña a personas con discapacidad intelectual en la construcción de sus proyectos vitales, desde la formación y el empleo hasta la maternidad o la vida independiente",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/FFMJR7FNM5GKDGZC36WU6PDVC4.jpg?auth=17a578373aa01e124205510f0da14c6bb14929130f456aa4522d475ea5a79382",
+"fecha": "2026-12-18T13:09:09+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
 "titulo": "\"Estaba haciendo todo como se debe\": los partidarios de Trump que piden la liberación de un inmigrante nacido en El Salvador detenido por ICE",
 "enlace": "https://www.bbc.com/mundo/articles/cve87rkp2yg6o?at_medium=RSS&at_campaign=rss",
 "resumen": "Los republicanos de una zona rural de Arkansas que votó abrumadoramente por Donald Trump en 2024 se han sumado a los vecinos para pedir la liberación de Gerardo Hernández.",
@@ -67,6 +197,19 @@
 ]
 },
 {
+"titulo": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+"enlace": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+"resumen": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-18T12:10:24+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Luz verde de la Asamblea de Madrid a los Presupuestos de 2027, con un gasto récord de 32.911 millones",
 "enlace": "https://www.expansion.com/economia/2026/12/18/luz-verde-asamblea-madrid-presupuestos-2027-gasto-record-32-911-millones.html",
 "resumen": "La Comunidad de Madrid pone el broche a la legislatura con los Presupuestos más altos de su historia, que crecen un 7,3% respecto a las Cuentas de este año y pone el acento en las políticas sociales y las rebajas de impuestos…",
@@ -103,6 +246,19 @@
 "fecha": "2026-12-18T12:00:01+00:00",
 "temas": [
 "Mercados"
+]
+},
+{
+"titulo": "Airlines bet on the rich like never before to fuel profits for years to come",
+"enlace": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+"resumen": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-18T12:00:01+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -18391,33 +18547,6 @@
 "imagen": "",
 "fecha": "2026-12-04T13:57:27+00:00",
 "temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-"enlace": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-"resumen": "Labor department also revised down employment figures from past two months by a combined 78,000 fewer jobs The US lost 6,000 jobs in November, the first time the economy has seen job losses since July, though the unemployment…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/b0ef3d6df94771b225d78edf742dee0f9dbf5fdd/1_0_2999_2400/master/2999.jpg?width=140&quality=85&auto=format&fit=max&s=1c934ee1f85f57af9bc48c16bb7a90ca",
-"fecha": "2026-12-04T13:41:07+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Trump says he received phone call from Warsh ahead of Fed meeting",
-"enlace": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-"resumen": "Trump said the pair discussed the economy and the labor market.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-04T13:25:44+00:00",
-"temas": [
-"Bancos centrales",
 "Inflación y empleo"
 ]
 }
