@@ -1,5 +1,175 @@
 [
 {
+"titulo": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
+"enlace": "https://www.larepublica.co/economia/la-economia-crecio-solo-0-59-anual-en-octubre-por-un-rezago-en-el-agro-y-la-industria-4550333",
+"resumen": "El crecimiento de la economía en octubre fue el tercero más bajo en lo corrido de 2026. Según las cifras del Dane, los servicios evitaron la contracción",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-19T05:01:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Estos son los impuestos a tener en cuenta con la reforma tributaria aprobada en Congreso",
+"enlace": "https://www.larepublica.co/economia/estos-son-los-mpuestos-a-tener-en-cuenta-con-la-tributaria-aprobada-en-congreso-4550332",
+"resumen": "En el marco de las sesiones extraordinarias, el senado de la república votó 164 artículos, aprobó 148 y eliminó 13 disposiciones del proyecto original",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-19T05:01:23+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Alza al mínimo y desaceleración económica, cruciales en la subida de tasas del Emisor",
+"enlace": "https://www.larepublica.co/economia/alza-al-salario-minimo-y-desaceleracion-economico-cruciales-en-la-subida-de-tasas-del-emisor-4550094",
+"resumen": "El Banco de la República aclaró que mantiene su meta de inflación en 3% y estima alcanzarla en un periodo inferior a dos años; si no en 2027, se proyecta para 2028",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-19T05:01:01+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Qué es la singularidad de la IA, el momento en el que las máquinas serán más inteligentes que los humanos (y cómo sabremos si hemos llegado a ella)",
+"enlace": "https://www.bbc.com/mundo/articles/cmd911z8ye2vo?at_medium=RSS&at_campaign=rss",
+"resumen": "La posibilidad de que las máquinas desarrollen por sí solas otras cada vez más inteligentes plantea grandes oportunidades y riesgos para el futuro de la humanidad.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8c9d/live/81410a40-fa5a-11f1-8842-a7f17367fb32.jpg",
+"fecha": "2026-12-19T05:00:42+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+"enlace": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+"resumen": "El Ejecutivo en funciones prepara un gran paquete que aúna las prórrogas de los escudos antiquiebra y antiopa, y que tendrá que convalidar el nuevo Congreso con mayoría de PP y Vox",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/QJIGVRLNEJI6RIRFCKOXRVDWSQ.jpg?auth=0270cea5d162a77cbc6237c6161b07097b2f1e2e261b70fa73e676aed716d672",
+"fecha": "2026-12-19T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La nueva congelación de la cuota de los autónomos aleja las mejoras en su pensión",
+"enlace": "https://elpais.com/economia/2026-12-19/la-nueva-congelacion-de-la-cuota-de-los-autonomos-aleja-las-mejoras-en-su-pension.html",
+"resumen": "El Gobierno renuncia a subir las tarifas ante la falta de apoyos para hacerlo, pese a que patronales, sindicatos y casi todas las fuerzas parlamentarias acordaron llegar a la cotización por ingresos reales en 2032",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/OZ5YD5FYPBBHTHP3HYFAMV4RYI.jpg?auth=f84de0488ce2c6860019347161dfa41d1eee75887940390b64b1e2d6c41c934f",
+"fecha": "2026-12-19T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El alquiler se come más del 40% de nueve de cada diez salarios de convenio",
+"enlace": "https://elpais.com/economia/vivienda/2026-12-19/el-alquiler-se-come-mas-del-40-de-nueve-de-cada-diez-salarios-de-convenio.html",
+"resumen": "Un estudio de UGT revela que arrendar un piso de 60 metros cuadrados supera ampliamente el esfuerzo máximo recomendado y puede consumir toda la nómina en algunas ciudades",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/6X3TQQOARJEOZKXB3AVNRRUGKU.jpg?auth=b0820c9d98cf0bcfcf3a9fd403fa35893d38838ebf738e892054bf06b712ada5",
+"fecha": "2026-12-19T04:45:01+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Victorias de la regulación europea",
+"enlace": "https://elpais.com/economia/2026-12-19/victorias-de-la-regulacion-europea.html",
+"resumen": "Mientras Estados Unidos cede el control de la IA a las hiperescaladoras, la ley comunitaria prohíbe modelos sin supervisión humana y protege los datos personales",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/TWLVPOKJ6BFIZCGFH62SBYUY6M.jpg?auth=5171f6a30df171281ac151eb21ed565c9bf2aaa4ee881098f1fa6b0b0c18fc1e",
+"fecha": "2026-12-19T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Abascal tiende una trampa a Feijóo en Europa. El PP no puede caer en ella",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-19/abascal-tiende-una-trampa-a-feijoo-en-europa-el-pp-no-puede-caer-en-ella.html",
+"resumen": "Los ultras añoran una “Europa de las patrias” que tiene una historia sangrienta. Y quieren dar la vuelta a la construcción europea, un proyecto que tiene el sello de los grandes líderes conservadores",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JB4XRJZK4FD3BHGMIXCEQ7DMAI.jpg?auth=22edba1f1b1963f86185d511fe6cb710c8706b1fabb33c1368ce8d6773466ec1",
+"fecha": "2026-12-19T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Lutnick da más munición al Congreso de EE UU",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-19/lutnick-da-mas-municion-al-congreso-de-ee-uu.html",
+"resumen": "El escándalo de Nvidia une a demócratas y republicanos contra el Gobierno de Trump y amenaza con multiplicar las investigaciones",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/24E2XFNQ2JNZ7EHVVBALDFOIOY.jpg?auth=466cd64454e96f5c55cb5cb8515c59bd844484de39d1a567888ef659fc43f3a7",
+"fecha": "2026-12-19T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Los reyes de la banca italiana desatarán el miedo a quedarse fuera",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-19/los-reyes-de-la-banca-italiana-desataran-el-miedo-a-quedarse-fuera.html",
+"resumen": "La oleada de fusiones en el país transalpino transforma el mapa financiero europeo y anticipa nuevas operaciones",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/S46Z5DWJTNIW5NQKT6TP6INK5U.jpg?auth=9dd0eade4074bddd166ffa6c01bb4283ce6ec051ae6c70bcbc10b2f3d9ab61e9",
+"fecha": "2026-12-19T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El enfriamiento económico calienta el debate sobre los tipos",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-19/el-enfriamiento-economico-calienta-el-debate-sobre-los-tipos.html",
+"resumen": "La mejora de las previsiones de inflación para España refuerza la necesidad de cautela antes de volver a subir el precio del dinero",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/BPWRRZVGWRKVNCRVKU6JW3EV5A.jpg?auth=14f0f8eadf1921748be8f229b5986f01d467529c2e76ed005741454caea880f8",
+"fecha": "2026-12-19T04:40:00+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Los fondos de inversión cambian de tuberías",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-19/los-fondos-de-inversion-cambian-de-tuberias.html",
+"resumen": "2027 puede ser el año en que la ‘tokenización’ deje de ser una promesa tecnológica y empiece a transformar cómo se compran, se venden y se utilizan",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/2IHK3EOLEZFR5C46UI3KVYDR54.jpg?auth=385ab0251394a34186e79c595cabf499945ac51f6cc072987b78330241598a48",
+"fecha": "2026-12-19T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Una directiva, un reglamento y una nueva era para los pagos en Europa",
 "enlace": "https://cincodias.elpais.com/opinion/2026-12-19/una-directiva-un-reglamento-y-una-nueva-era-para-los-pagos-en-europa.html",
 "resumen": "La reforma obliga a las entidades de pago a revisar su licencia, su capital y sus sistemas antifraude",
@@ -20,6 +190,58 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/M3TZOSZETZAFZP5PSQJ5W7AUZA.JPG?auth=c71e0997e48e2d6707d1d91e8c50a66ff4fd22c0860570ec4358f06ab0ada440",
+"fecha": "2026-12-19T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Defensa, tecnología y bienestar: el difícil equilibrio de la Unión Europea",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-19/defensa-tecnologia-y-bienestar-el-dificil-equilibrio-de-la-union-europea.html",
+"resumen": "Bruselas trabaja para reducir las dependencias militares y tecnológicas del exterior mientras la insatisfacción de los jóvenes alimenta protestas en medio continente",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SBQG53LO2NHXHA2COEZETOEMDY.jpg?auth=fb73a57662bac9e7f24a1a114e6578eb1b8bffcd5d854e491aff5ec583161d91",
+"fecha": "2026-12-19T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Recetas que eviten el choque entre residentes y turistas",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-19/recetas-que-eviten-el-choque-entre-residentes-y-turistas.html",
+"resumen": "Lograr el equilibrio entre una actividad clave para la economía y el bienestar de la población requiere políticas de vivienda y planificación territorial",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/KWFY7AI5RRG6HJIOS23DI2EPOQ.jpg?auth=a13a9af78d4b4ecb033d0d8eaf5e46914243931f7102d3f29976e2b1ef9b0311",
+"fecha": "2026-12-19T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La UE se queda atrás, también en el desarrollo del coche autónomo",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-19/la-ue-se-queda-atras-tambien-en-el-desarrollo-del-coche-autonomo.html",
+"resumen": "Mientras Estados Unidos y China ya han puesto en circulación miles de vehículos sin conductor, Europa sigue en la fase de pruebas de esta tecnología",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/A7ZPN22XSRGCXP4RLVO6XZFHF4.jpg?auth=452acfef182111e66ba4cd494658bc34ce26c6c4e91d911566b77f1f7430a37c",
+"fecha": "2026-12-19T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El rearme español pone a prueba la capacidad productiva",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-19/el-rearme-espanol-pone-a-prueba-la-capacidad-productiva.html",
+"resumen": "La modernización abre una nueva etapa de inversión en España, mientras el sector reclama estabilidad y financiación",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/O5543LGWLFDXDNXJPXWKUJRMG4.jpg?auth=5bddab283614dd22118a29b81e4acd6452ba92a9b8111cf5c1015020e5a0b2a5",
 "fecha": "2026-12-19T04:30:01+00:00",
 "temas": [
 "Economía"
@@ -65,6 +287,19 @@
 ]
 },
 {
+"titulo": "Fabio Mancone (Lombard Odier) “Estamos más cerca de Hermès y de Patek Philippe que de UBS”",
+"enlace": "https://cincodias.elpais.com/fortunas/2026-12-19/fabio-mancone-lombard-odier-estamos-mas-cerca-de-hermes-y-de-patek-philippe-que-de-ubs.html",
+"resumen": "El director de marca de la entidad financiera sostiene que la banca privada suiza ha cambiado y ha empezado a sentir la necesidad de explicar al público por qué existe",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JKLFHZKTUVDUXBVDSW26VTUR74.jpg?auth=71720c6178d73a4b6673fc330a3147040fa6f9a8279d88f08282c127f2e7a592",
+"fecha": "2026-12-19T04:20:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "El caso Nvidia, el “espíritu animal” de Jensen Huang y los controles que vienen",
 "enlace": "https://cincodias.elpais.com/opinion/2026-12-19/el-caso-nvida-el-espiritu-animal-de-jenseng-huang-y-los-controles-en-el-ibex.html",
 "resumen": "La dialéctica entre el empresario visionario y los contrapesos dentro de la organización se ve ahora marcada por un nuevo vector, que abraza y condiciona todo el debate: la seguridad y la supervision de las personas críticas",
@@ -75,6 +310,58 @@
 "fecha": "2026-12-19T04:15:00+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Los nuevos gigantes tecnológicos ya buscan el billón de dólares de facturación con la magia de la IA",
+"enlace": "https://elpais.com/economia/2026-12-19/los-nuevos-gigantes-tecnologicos-ya-buscan-el-billon-de-dolares-de-facturacion-con-la-magia-de-la-ia.html",
+"resumen": "Anthropic, SpaceX y Amazon Web Services aventuran un crecimiento casi estratosférico con los nuevos negocios. Desafían el liderazgo de las tecnológicas tradicionales",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/47S6G22WXROCDHWKK2JC7YJA7E.jpg?auth=64813daca160efe7144bc2db6c439e46ddaf403ed590ed454dc794310adff4f8",
+"fecha": "2026-12-19T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El tope del Gobierno a la tarifa regulada del gas deja en el 10,6% una subida que sería del 42%",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-tarifa-regulada-del-gas-natural-subira-un-10-por-el-tope-que-fijo-el-gobierno-en-octubre.html",
+"resumen": "El usuario pagará a partir de abril las subidas reales de los dos trimestres",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/E66XAXKYKJH2PBAFI3B6PZJUF4.jpg?auth=83de88c0e00ba1f8f1d2d49fee5557f6f59744ce8b5f0b88ffb5f8d2a5507e3c",
+"fecha": "2026-12-19T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "ING abre la guerra por el ahorro en España: “El modelo donde la gente gana un tipo de interés cero no es bueno”",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-19/ing-abre-la-guerra-por-el-ahorro-en-espana-el-modelo-donde-la-gente-gana-un-tipo-de-interes-cero-no-es-bueno.html",
+"resumen": "La entidad pone el foco a crecer en el país tras la compra de Singular Bank y el pinchazo con Cetelem",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/GCRXLPCBYVGGZKHIBTRE3GHIHE.jpg?auth=75fa9bce23c9996483ac492c8f255144069824d06b6d9fc0fb9924990fca7a11",
+"fecha": "2026-12-19T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La subida de tipos de interés hasta el 2,75% reta a la inversión inmobiliaria",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-19/la-subida-de-tipos-de-interes-hasta-el-275-reta-a-la-inversion-inmobiliaria.html",
+"resumen": "El esfuerzo económico de las familias para contratar una hipoteca se incrementa, pero el sector percibe que no afectará a las compras por la alta demanda de vivienda",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/O4SOKFY5ERDPBKZAABU5SJOG5Q.jpg?auth=f0654b6e322099441d638d2e341876e1474d23cd6ddcdb17d43e178c3aa4574c",
+"fecha": "2026-12-19T04:13:00+00:00",
+"temas": [
+"Bancos centrales"
 ]
 },
 {
