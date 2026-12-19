@@ -1,5 +1,31 @@
 [
 {
+"titulo": "What's your total Christmas present spend?",
+"enlace": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+"resumen": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84c/live/1564c240-fa18-11f1-b462-6bbda1ac84cb.jpg",
+"fecha": "2026-12-19T06:39:30+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+"enlace": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+"resumen": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-19T06:00:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "La economía creció solo 0,59% anual en octubre por un rezago en el agro y la industria",
 "enlace": "https://www.larepublica.co/economia/la-economia-crecio-solo-0-59-anual-en-octubre-por-un-rezago-en-el-agro-y-la-industria-4550333",
 "resumen": "El crecimiento de la economía en octubre fue el tercero más bajo en lo corrido de 2026. Según las cifras del Dane, los servicios evitaron la contracción",
