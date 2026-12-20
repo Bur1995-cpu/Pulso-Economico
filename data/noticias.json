@@ -1,5 +1,96 @@
 [
 {
+"titulo": "Anuncian suspensión del Pico y Placa en Medellín del 23 de diciembre al 11 de enero",
+"enlace": "https://www.larepublica.co/economia/anuncian-suspension-del-pico-y-placa-en-medellin-del-23-de-diciembre-al-11-de-enero-4550981",
+"resumen": "Federico Gutiérrez, alcalde de Medellín, anunció que la medida de Pico y Placa se suspenderá en la capital antioqueña por temporada de fin de año",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-20T20:47:19+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+"enlace": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+"resumen": "If successful, the test will mark the first time SpaceX has recovered both stages on the same flight.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-20T20:45:23+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La temperatura más alta en diciembre fue de 42,2 °C registrada en Anichique en el Tolima",
+"enlace": "https://www.larepublica.co/economia/temperaturas-maximas-diciembre-de-2026-4550984",
+"resumen": "Entre el 1 y el 18 de diciembre de 2026 se registraron temperaturas máximas significativamente superiores a los valores históricos en diferentes regiones del país",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-20T20:39:42+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Gobierno cerró 2026 con emisiones de TES por $82,1 billones y prepara nuevas subastas para enero de 2027",
+"enlace": "https://www.portafolio.co/economia/gobierno-cerro-2026-con-emisiones-de-tes-por-82-1-billones-y-prepara-nuevas-subastas-para-enero-de-508691",
+"resumen": "La última operación del año fue una colocación no competitiva por $552.000 millones en títulos denominados en UVR.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/23/6adbe7f8b6f03.png",
+"fecha": "2026-12-20T20:06:44+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Estos barrios de Bogotá tendrán cortes de agua de hasta 24 horas este lunes 21 de diciembre por obras de la EAAB",
+"enlace": "https://www.portafolio.co/economia/estos-barrios-de-bogota-tendran-cortes-de-agua-de-hasta-24-horas-este-lunes-21-de-diciembre-por-obras-de-la-eaab-508690",
+"resumen": "Las intervenciones comenzarán desde las 7:00 a. m. y afectarán sectores de dos localidades de la capital.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/09/19/68cd71fb6e498.png",
+"fecha": "2026-12-20T19:58:31+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Grupo Aval alerta por fraudes en temporada de prima y vacaciones y recomienda proteger claves y datos bancarios",
+"enlace": "https://www.portafolio.co/economia/grupo-aval-alerta-por-fraudes-en-temporada-de-prima-y-vacaciones-y-recomienda-proteger-claves-y-datos-bancarios-508689",
+"resumen": "La entidad pide no compartir códigos y verificar cualquier solicitud a través de la aplicación o líneas oficiales.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/17/6b244eb0bcd10.jpeg",
+"fecha": "2026-12-20T19:49:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cuando la infraestructura y el desarrollo inmobiliario se encuentran, la ciudad gana",
+"enlace": "https://www.portafolio.co/economia/infraestructura/cuando-la-infraestructura-y-el-desarrollo-inmobiliario-se-encuentran-la-ciudad-gana-508688",
+"resumen": "Bogotá tiene hoy la oportunidad de avanzar en esa dirección con Estación Central.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/30/6b0db443905a0.png",
+"fecha": "2026-12-20T19:40:03+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "Carga de arroz de EE. UU. llegaría $13.000 más barata que la colombiana, calcula Minagricultura ante cambios al TLC",
 "enlace": "https://www.portafolio.co/economia/agro/carga-de-arroz-de-ee-uu-llegaria-13-000-mas-barata-que-la-colombiana-calcula-minagricultura-ante-cambios-al-tlc-508682",
 "resumen": "El ministerio anunció medidas de apoyo para fortalecer la competitividad de los arroceros.",
