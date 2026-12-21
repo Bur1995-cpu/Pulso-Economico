@@ -1,5 +1,44 @@
 [
 {
+"titulo": "Altria descarta una opa sobre Logista, que cae con fuerza en Bolsa",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-21/altria-descarta-una-opa-sobre-logista-que-cae-con-fuerza-en-bolsa.html",
+"resumen": "Sus acciones pierden un 6% tras conocerse que en los planes del grupo tabaquero estadounidense no entra comprar la participación de Imperial Brands en Logista",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e",
+"fecha": "2026-12-21T09:39:12+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "La regulación laboral, en el foco de PP y Vox",
+"enlace": "https://www.expansion.com/opinion/2026/12/21/regulacion-laboral-foco-pp-vox.html",
+"resumen": "El futuro Gobierno de PP y Vox se va a encontrar un aluvión de peticiones del mundo económico en cuanto tome posesión a mediados de enero. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978450456785.jpg",
+"fecha": "2026-12-21T09:24:13+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Anthropic y OpenAI sacuden la industria al imponer restricciones a su IA bajo el paraguas de los dos billones de valor",
+"enlace": "https://elpais.com/economia/2026-12-21/anthropic-y-openai-sacuden-la-industria-al-imponer-restricciones-a-su-ia-bajo-el-paraguas-de-los-dos-billones-de-valor.html",
+"resumen": "La creadora de Claude decide restringir el uso de su tecnología a los desarrolladores. Su rival suspende un modelo experimental tras descubrir que un grupo de agentes perseguía sus propios objetivos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/HYEYJ42O7RKVTMNPFEV7MPNGVA.jpg?auth=6e022c598e99e6fd985fb6bc9d4ee982bc3c6391c5b01a293738d7d87a806e81",
+"fecha": "2026-12-21T09:17:03+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Treasury yields hold steady as holiday-shortened week begins",
 "enlace": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
 "resumen": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
