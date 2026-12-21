@@ -1,5 +1,97 @@
 [
 {
+"titulo": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+"enlace": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+"resumen": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-77770215",
+"fecha": "2026-12-21T23:25:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Café colombiano enfrenta nuevas reglas en Europa: estas son las cifras de la estrategia para proteger sus ventas",
+"enlace": "https://www.portafolio.co/economia/agro/cafe-colombiano-enfrenta-nuevas-reglas-en-europa-estas-son-las-cifras-de-la-estrategia-para-proteger-sus-ventas-508776",
+"resumen": "La FNC ya ha consultado datos de más de 140.000 caficultores para cumplir las exigencias europeas de trazabilidad.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/26/6b0895b26b0c8.jpeg",
+"fecha": "2026-12-21T23:20:57+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "La Diputación Permanente vota hoy la subida de pensiones, el impuesto a la banca, los nuevos permisos y el paquete fiscal para autónomos",
+"enlace": "https://www.expansion.com/economia/2026/12/22/diputacion-permanente-vota-hoy-subida-pensiones-impuesto-banca-nuevos-permisos-paquete-fiscal-autonomos.html",
+"resumen": "El organismo encargado de cumplir las funciones de la Cámara Baja entre legislaturas se reúne hoy por última vez antes de la constitución del Pleno mañana. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978950028614.jpg",
+"fecha": "2026-12-21T23:16:56+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Sánchez salda con el indulto su deuda oculta con su fiscal general del Estado",
+"enlace": "https://www.expansion.com/economia/2026/12/22/sanchez-salda-indulto-deuda-oculta-fiscal-general.html",
+"resumen": "El Gobierno en funciones indulta al exfiscal general Álvaro García Ortiz contra el criterio del Supremo. La medida deja en el aire muchas cuestiones sobre las verdaderas razones del indulto. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948139867.jpg",
+"fecha": "2026-12-21T23:13:45+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El traspaso de poderes avanza hoy con dos reuniones técnicas en economía y política exterior",
+"enlace": "https://www.expansion.com/economia/2026/12/22/traspaso-poderes-avanza-hoy-dos-reuniones-tecnicas-economia-politica-exterior.html",
+"resumen": "El PP fija como prioridad la información sobre el Consejo Europeo de enero y el presupuesto plurianual de la UE, después de criticar la documentación entregada el fin de semana por el Gobierno en funciones. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978948183425.jpg",
+"fecha": "2026-12-21T23:13:40+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Semana decisiva para la herencia sanchista y el nuevo Gobierno",
+"enlace": "https://www.expansion.com/opinion/2026/12/22/semana-decisiva-herencia-sanchista-nuevo-gobierno.html",
+"resumen": "Cuando el nuevo presidente asista a la próxima Cumbre Europea, lo hará con una mochila llena de agujeros y serios problemas para cumplir la regla del gasto y las obligaciones respecto a déficit y deuda pública. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17978947743996.jpg",
+"fecha": "2026-12-21T23:13:06+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Inversión extranjera en Colombia comenzó a reaccionar levemente en noviembre y ya está por encima que hace un año",
+"enlace": "https://www.portafolio.co/economia/finanzas/inversion-extranjera-en-colombia-comenzo-a-reaccionar-levemente-en-noviembre-y-ya-esta-por-encima-que-hace-un-ano-508775",
+"resumen": "El incremento apenas llega al 0,1% frente a noviembre de 2025 según la Balanza Cambiaria del Banco de la República.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/05/14/6a05e7f1ee19a.r_d.816-389-0.png",
+"fecha": "2026-12-21T23:00:56+00:00",
+"temas": [
+"Bancos centrales",
+"América Latina"
+]
+},
+{
 "titulo": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
 "enlace": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
 "resumen": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
@@ -10,6 +102,20 @@
 "fecha": "2026-12-21T22:31:20+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Colombia Fintech defendió el fin del 4x1.000 entre cuentas propias y celebra su aprobación en el Congreso",
+"enlace": "https://www.portafolio.co/economia/reforma-tributaria/colombia-fintech-defendio-el-fin-del-4x1-000-entre-cuentas-propias-y-celebra-su-aprobacion-en-el-congreso-508774",
+"resumen": "La iniciativa fue incluida en el texto final de la Ley de Rescate. El gremio destacó beneficios para los usuarios.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/05/17/6a0a283c663bd.r_d.604-439-0.png",
+"fecha": "2026-12-21T22:30:20+00:00",
+"temas": [
+"América Latina",
+"Empresas"
 ]
 },
 {
@@ -24188,19 +24294,6 @@
 "fecha": "2026-12-08T00:04:55+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Funding Cuts Force Housing Watchdog to End 150 Fraud Investigations",
-"enlace": "https://www.nytimes.com/2026/12/07/business/economy/housing-watchdog-fraud-pulte.html",
-"resumen": "Budget cuts by the Federal Housing Finance Agency’s director, Bill Pulte, have caused a pullback on mortgage fraud investigations, according to the agency’s inspector general.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/07/multimedia/07biz-pulte-budgetcuts-bkvf/07biz-pulte-budgetcuts-bkvf-mediumSquareAt3X.jpg",
-"fecha": "2026-12-07T23:32:11+00:00",
-"temas": [
-"Fiscal y deuda"
 ]
 }
 ]
