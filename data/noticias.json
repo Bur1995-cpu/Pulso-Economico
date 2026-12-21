@@ -1,5 +1,84 @@
 [
 {
+"titulo": "Formación dual busca abrir más oportunidades de empleo juvenil: 20 empresas ya participan en Colombia",
+"enlace": "https://www.portafolio.co/economia/empleo/formacion-dual-busca-abrir-mas-oportunidades-de-empleo-juvenil-20-empresas-ya-participan-en-colombia-508771",
+"resumen": "La iniciativa ha formado a 235 aprendices en 10 programas técnicos y ahora busca medir sus resultados.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/21/6b2992a7b988e.r_d.1645-754-0.jpeg",
+"fecha": "2026-12-21T21:15:56+00:00",
+"temas": [
+"Inflación y empleo",
+"América Latina"
+]
+},
+{
+"titulo": "Ley de rescate fiscal: estos son los principales impuestos que tendrán los colombianos a partir de 2027",
+"enlace": "https://www.portafolio.co/economia/ley-de-rescate-fiscal-estos-son-los-principales-impuestos-que-tendran-los-colombianos-a-partir-de-508772",
+"resumen": "La Ley de Rescate Fiscal modifica el Estatuto Tributario y exige cumplir tres condiciones de forma simultánea.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/09/12/68c4447695eca.jpeg",
+"fecha": "2026-12-21T21:08:22+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+"enlace": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+"resumen": "Trump Account holders have started to receive the first widespread distribution of SpaceX shares.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-21T21:04:44+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "El Niño cambia el bolsillo de los hogares: este es el gasto que más recortan las familias",
+"enlace": "https://www.portafolio.co/economia/el-nino-cambia-el-bolsillo-de-los-hogares-este-es-el-gasto-que-mas-recortan-las-familias-508770",
+"resumen": "Los viajes, los productos electrónicos y las reparaciones del hogar estuvieron entre los rubros más afectados.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/07/21/6a5fcf9bb91a1.r_d.149-345-0.png",
+"fecha": "2026-12-21T20:48:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+"enlace": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+"resumen": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c9f0/live/1f4ba820-fd7c-11f1-bba7-8df62552dfa9.jpg",
+"fecha": "2026-12-21T20:46:23+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "El excepcional mosaico de grandes dimensiones hallado en la escuela en la que Aristóteles enseñó a Alejandro Magno",
+"enlace": "https://www.bbc.com/mundo/articles/cmrrrlg7n4x0o?at_medium=RSS&at_campaign=rss",
+"resumen": "Una excavación en el Gimnasio Real de Mieza, cerca de la localidad de Naousa, sacó a la luz un elaborado diseño en el suelo compuesto por miles de pequeñas piedras, informó el lunes el Ministerio de Cultura de Grecia.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+"fecha": "2026-12-21T20:43:02+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "La Dian informó de acciones preventivas en algunos de sus servicios digitales",
 "enlace": "https://www.larepublica.co/economia/la-dian-informo-de-acciones-preventivas-al-algunos-de-sus-servicios-digitales-4551683",
 "resumen": "La Dian indicó que, debido a las intermitencias, habilitó la atención presencial sin cita previa en todos sus puntos de atención del territorio nacional.",
@@ -825,6 +904,20 @@
 "fecha": "2026-12-21T15:09:13+00:00",
 "temas": [
 "Inflación y empleo"
+]
+},
+{
+"titulo": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+"enlace": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+"resumen": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-21T15:09:00+00:00",
+"temas": [
+"Mercados",
+"Divisas y cripto"
 ]
 },
 {
@@ -24069,19 +24162,6 @@
 "fecha": "2026-12-07T23:32:11+00:00",
 "temas": [
 "Fiscal y deuda"
-]
-},
-{
-"titulo": "Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?",
-"enlace": "https://www.nytimes.com/2026/12/07/business/economy/ai-home-building-permits.html",
-"resumen": "Government inefficiency is a culprit in the slow process of home building. Now companies are trying to sell A.I. solutions to clear bureaucratic sludge.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/01/multimedia/01biz-AIPermit-hqzf/01biz-AIPermit-hqzf-mediumSquareAt3X.jpg",
-"fecha": "2026-12-07T20:50:18+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
