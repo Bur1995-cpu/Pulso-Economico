@@ -1,5 +1,18 @@
 [
 {
+"titulo": "Nvidia customer Megaspeed could face further action in Singapore",
+"enlace": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+"resumen": "",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-21T02:02:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "OpenAI shuts down experimental model after it creates an AI 'daughter,' organizes a wedding",
 "enlace": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
 "resumen": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
@@ -10,6 +23,20 @@
 "fecha": "2026-12-21T01:20:40+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Has Australia’s economic luck finally run out?",
+"enlace": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+"resumen": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-21T00:40:10+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo"
 ]
 },
 {
