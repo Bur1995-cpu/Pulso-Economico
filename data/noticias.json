@@ -1,5 +1,188 @@
 [
 {
+"titulo": "La UE revisará los acuerdos de libre comercio para erradicar las barreras ocultas",
+"enlace": "https://www.expansion.com/economia/financial-times/2026/12/21/ue-revisara-acuerdos-libre-comercio-erradicar-barreras-ocultas.html",
+"resumen": "Maroš Šefčovič afirma que Bruselas quiere evitar que se repita con otros países el déficit diario de 1.000 millones de euros que registra con China. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/21/17978607786876.jpg",
+"fecha": "2026-12-21T13:46:19+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+"enlace": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+"resumen": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-21T13:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "¿Tiene transacciones que no reconoce? Corte advierte que bancos no pueden ocultar información bajo reserva bancaria",
+"enlace": "https://www.portafolio.co/economia/gobierno/tiene-transacciones-que-no-reconoce-corte-advierte-que-bancos-no-pueden-ocultar-informacion-bajo-reserva-bancaria-508712",
+"resumen": "El alto tribunal recordó que los clientes tienen derecho a conocer los datos de sus productos y operaciones.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/01/29/697bf7e3356a1.r_d.347-135-0.png",
+"fecha": "2026-12-21T13:32:05+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "ABC de los impuestos aprobados en el Congreso de la Ley de Rescate Económico",
+"enlace": "https://www.larepublica.co/economia/abc-de-los-impuestos-aprobados-en-el-congreso-de-la-ley-de-rescate-economico-4551249",
+"resumen": "El texto quedó listo para pasar a sanción presidencial, con modificaciones que abarcan los impuestos de personas naturales y empresas, el consumo y el funcionamiento del Estado",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-21T13:31:24+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Supersalud trasladó 123 hallazgos de EPS y hospitales intervenidos a organismos de control",
+"enlace": "https://www.larepublica.co/economia/supersalud-traslado-123-hallazgos-de-eps-y-hospitales-intervenidos-a-organismos-de-control-4551324",
+"resumen": "Las situaciones, que incluyen posibles irregularidades en la contratación, gastos injustificados y deficiencias en la prestación de servicios médicos",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-21T13:23:52+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Gastos injustificados y posibles irregularidades: Supersalud reporta 123 hallazgos en EPS salud intervenidas",
+"enlace": "https://www.portafolio.co/economia/gobierno/gastos-injustificados-y-posibles-irregularidades-supersalud-reporta-123-hallazgos-en-eps-salud-intervenidas-508710",
+"resumen": "La entidad trasladó hallazgos a la Fiscalía, Contraloría y Procuraduría para determinar posibles responsabilidades.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/08/6ac79073bfb3c.png",
+"fecha": "2026-12-21T13:17:39+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Banco de la República confirma nueva moneda de $20.000 en Colombia: así será su diseño y cuándo saldrá",
+"enlace": "https://www.portafolio.co/economia/banco-de-la-republica-confirma-nueva-moneda-de-20-000-en-colombia-asi-sera-su-diseno-y-cuando-saldra-508711",
+"resumen": "La entidad autorizó la fabricación de 500.000 monedas conmemorativas a las sufragistas colombianas.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/21/6b2922635ea1f.jpeg",
+"fecha": "2026-12-21T13:14:47+00:00",
+"temas": [
+"Bancos centrales",
+"América Latina"
+]
+},
+{
+"titulo": "Compras en plataformas como Shein o Temu tendrán IVA del 19 %: así cambia el impuesto con la Ley de Rescate Fiscal",
+"enlace": "https://www.portafolio.co/economia/gobierno/compras-en-plataformas-como-shein-o-temu-tendran-iva-del-19-asi-cambia-el-impuesto-con-la-ley-de-rescate-fiscal-508708",
+"resumen": "El texto pasó a sanción presidencial tras su aprobación en el Congreso.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/08/21/66c650950ba28.png",
+"fecha": "2026-12-21T13:09:52+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Mauricio Toro y Álvaro Uribe encienden las redes sociales con cruce de acusaciones por el impuesto al patrimonio",
+"enlace": "https://www.portafolio.co/economia/gobierno/mauricio-toro-y-alvaro-uribe-encienden-las-redes-sociales-con-cruce-de-acusaciones-por-el-impuesto-al-patrimonio-508705",
+"resumen": "El representante a la Cámara cuestionó la posición del Centro Democrático frente eliminación de este gravamen.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/21/6b292469961a0.r_d.972-396-0.png",
+"fecha": "2026-12-21T13:09:01+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Construyeron un imperio de fianzas para migrantes valorado en US$200 millones y ahora enfrentan graves acusaciones de abuso sexual",
+"enlace": "https://www.bbc.com/mundo/articles/cmkgkeg37v9eo?at_medium=RSS&at_campaign=rss",
+"resumen": "Cinco jóvenes han denunciado haber sufrido agresiones sexuales por parte de los antiguos propietarios de una importante empresa de servicios migratorios de EE.UU.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7fc4/live/ed217350-ee9b-11f1-a094-5fdc692f3e33.jpg",
+"fecha": "2026-12-21T12:59:37+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Congreso mantuvo recorte de 50% en contratistas y de 20% en nómina",
+"enlace": "https://www.larepublica.co/economia/congreso-mantuvo-recorte-de-50-en-gasto-en-contratistas-para-2027-y-de-20-en-nomina-para-2028-4551269",
+"resumen": "Se acoge la meta, que aprobaron tanto la Cámara como el Senado, de lograr un ahorro mínimo acumulado equivalente a 2% del PIB a 2030",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-21T12:58:03+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Gobierno admite que Ley de Rescate no alcanzará los $90 billones de recaudo previstos y obliga a revisar las cifras",
+"enlace": "https://www.portafolio.co/economia/gobierno-admite-que-ley-de-rescate-no-alcanzara-los-90-billones-de-recaudo-previstos-y-obliga-a-revisar-las-cifras-508706",
+"resumen": "Los ministros del Interior y de Hacienda revisarán el monto definitivo de los ingresos esperados con la iniciativa.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/04/6b12a4e27ce81.jpeg",
+"fecha": "2026-12-21T12:56:46+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cancelar el internet en Colombia será más fácil: operadores deberán habilitar chat las 24 horas",
+"enlace": "https://www.portafolio.co/economia/cancelar-el-internet-en-colombia-sera-mas-facil-operadores-deberan-habilitar-chat-las-24-horas-508704",
+"resumen": "Desde diciembre, las empresas de internet fijo y móvil deben permitir terminar contratos mediante un chatbot.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/19/6aff49d433bf1.jpeg",
+"fecha": "2026-12-21T12:41:37+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Ocupación hotelera en Colombia llegaría al 52,5% del 1 al 11 de enero, el punto más alto de la temporada",
+"enlace": "https://www.portafolio.co/economia/ocupacion-hotelera-en-colombia-llegaria-al-52-5-del-1-al-11-de-enero-el-punto-mas-alto-de-la-temporada-508700",
+"resumen": "Cotelco calcula promedios mensuales de 50,5% en diciembre y 52,4% en enero para los alojamientos del país.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2025/10/14/68eec71998759.r_d.558-527-1.jpeg",
+"fecha": "2026-12-21T12:40:00+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "El Niño amenaza las cosechas y la economía de América Latina: la FAO pide anticipar medidas para 2027",
 "enlace": "https://www.portafolio.co/economia/agro/el-nino-amenaza-las-cosechas-y-la-economia-de-america-latina-la-fao-pide-anticipar-medidas-para-508703",
 "resumen": "Maíz, frijol y pesca están entre las actividades expuestas a un fenómeno que también amenaza el abastecimiento.",
@@ -992,6 +1175,19 @@
 "fecha": "2026-12-21T04:30:00+00:00",
 "temas": [
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "“Me ofrecieron un puesto de trabajo ideal, pero desconfié cuando tuve que descargar unas ‘apps’ para hacer transferencias de dinero”",
+"enlace": "https://elpais.com/tecnologia/branded/victima-por-un-clic/2026-12-21/me-ofrecieron-un-puesto-de-trabajo-ideal-pero-yo-andaba-con-la-mosca-detras-de-la-oreja-cuando-me-pidieron-que-descargase-unas-apps-para-hacer-transferencias-de-dinero.html",
+"resumen": "Marta Luna, creadora de contenido, estuvo a punto de aceptar una oferta de trabajo por internet que detrás de su apariencia podía ser ilícita. Su testimonio, junto a los de un psicólogo y una experta en ciberseguridad, sirve para…",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "",
+"fecha": "2026-12-21T04:30:00+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
