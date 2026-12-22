@@ -1,5 +1,45 @@
 [
 {
+"titulo": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+"enlace": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+"resumen": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T08:42:47+00:00",
+"temas": [
+"Mercados",
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Anthropic reabre temores: Ya prevé una IA con capacidad de mejora sin intervención humana para mediados de 2027",
+"enlace": "https://elpais.com/economia/2026-12-22/anthropic-reabre-temores-ya-preve-una-ia-con-capacidad-de-mejora-sin-intervencion-humana-para-mediados-de-2027.html",
+"resumen": "Las compañías del sector aceleran los trabajos y lanzan una nueva oleada de modelos de esta tecnología",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/6WBYSHMCCVPEFAENVJBCY3TBLY.jpg?auth=a166df18646b017a61e766e9d5e394c1cdcf25cc152b7a92c9ee70cb56fea1a3",
+"fecha": "2026-12-22T08:13:10+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+"enlace": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+"resumen": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T08:03:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Government borrows less than expected in November",
 "enlace": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
 "resumen": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
