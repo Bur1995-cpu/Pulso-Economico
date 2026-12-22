@@ -1,5 +1,125 @@
 [
 {
+"titulo": "FirstFT: US lawmakers back curbs on AI chip exports to China",
+"enlace": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
+"resumen": "Also in today’s newsletter: euro depreciation and self-improving AI",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:30:58+00:00",
+"temas": [
+"Comercio",
+"Divisas y cripto"
+]
+},
+{
+"titulo": "China summons its chipmakers over threat from new US export controls",
+"enlace": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
+"resumen": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:12:13+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Con el nuevo salario mínimo, la vivienda VIS podría ser hasta $26,5 millones más cara",
+"enlace": "https://www.larepublica.co/economia/con-el-nuevo-salario-minimo-la-vivienda-vis-sera-hasta-26-5-millones-mas-cara-4551799",
+"resumen": "Los topes de estos inmuebles oscilarán entre $260,2 millones y $289,1 millones en 2027, según territorio. recuperación del sector dependerá de subsidios y el costo del crédito",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-22T05:02:54+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Diciembre ha roto 53 récords de temperatura máxima en las estaciones meteorológicas",
+"enlace": "https://www.larepublica.co/economia/diciembre-ha-roto-53-records-de-temperatura-maxima-en-las-estaciones-meteorologicas-4551849",
+"resumen": "En las alzas de temperatura que registró el país, Natagaima, Tolima, llegó a 42,2 °C, seguido de Valledupar, Cesar, con 40 °C, y Urumita, La Guajira, con 38,8 °C",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-22T05:01:09+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Euro set for biggest yearly drop in more than a decade",
+"enlace": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+"resumen": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:00:14+00:00",
+"temas": [
+"Divisas y cripto",
+"Mercados",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Wealth taxes ‘discussed everywhere’ despite setbacks, says Zucman",
+"enlace": "https://www.ft.com/content/3470e09e-59a1-49ad-8bb6-88a3a46ad0d6?syn-25a6b1a6=1",
+"resumen": "Leading proponent insists global push to make the rich pay more tax remains in its early stages",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:00:13+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "The factories building China’s new world order",
+"enlace": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26?syn-25a6b1a6=1",
+"resumen": "Investment is helping Beijing to win the battle for influence in developing countries",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:00:05+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Lo que la reciente (e inusual) renovación de las residencias oficiales de Kim Jong-un nos dice sobre el régimen de Corea del Norte",
+"enlace": "https://www.bbc.com/mundo/articles/cq200lrl675lo?at_medium=RSS&at_campaign=rss",
+"resumen": "Según expertos consultados por la BBC, el momento y la forma en que se están llevando a cabo las reformas son \"inusuales\".",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dc6d/live/df002c40-f926-11f1-8195-9b194497d3ab.jpg",
+"fecha": "2026-12-22T04:50:36+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "What US chip export controls will mean for Nvidia and the world",
+"enlace": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+"resumen": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T04:49:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "España asume casi un tercio de todo el gasto fiscal europeo para combatir la crisis energética en 2026",
 "enlace": "https://elpais.com/economia/2026-12-22/espana-asume-casi-un-tercio-de-todo-el-gasto-fiscal-europeo-para-combatir-la-crisis-energetica-en-2026.html",
 "resumen": "El gasto español para aliviar el impacto de la guerra alcanzó el 0,7% del PIB, el porcentaje más elevado del bloque comunitario",
@@ -10,6 +130,19 @@
 "fecha": "2026-12-22T04:45:01+00:00",
 "temas": [
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "Beatriz Cañizares en Ilunion TextilCare, Eduardo García en GVC Gaesco y otros nombramientos de la semana",
+"enlace": "https://cincodias.elpais.com/fortunas/2026-12-22/beatriz-canizares-en-ilunion-textilcare-eduardo-garcia-en-gvc-gaesc-y-otros-nombramientos-de-la-semana.html",
+"resumen": "",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/OT5KSTDQVRCPZOONUS7AQG7N3M.jpg?auth=e07a598d26dfcb650161e4a54e287cdacfc51513f40525fa8aceb8d2e9b0d543",
+"fecha": "2026-12-22T04:45:01+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -131,6 +264,19 @@
 ]
 },
 {
+"titulo": "La AMLA detecta deficiencias en los controles antiblanqueo de las plataformas cripto",
+"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-22/la-amla-detecta-deficiencias-en-los-controles-antiblanqueo-de-las-plataformas-cripto.html",
+"resumen": "La entidad destaca la falta de transparencia en las estructuras de propiedad de las compañías. Pide vigilar a las que solicitan la licencia en un país después de haber sido rechazadas en otro",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SDN6NPKAKJIEZBQDI27SSOUVTQ.jpg?auth=62c9c210edbb9266f9584f3bf80de5cd8b9b70d8e0a4b30dc55bddb765d9379e",
+"fecha": "2026-12-22T04:30:01+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
 "titulo": "Glovo reparte problemas de competencia",
 "enlace": "https://elpais.com/economia/negocios/2026-12-22/glovo-reparte-problemas-de-competencia.html",
 "resumen": "La oferta de Uber para hacerse con el grupo alemán al que pertenece la empresa española debe pasar el escrutinio de Bruselas y Madrid",
@@ -164,6 +310,19 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/EIPZETBC7BJUDEIAIOMA4KF2OY.jpg?auth=fdc4571a962c835ea131863b731c2771a46de35d12829925e8ccde707aa1eb48",
+"fecha": "2026-12-22T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Recta final para la candidatura española de la gigafactoría de IA con la incorporación de un centro de Merlin",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-22/recta-final-para-la-candidatura-espanola-de-la-gigafactoria-de-ia-con-la-incorporacion-de-un-centro-de-merlin.html",
+"resumen": "El consorcio en el que participan la SETT, Telefónica, Santander y ACS tiene hasta el 30 de diciembre para presentar el proyecto. La inmobiliaria aportará una nueva instalación en Tres Cantos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/5ECYTBREEBAJXA6IVJ7DGBKON4.jpg?auth=b13f2074f0ed88dcb07ee878e973af9c45d8a79ea54abcf96a6ec57e748c6a2f",
 "fecha": "2026-12-22T04:15:00+00:00",
 "temas": [
 "Economía"
@@ -3947,6 +4106,19 @@
 "temas": [
 "Inflación y empleo",
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "Cómo recuperar la confianza en el tren tras los accidentes de Urda y Adamuz",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-20/como-recuperar-la-confianza-en-el-tren-tras-los-accidentes-de-urda-y-adamuz.html",
+"resumen": "Los expertos reclaman más mantenimiento, investigaciones transparentes y una comunicación clara para devolver a los viajeros la sensación de seguridad",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/MX3TA5ZGHNK45JYTSKX6TK3X6A.jpg?auth=d7c344f74d4471163f835b9bd9adb446fa671b16096ecf8937ad061f221a3b2f",
+"fecha": "2026-12-20T04:30:00+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -9539,6 +9711,19 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-17T11:00:07+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las mejores hipotecas fijas, mixtas y variables de diciembre de 2026",
+"enlace": "https://cincodias.elpais.com/herramientas/comparador-financiero/ranking-mejores-hipotecas-fijas-mixtas-variables.html",
+"resumen": "Banco Sabadell y Banca March destacan como las entidades con las mejores hipotecas fijas, mixtas y variables de diciembre de 2026. Elige la que mejor se ajuste a tu perfil y ahorra mucho dinero",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/YKDC4IEVDJEJ5MDRYY4BSUQ5PI.jpg?auth=78bfbd7d90671d6438657714bdb8144ac3646e3de4078526c192b7994cfd7b0a",
+"fecha": "2026-12-17T10:50:26+00:00",
 "temas": [
 "Economía"
 ]
@@ -18631,6 +18816,19 @@
 ]
 },
 {
+"titulo": "Loquillo y Ruslana, dos generaciones de ‘estrellas’ del rock en un anuncio muy esperado",
+"enlace": "https://elpais.com/sociedad/2026-12-14/loquillo-y-ruslana-dos-generaciones-de-estrellas-del-rock-en-un-anuncio-muy-esperado.html",
+"resumen": "Las estrellas, símbolo de la Navidad y guía para los viajeros, inspiran el spot de Aena de este año, rodado en el Aeropuerto de Málaga-Costa del Sol. Con una nueva versión navideña del conocido tema de Loquillo ‘Salud y Rock ‘n’…",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/YOPE3GPLK5FJ7OCZHLXC7VNTYA.jpg?auth=9e37cd3943e4dff7652ce262c7833cc9804e6afa34b3f3a78a9a4feb963f26c2",
+"fecha": "2026-12-14T10:05:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 — and now even Apple is showing signs of breakdown",
 "enlace": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
 "resumen": "The Nasdaq 100’s done this before – and it meant a sell-off 100% of the time",
@@ -24354,6 +24552,19 @@
 "region": "España",
 "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17968065852961.jpg",
 "fecha": "2026-12-09T08:56:42+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cuatro de los mejores depósitos a plazo fijo para 2026: qué opciones destacan en diciembre",
+"enlace": "https://cincodias.elpais.com/herramientas/comparador-financiero/mejores-depositos-plazo-fijo.html",
+"resumen": "La ausencia de riesgo y la mejora de la rentabilidad han hecho crecer el interés en los depósitos. Estas son algunas de las mejores ofertas de diciembre de 2026, con hasta un 3,71% TAE",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/CQKA4RCP5RBRXGLMQLQKDIVK7I.jpg?auth=f9d175d91e027b34093683fa43293f15c7649618d4ef6952f24a5f16f4f412d1",
+"fecha": "2026-12-09T06:30:00+00:00",
 "temas": [
 "Economía"
 ]
