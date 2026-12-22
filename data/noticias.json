@@ -1,5 +1,72 @@
 [
 {
+"titulo": "Government borrows less than expected in November",
+"enlace": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+"resumen": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+"fecha": "2026-12-22T07:59:00+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+"enlace": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+"resumen": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T07:57:16+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "UK living standards stagnated in last quarter as growth downgraded – business live",
+"enlace": "https://www.theguardian.com/business/live/2026/dec/22/uk-economy-living-standards-growth-downgraded-government-borrowing-latest-news-updatesness-live",
+"resumen": "Real household disposable income per head growth was flat in July-September 2026, new data shows UK borrowed less than expected last month as debt interest rates fall This morning’s smaller-than-expected rise in public borrowing…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/dd066f9ba6d63af3798e32364f555f6cff6a9aaa/669_0_3266_2613/master/3266.jpg?width=140&quality=85&auto=format&fit=max&s=6d9902f0d2372b7973b847815405da97",
+"fecha": "2026-12-22T07:57:12+00:00",
+"temas": [
+"Fiscal y deuda",
+"Inflación y empleo",
+"Bancos centrales"
+]
+},
+{
+"titulo": "UK borrows less than expected in November as debt interest rates fall",
+"enlace": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+"resumen": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The government borrowed £8.7bn in November in response to falling interest rates and lower debt…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/e24c3311bd312e9e951d81ec64ae1697057626a9/543_359_6026_4821/master/6026.jpg?width=140&quality=85&auto=format&fit=max&s=f3d3b7076fb9ee2bb93f5a6f1b219559",
+"fecha": "2026-12-22T07:29:05+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
+"titulo": "La Seguridad Social paga una pensión a la hija soltera que convivió con su padre y lo cuidó hasta su muerte: así es la pensión en favor de familiares",
+"enlace": "https://www.expansion.com/economia/2026/12/22/seguridad-social-paga-pension-hija-soltera-convivio-padre-cuido-muerte-asi-pension-favor-familiares.html",
+"resumen": "La pensión en favor de familiares está destinada a familiares cercanos del fallecido que convivían con él y dependían económicamente de él. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/22/17979245173612.jpg",
+"fecha": "2026-12-22T07:28:41+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Sorteo de Lotería de Navidad 2026, en directo | El Teatro Real abre sus puertas para los asistentes al sorteo",
 "enlace": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
 "resumen": "La Lotería de Navidad reparte hoy 2.870 millones de euros",
@@ -63,6 +130,19 @@
 "temas": [
 "Comercio",
 "Divisas y cripto"
+]
+},
+{
+"titulo": "ECB likely to raise rates again at start of the de Cos era",
+"enlace": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
+"resumen": "Read the December scenario by the FT’s Monetary Policy Radar team",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T05:30:03+00:00",
+"temas": [
+"Bancos centrales"
 ]
 },
 {
@@ -326,6 +406,19 @@
 "fecha": "2026-12-22T04:30:01+00:00",
 "temas": [
 "Divisas y cripto"
+]
+},
+{
+"titulo": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
+"enlace": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+"resumen": "Anthropic hace un llamamiento para validar las ‘Conjeturas de Claude’ a cambio de dinero en metálico y tiempo de computación. Varios expertos alertan del peligro de que una empresa dirija la investigación y anule la creatividad…",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/GTYFPMJOWJORJCCJ4ZOL6HDD6I.jpg?auth=a2075fbec2cb815d5f8953d04135511ffc886ac1acec9236b13c890e0cd33821",
+"fecha": "2026-12-22T04:30:01+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
