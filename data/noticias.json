@@ -1,5 +1,109 @@
 [
 {
+"titulo": "Corabastos reporta alzas en alimentos para la cena de Navidad: estos son los productos que más subieron de precio",
+"enlace": "https://www.portafolio.co/economia/corabastos-reporta-alzas-en-alimentos-para-la-cena-de-navidad-estos-son-los-productos-que-mas-subieron-de-precio-508801",
+"resumen": "La cebolla larga y la arveja verde registraron los mayores aumentos, pero el plátano y la ahuyama bajaron.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0aeee692fe0.r_d.770-493-0.jpeg",
+"fecha": "2026-12-22T13:38:55+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "¿Viajará al exterior? Así puede ahorrar hasta $313.000 en sus compras y evitar comisiones bancarias",
+"enlace": "https://www.portafolio.co/economia/viajara-al-exterior-asi-puede-ahorrar-hasta-313-000-en-sus-compras-y-evitar-comisiones-bancarias-508800",
+"resumen": "Las compras internacionales pueden generar comisiones de hasta el 3,5 %.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-22T13:31:29+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "¿Cómo evitar problemas de dinero al cerrar el año? Cinco cálculos que deberían hacer las empresas",
+"enlace": "https://www.portafolio.co/economia/finanzas/como-evitar-problemas-de-dinero-al-cerrar-el-ano-cinco-calculos-que-deberian-hacer-las-empresas-508794",
+"resumen": "Expertos explican qué revisar para cerrar diciembre sin comprometer las operaciones de enero.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/22/6b2a78ee368ca.jpeg",
+"fecha": "2026-12-22T13:24:05+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+"enlace": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+"resumen": "Two decades, 78 surveys and more than 64,000 interviews. Here’s the story they tell about the country.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T13:12:44+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "An S&P 500 drop of 12% usually triggers fund outflows. Here’s what kept investors from flinching this time.",
+"enlace": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
+"resumen": "Recent history shows investors often diversify their fund flows to international markets in January, before rediscovering a predilection for U.S stocks thereafter.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-20160782",
+"fecha": "2026-12-22T13:03:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Escándalo de Nvidia: el Congreso de EE.UU. aprueba restricciones a la exportación de chips de IA y China amenaza con represalias",
+"enlace": "https://www.bbc.com/mundo/articles/cjn55zxkegr9o?at_medium=RSS&at_campaign=rss",
+"resumen": "El Ministerio de Comercio chino acusó a EE.UU. de utilizar la seguridad nacional como excusa para reprimir el desarrollo tecnológico de China.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c086/live/808067f0-fe00-11f1-83aa-1be806eb3ef7.jpg",
+"fecha": "2026-12-22T13:01:18+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+"enlace": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+"resumen": "Corporate insiders are unusually bullish, and that’s a good sign for everyday investors",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-73090214",
+"fecha": "2026-12-22T13:01:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Amper se adjudica contratos por 10,5 millones para el Eurofighter y acelera la recuperación en Bolsa",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-22/amper-se-adjudica-contratos-por-105-millones-para-el-eurofighter-y-acelera-la-recuperacion-en-bolsa.html",
+"resumen": "La compañía gana posiciones en uno de los principales programas estratégicos de la defensa europea. La acción recupera los cinco euros cinco meses después",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/V4GR2E3L5VJSDBQR76H4GQMCFI.jpg?auth=35c1184f5cfe7242b2b5cdc02801a0dc2897bbf78ba979a935c107f635729692",
+"fecha": "2026-12-22T12:59:17+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "Huertas asciende al director financiero de Mapfre y le sitúa como su número dos",
 "enlace": "https://cincodias.elpais.com/companias/2026-12-22/huertas-asciende-al-director-financiero-de-mapfre-y-le-situa-como-su-numero-dos.html",
 "resumen": "José Luis Jiménez asumirá la vicepresidencia primera de la aseguradora, mientras que Elena Sanz será vicepresidenta tercera",
