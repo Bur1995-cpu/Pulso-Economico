@@ -1,5 +1,58 @@
 [
 {
+"titulo": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+"enlace": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
+"resumen": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T23:20:25+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
+"titulo": "Créditos al consumo: así queda la nueva protección al usuario aprobada por el Gobierno",
+"enlace": "https://www.expansion.com/economia/2026/12/23/creditos-consumo-asi-queda-nueva-proteccion-usuario-aprobada-gobierno.html",
+"resumen": "El decreto convalidado ayer por la Diputación Permanente del Congreso refuerza la evaluación de solvencia obligatoria antes de otorgar financiación. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979815431814.jpg",
+"fecha": "2026-12-22T23:19:16+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El comercio perderá ritmo y el agro se recuperará lento en 2027",
+"enlace": "https://www.portafolio.co/economia/agro/el-comercio-perdera-ritmo-y-el-agro-se-recuperara-lento-en-508849",
+"resumen": "Ocde calcula que el PIB crecería 1,8%, pero El Niño podrá afectar cosechas y alimentos.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/09/07/6a9f14a9f1113.r_d.1223-514-0.png",
+"fecha": "2026-12-22T23:10:09+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Proyecciones 2027: analistas prevén un crecimiento inferior al 2,5%, reducción de tasas de interés y de inflación",
+"enlace": "https://www.portafolio.co/economia/proyecciones-2027-analistas-preven-un-crecimiento-inferior-al-2-5-reduccion-de-tasas-de-interes-y-de-inflacion-508827",
+"resumen": "Los expertos esperan que el IPC del país continúe por fuera del rango meta del Banco de la República del 2% - 4%.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/03/15/69b6f6dfca77c.jpeg",
+"fecha": "2026-12-22T22:38:38+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo"
+]
+},
+{
 "titulo": "Trump leaves open whether he’ll sign AI chip export control bill",
 "enlace": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
 "resumen": "Trump said “we’ll see” when asked whether he would sign bipartisan legislation tightening U.S. export controls on advanced AI chips bound for China.",
@@ -26433,19 +26486,6 @@
 "fecha": "2026-12-09T00:00:08+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Riesgo de 'shutdown': La Administración de EEUU, de nuevo al filo de la parálisis",
-"enlace": "https://www.expansion.com/economia/2026/12/09/riesgo-shutdown-administracion-eeuu-nuevo-filo-paralisis.html",
-"resumen": "El pulso entre Trump y los demócratas por la guerra de Irán deja en vilo el Presupuesto y amenaza con ocasionar el cierre del Gobierno desde el sábado. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/09/17967729426247.jpg",
-"fecha": "2026-12-08T23:35:50+00:00",
-"temas": [
-"Fiscal y deuda"
 ]
 }
 ]
