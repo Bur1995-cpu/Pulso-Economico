@@ -1,5 +1,96 @@
 [
 {
+"titulo": "US and China agree 6-month extension to trade truce",
+"enlace": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+"resumen": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T21:28:25+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "EEUU y China acuerdan extender seis meses la tregua comercial",
+"enlace": "https://www.expansion.com/economia/2026/12/23/eeuu-china-acuerdan-extender-seis-meses-tregua-comercial.html",
+"resumen": "Estados Unidos y China acordaron extender este miércoles hasta el 10 de julio la tregua comercial que expiraba este mes de enero, anunció el secretario del Tesoro, Scott Bessent, en un comunicado conjunto con el representante de…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980612051083.jpg",
+"fecha": "2026-12-23T21:27:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+"enlace": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+"resumen": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-84333710",
+"fecha": "2026-12-23T21:22:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "CAR alerta de desabastecimiento de agua en municipios de Cundinamarca",
+"enlace": "https://www.larepublica.co/economia/la-car-alerta-de-desabastecimiento-de-agua-en-municipios-turisticos-de-cundinamarca-4553651",
+"resumen": "Alfred Ballesteros, director general de la CAR Cundinamarca, afirmó que la preocupación se centra principalmente en Villeta, San Francisco, El Colegio, Anapoima, La Mesa, Apulo y Viotá",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-23T21:09:52+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+"enlace": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+"resumen": "‘One friend is a terrible gift giver, choosing cheap items from Amazon that I would feel bad giving anyone’",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-76392454",
+"fecha": "2026-12-23T21:04:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+"enlace": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+"resumen": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-58821547",
+"fecha": "2026-12-23T20:54:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Ordenan el cierre temporal de la Clínica Juan N. Corpas en Bogotá y el trasladan a 56 pacientes",
+"enlace": "https://www.portafolio.co/economia/regiones/ordenan-el-cierre-temporal-de-la-clinica-juan-n-corpas-en-bogota-y-el-trasladan-a-56-pacientes-508922",
+"resumen": "La Secretaría de Salud tomó la medida tras detectar fallas en personal especializado y equipos biomédicos.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/05/11/6a023a35ab6a9.r_d.586-272-0.png",
+"fecha": "2026-12-23T20:39:11+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "IPS quedan entre la espada y la pared: más parafiscales, cuentas sin pagar y presión sobre los servicios de salud",
 "enlace": "https://www.portafolio.co/economia/gobierno/ips-quedan-entre-la-espada-y-la-pared-mas-parafiscales-cuentas-sin-pagar-y-presion-sobre-los-servicios-de-salud-508920",
 "resumen": "Un profesional que gane cuatro salarios mínimos representaría $443.000 más al mes para una institución prestadora.",
@@ -28196,59 +28287,6 @@
 "region": "EE. UU.",
 "imagen": "",
 "fecha": "2026-12-09T21:38:45+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Fed raises interest rates as Trump demands a cut - here's what it means",
-"enlace": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-"resumen": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg",
-"fecha": "2026-12-09T21:05:59+00:00",
-"temas": [
-"Bancos centrales"
-]
-},
-{
-"titulo": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-"enlace": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-"resumen": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcf2/live/bf058e30-f41c-11f1-90a5-01f102bdb52c.jpg",
-"fecha": "2026-12-09T21:02:37+00:00",
-"temas": [
-"Bancos centrales"
-]
-},
-{
-"titulo": "Contraloría devolverá hasta $40.000 millones y alerta por déficit en pensiones",
-"enlace": "https://www.larepublica.co/economia/contraloria-anuncia-devolucion-de-40-000-millones-y-alerta-por-deficit-en-pensiones-4543450",
-"resumen": "El contralor Jorge Laverde también pidió a las entidades públicas promover campañas de ahorro de energía ante la llegada del fenómeno de El Niño",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-09T20:48:57+00:00",
-"temas": [
-"Energía y materias primas",
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Dane ajustó las cifras de quienes ganan el mínimo y reportó caída de hasta 22,4%",
-"enlace": "https://www.larepublica.co/economia/dane-ajusto-las-cifras-de-quienes-ganan-el-minimo-y-reporto-una-caida-de-hasta-22-4-4543423",
-"resumen": "Tras la polémica por las primeras cifras, el Dane entregó nuevos cálculos que muestran una caída de 22,4% en la población que reportó ingresos entre 98% y 102% del salario mínimo",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-09T20:48:51+00:00",
 "temas": [
 "Inflación y empleo"
 ]
