@@ -1,5 +1,73 @@
 [
 {
+"titulo": "El Ibex rebota en su quinta jornada al alza y toca los 19.400 puntos",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+"resumen": "Asia, en cambio, cierra a la baja por culpa de la IA mientras que el petróleo recorta posiciones tras encarecerse un 3% ayer",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/A3375J73IZMPRMC2GY3OUCCBDU.jpg?auth=3e21edd55502a40866b1e5364bbc8a68a5884875258e4cdcfcb1354245f6e581",
+"fecha": "2026-12-23T08:04:16+00:00",
+"temas": [
+"Mercados",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Tech fears overshadow Santa Rally; oil price falls as Trump says ‘no immediate plan’ to attack Iran – business live",
+"enlace": "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+"resumen": "Rolling coverage of the latest economic and financial news, on the final full trading day before Christmas in London The drop in the oil price could cheer investors today, on the final full trading day for many stock markets…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/aebccfd5b52390840cfc5422ee3c422b90fe12e4/126_0_6318_5055/master/6318.jpg?width=140&quality=85&auto=format&fit=max&s=103f9e967545ac421587dd29f7bf17b2",
+"fecha": "2026-12-23T08:02:45+00:00",
+"temas": [
+"Mercados",
+"Energía y materias primas",
+"Empresas"
+]
+},
+{
+"titulo": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+"enlace": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html",
+"resumen": "El INE mantiene en el 2,7% la mejora interanual, apoyada en el fuerte consumo de los hogares y el repunte de las exportaciones",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/AMZLUV23ZFDXHCOQFHNDWIQGZY.JPG?auth=8a9b3d2e5705cf365d57cdb03f9486e244d3b2b067a5d1df14760b7e0f61aeac",
+"fecha": "2026-12-23T08:00:09+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "America's relationships and global order will be tested in 2027's electoral supercycle",
+"enlace": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+"resumen": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T07:17:30+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La Navidad pasa factura antes de enero: cuánto gastamos realmente en diciembre",
+"enlace": "https://www.expansion.com/economia/2026/12/23/navidad-pasa-factura-enero-cuanto-gastamos-realmente-diciembre.html",
+"resumen": "Cada año prometemos controlarnos y cada año diciembre gana la partida. Entre una cesta de Navidad que marca máximos y escapadas para no cocinar, el gasto de las fiestas empieza a notarse mucho antes de que llegue la temida cuesta…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980093055935.jpg",
+"fecha": "2026-12-23T07:02:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Cost of living squeeze hitting foodbank donations",
 "enlace": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
 "resumen": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
@@ -36,6 +104,19 @@
 "fecha": "2026-12-23T05:31:29+00:00",
 "temas": [
 "Mercados"
+]
+},
+{
+"titulo": "Bank of England to raise rates in February and then pause in a central scenario",
+"enlace": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+"resumen": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T05:30:02+00:00",
+"temas": [
+"Bancos centrales"
 ]
 },
 {
@@ -322,6 +403,19 @@
 "fecha": "2026-12-23T04:30:01+00:00",
 "temas": [
 "Empresas"
+]
+},
+{
+"titulo": "El Congreso de EE UU abre una guerra con China por los chips para inteligencia artificial",
+"enlace": "https://elpais.com/us/2026-12-23/el-congreso-de-ee-uu-abre-una-guerra-con-china-por-los-chips-para-inteligencia-artificial.html",
+"resumen": "Pekín, la UE y Japón se lanzan contra una nueva regulación de Washington para restringir las exportaciones de semiconductores aprobada en medio del escándalo Nvidia",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Comercio"
 ]
 },
 {
