@@ -1,5 +1,44 @@
 [
 {
+"titulo": "Ecopetrol frena recorte de más de 2.000 trabajadores tras presión de la USO: el plan comenzaba con 497 vigilantes",
+"enlace": "https://www.portafolio.co/economia/empleo/ecopetrol-frena-recorte-de-mas-de-2-000-trabajadores-tras-presion-de-la-uso-el-plan-comenzaba-con-497-vigilantes-508929",
+"resumen": "El sindicato había rechazado la eliminación de cargos en servicios transversales y actividades corporativas.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/05/30/6a1b7062ebd82.jpeg",
+"fecha": "2026-12-23T22:20:56+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+"enlace": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+"resumen": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T22:12:49+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Dian habilita turnos para solicitar devolución del IVA de vehículos eléctricos e híbridos: estos son los plazos",
+"enlace": "https://www.portafolio.co/economia/impuestos/dian-habilita-turnos-para-solicitar-devolucion-del-iva-de-vehiculos-electricos-e-hibridos-estos-son-los-plazos-508928",
+"resumen": "El beneficio aplica para vehículos particulares PHEV y HEV adquiridos antes de la vigencia de la Ley de Rescate.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/30/6b0dd2a4be13c.r_d.1404-1761-0.jpeg",
+"fecha": "2026-12-23T21:47:33+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "US and China agree 6-month extension to trade truce",
 "enlace": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
 "resumen": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
@@ -21,6 +60,19 @@
 "region": "España",
 "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980612051083.jpg",
 "fecha": "2026-12-23T21:27:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+"enlace": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
+"resumen": "El secretario del Tesoro, Scott Bessent, anunció el acuerdo",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/LXWR4VR4TNMHDMXEXFCUHN7EZQ.jpg?auth=9c4cbf138d926b11b82f7fd0f8b1e8d47b88f15f77d0bf5274e322c42370a96e",
+"fecha": "2026-12-23T21:22:24+00:00",
 "temas": [
 "Economía"
 ]
@@ -28263,32 +28315,6 @@
 "fecha": "2026-12-09T22:57:45+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Takeaways from the Fed’s meeting and decision to raise rates.",
-"enlace": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
-"resumen": "",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-09T22:22:08+00:00",
-"temas": [
-"Bancos centrales"
-]
-},
-{
-"titulo": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-"enlace": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
-"resumen": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-09T21:38:45+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
