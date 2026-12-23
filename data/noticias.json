@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Cost of living squeeze hitting foodbank donations",
+"enlace": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+"resumen": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fe7/live/59fd1ac0-fe04-11f1-8035-77e944f4cbcf.jpg",
+"fecha": "2026-12-23T06:09:08+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+"enlace": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+"resumen": "The chip giant has been given the nickname the \"central bank of AI.\"",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T06:00:01+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
 "titulo": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
 "enlace": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
 "resumen": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
@@ -26939,32 +26965,6 @@
 "fecha": "2026-12-09T08:56:42+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Cuatro de los mejores depósitos a plazo fijo para 2026: qué opciones destacan en diciembre",
-"enlace": "https://cincodias.elpais.com/herramientas/comparador-financiero/mejores-depositos-plazo-fijo.html",
-"resumen": "La ausencia de riesgo y la mejora de la rentabilidad han hecho crecer el interés en los depósitos. Estas son algunas de las mejores ofertas de diciembre de 2026, con hasta un 3,71% TAE",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/CQKA4RCP5RBRXGLMQLQKDIVK7I.jpg?auth=f9d175d91e027b34093683fa43293f15c7649618d4ef6952f24a5f16f4f412d1",
-"fecha": "2026-12-09T06:30:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "One job for every £13m: analysis raises questions over local benefits of datacentre investment",
-"enlace": "https://www.theguardian.com/uk-news/2026/dec/09/analysis-questions-local-benefits-datacentre-investment-scotland",
-"resumen": "Figures from Scottish Enterprise report estimate £43.8bn of investment would create just 3,240 full-time jobs by 2040 Just one direct full-time job will be created for every £13m of investment in hyperscale datacentres by 2040…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/d834b5b1e67024fd960eec3e30e7377b0fac9c32/681_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=decddda131732d7ca0fa598399416df1",
-"fecha": "2026-12-09T06:00:05+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
