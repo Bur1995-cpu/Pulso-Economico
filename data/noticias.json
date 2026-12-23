@@ -1,5 +1,83 @@
 [
 {
+"titulo": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+"enlace": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
+"resumen": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T05:31:29+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Japan’s megabanks are betting billions on India’s credit boom",
+"enlace": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+"resumen": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+"fuente": "CNBC Economy",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "",
+"fecha": "2026-12-23T05:07:39+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
+"titulo": "El recibo de la luz subirá casi $3.800 en julio por causa de la implementación de sobretasas",
+"enlace": "https://www.larepublica.co/economia/con-la-tributaria-el-recibo-de-la-luz-subira-casi-3-800-en-julio-4552952",
+"resumen": "Con la Ley de Rescate, a partir de julio, los consumidores tendrán un aumento de $25,25 por cada kwh consumido. Es decir, subirá $2.500 por 100 kWh, o $7.500 por 300 kWh",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-23T05:02:36+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las importaciones batieron un nuevo récord con US$8.270 millones en octubre",
+"enlace": "https://www.larepublica.co/economia/las-importaciones-batieron-un-nuevo-record-con-us-8-270-millones-en-octubre-4552867",
+"resumen": "China y EE.UU. tuvieron una participación de 51% en las compras externas hasta el décimo mes, que suman US$70.217 millones y romperán su marca histórica",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-23T05:01:56+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "\"El metro de Bogotá tendrá un impacto económico $10 billones anuales para la ciudad\"",
+"enlace": "https://www.larepublica.co/economia/entrevista-con-maria-del-pilar-lopez-secretaria-de-desarrollo-economico-de-bogota-4552104",
+"resumen": "María del Pilar López, secretaria de Desarrollo Económico de Bogotá, habló de sobre formalización, productividad y acceso a crédito",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-23T05:01:28+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "La nueva tributaria generaría una mejora fiscal equivalente a 2% del PIB para 2027",
+"enlace": "https://www.larepublica.co/economia/la-nueva-tributaria-generaria-una-mejora-fiscal-equivalente-a-2-del-pib-en-2027-segun-bancolombia-y-grupo-cibest-4552461",
+"resumen": "Según Grupo Cibest, la deuda neta del Gobierno Nacional se ubicaría en 71 % del PIB en 2030, significativamente por debajo de lo proyectado en un escenario sin ajuste fiscal, donde la deuda llegaría a 83,6%",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-23T05:01:01+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
 "titulo": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
 "enlace": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
 "resumen": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
@@ -21,6 +99,19 @@
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7",
 "fecha": "2026-12-23T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Tras años de inversión, las telecos afrontan cómo rentabilizar sus redes",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-22/tras-anos-de-inversion-las-telecos-afrontan-como-rentabilizar-sus-redes.html",
+"resumen": "El actual escenario impulsa negocios complementarios, eficiencia operativa y alianzas estratégicas ante una competencia más intensa en el mercado español",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/NLKEVZ5XSNMLVELMRDCOZ6BJVM.jpg?auth=09a2d86c8cbc8bfcee18bcd24859b2c694933edff33d29aaf5cc5c8708c98f6b",
+"fecha": "2026-12-23T04:45:00+00:00",
 "temas": [
 "Economía"
 ]
@@ -104,6 +195,19 @@
 ]
 },
 {
+"titulo": "El próximo líder francés elegirá la austeridad",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/el-proximo-lider-frances-elegira-la-austeridad.html",
+"resumen": "La parálisis política de Macron permitirá a su sucesor atribuirle el deterioro de las cuentas públicas y justificar los recortes",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/VIFPX6OSYBAITGSIBGA5KZ4VQA.JPG?auth=8cb37a3844cc2e5299c9ead7972f9cb144bb7c70fedd42c4ca9f25699857f621",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
 "enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
 "resumen": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
@@ -143,6 +247,58 @@
 ]
 },
 {
+"titulo": "Cómo invierten las grandes fortunas: las estrategias para hacer crecer el patrimonio",
+"enlace": "https://cincodias.elpais.com/extras/2026-12-23/como-invierten-las-grandes-fortunas-las-estrategias-para-hacer-crecer-el-patrimonio.html",
+"resumen": "Poseer un gran capital mejora el acceso a mercados privados, fondos con condiciones institucionales y planificación financiera, fiscal y sucesoria personalizada. Concentración inmobiliaria, exceso de liquidez o la falta de una…",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/2HI5OCFP25GMNMHVCDHKKLNONY.jpg?auth=6c4b837fbfce6525c17cae5a3c9665510e5626f0bfcdad1a34c25a986c4d7016",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Bestprice culmina un año de recuperación de las salidas a Bolsa en España",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/bestprice-culmina-un-ano-de-recuperacion-de-las-salidas-a-bolsa-en-espana.html",
+"resumen": "La cadena hotelera debuta este jueves en BME Grothw con una valoración de 54,5 millones. En 2026 se han estrenado cuatro empresas en el continuo y otras 18 en los mercados de crecimiento",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/DBOMKGIY4JHC3ALFDGR6YRSOUU.jpg?auth=5d954f1512bfde07d659c6b63266948f86840a166a30905abf7d4dd48950ae46",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Retirarse con la sucesión resuelta bien y con tiempo",
+"enlace": "https://cincodias.elpais.com/extras/inversion-fondos-planes/2026-12-23/retirarse-con-la-sucesion-resuelta-bien-y-con-tiempo.html",
+"resumen": "Planificar el relevo exige ordenar los activos, preparar a los herederos y anticipar las necesidades de liquidez",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SU6PKOT5HJB4VKTVUE4ALMJYFU.jpg?auth=b567695f9e3df845c74328bee797e4955fa06cb5e124c8145779e2453be3d498",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La gestora española Miura toma el control del grupo de salud y nutrición animal Cerama",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-23/la-gestora-espanola-miura-toma-el-control-del-grupo-de-salud-y-nutricion-animal-cerama.html",
+"resumen": "La empresa familiar prevé crecer a golpe de talonario con la adquisición de otras compañías. Su actual consejero delegado, Raúl Ávila, se mantiene en el capital y mantendrá su puesto",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/HWJ4AL7NY5DEFNYDSFB5EU3BM4.jpg?auth=247fef73f2568121991924f6179e21a62dbb1b5264febdd869e9d7efb99ca3e2",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
 "titulo": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
 "enlace": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
 "resumen": "El conglomerado británico planea que su firma de moda, cuyas ventas se han estancado, empiece a cotizar. España es su segundo mercado, con ingresos de 1.900 millones de euros",
@@ -176,6 +332,32 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/JIQ6264QN5BY7GF5MMEW3VDEFM.jpg?auth=f241f2f6e59b9c3eb42cc9f7b7d505dc17a6e1ef8b313ca3e610f5413040b068",
+"fecha": "2026-12-23T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Patricia Riberas: “En India hay unas oportunidades tremendas para la automoción”",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-23/patricia-riberas-en-india-hay-unas-oportunidades-tremendas-para-la-automocion.html",
+"resumen": "Patricia Riberas, nueva consejera delegada de Gestamp, seguirá “con atención” los proyectos de concentración de grupos del sector",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JMWBUBJVRJFLDJMNJNXNOR4ZYA.JPG?auth=83ef1729d0dc9f434b8fb107a125b8d4fe51a513269cbd63bd57a6351288a923",
+"fecha": "2026-12-23T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Stoneweg y Mutua Madrileña estrenan su programa hotelero con el primer Moxy de Andalucía",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-23/stoneweg-y-mutua-madrilena-estrenan-su-programa-hotelero-con-el-primer-moxy-de-andalucia.html",
+"resumen": "La alianza reconvertirá un antiguo edificio de oficinas en Sevilla en un hotel de 276 habitaciones, operado bajo la marca de Marriott, que prevé abrir a finales de 2028",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/5R4UIRMAFZDOLG2JDWXHZJHGRE.jpg?auth=1c88bf94c83a106563bb0f6499ef9d00bb10bea4d24cccc56ec8430fad4a8333",
 "fecha": "2026-12-23T04:15:00+00:00",
 "temas": [
 "Economía"
