@@ -1,5 +1,200 @@
 [
 {
+"titulo": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
+"enlace": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
+"resumen": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T04:45:19+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las empresas notifican que la huelga general por la vivienda tuvo la mitad de seguimiento que los grandes paros de 2012",
+"enlace": "https://elpais.com/economia/2026-12-23/las-empresas-notifican-que-la-huelga-general-por-la-vivienda-tuvo-la-mitad-de-seguimiento-que-los-grandes-paros-de-2012.html",
+"resumen": "Los sindicatos creen que la estadística del Gobierno, que cifra en 620.000 los huelguistas (3,2% del total), infravalora la protesta pero sí tiene valor comparativo",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/Z5MFBGE7WNG4TJMWERX5AXPUKE.jpg?auth=8558e2ec70f51f1ad7e16181df26f6cd87335ab994eff5b6f0729b8010d7cdb7",
+"fecha": "2026-12-23T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Los robots estadounidenses superarán a los chinos en 2027",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/los-robots-estadounidenses-superaran-a-los-chinos-en-2027.html",
+"resumen": "Las subvenciones y las compras públicas sostienen la demanda del país asiático, y la demanda industrial es escasa",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/MUE2H3NENFLVPCD3TKAB5QCQVQ.jpg?auth=8548471b4bddbd6e82161eb984be5ac440c85fa19729c4a51b07d660b16fde89",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las reestructuraciones que vienen en 2027",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/las-reestructuraciones-que-vienen-en-2027.html",
+"resumen": "Las empresas que deban acometer una este año necesitarán algo más que financiación: un plan realista",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/566WSGP35FICPP5I6CEL3ZF6QM.jpg?auth=fb5353c4393cafa5dfaeb79fefc14e148fd9ea7e030649eaab54f431bf8849f0",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La independencia energética de Europa no debería ser utópica",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/la-independencia-energetica-de-europa-no-deberia-ser-utopica.html",
+"resumen": "La dependencia europea de los hidrocarburos externos sigue siendo una vulnerabilidad que cinco años de guerra en Ucrania no han resuelto",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ZFOFSSOLZFLAZLRJWFL2NJONC4.jpg?auth=0634f5021ef75919fdb29d0e7468bfc3ad53426b1572c09b8e5df3978d4a9ce7",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Lecciones europeas de las ‘nudify apps’: el ‘caso Grok’",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/lecciones-europeas-de-las-nudify-apps-el-caso-grok.html",
+"resumen": "La AI Act ha vetado las herramientas que desnudan imágenes, pero este asunto demuestra que, sin una supervisión eficaz y ágil, la prohibición se queda en papel mojado",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/M5NGA2QIVFIQHJZGLT5TSBWB3I.jpg?auth=8f82efe0c406eb5849fc62ab44705738ba453bf74638dcb2f1b91bbe78002e3c",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las claves: deficiencias regulatorias en vivienda a la espera del nuevo paradigma",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/las-claves-deficiencias-regulatorias-en-vivienda-a-la-espera-del-nuevo-paradigma.html",
+"resumen": "Un estudio apunta a que más de la mitad de los contratos firmados en Cataluña desde que hay topes al alquiler incumplen la ley",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/4WMC76VJFNBOBBCL2K4LVYIVKI.jpg?auth=6d9a36cd6d6cb5a9bb58e1ebbb09767ee124ed84cd0619c3c373826886fb3923",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Renovables para una IA industrial en España: la propuesta ZAR-IA",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-23/renovables-para-una-ia-industrial-en-espana-la-propuesta-zar-ia.html",
+"resumen": "El nuevo Gobierno puede alinear la política energética y la de inteligencia artificial haciendo compatibles rentabilidad y sostenibilidad",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/NYL7LOI6OBGLXAYMUWWYX2TEDE.jpg?auth=18b050007ba20c3eea7f1f29a119d069fffbbf4e85b0ba7ad85fa2cb3cb9ef41",
+"fecha": "2026-12-23T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
+"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
+"resumen": "El ataque a Binance supone más de la mitad del total de los activos sustraídos. La IA permite a los ‘hackers’ ejecutar ataques a gran escala",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/3ZRVTVOHHFE5HLLLIQKO5NRXWU.jpg?auth=c404b9da55226780c9f971dca9cb3ff1e43e7a8e46670c6372eab2b6af63189b",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
+"titulo": "Los analistas auguran un invierno con un gas más caro y reservas en mínimos",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/los-analistas-auguran-un-invierno-con-un-gas-mas-caro-y-reservas-en-minimos.html",
+"resumen": "El precio en Europa podría dispararse sobre los 90 euros en el primer trimestre de 2027 tras la prohibición de la UE de importar gas ruso",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/UYBJS7ZFKFKUVH3GGRV6GUCBTQ.jpg?auth=3d39cb40104d4971e303aa861035e56ca263099968a06d00831b2f3d257b9c4e",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La factura sanitaria de una sociedad que envejece",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-23/la-factura-sanitaria-de-una-sociedad-que-envejece.html",
+"resumen": "La Comisión Europea prevé que el gasto en sanidad en España alcance el 6,7% del PIB en 2040, con más pacientes crónicos, más tratamientos y más cuidados prolongados",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/OFQV73VR6ZFATBST6HLOX7QDAU.jpg?auth=f783bca6fba9fe0b575de26d663fe87fd4e1c3c47429f5edbb7bb02c484d32f7",
+"fecha": "2026-12-23T04:30:01+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "El dueño de Primark quiere dejarla volar sola en Bolsa en un momento de incertidumbre para la compañía",
+"enlace": "https://elpais.com/economia/negocios/2026-12-23/el-dueno-de-primark-quiere-dejarla-volar-sola-en-bolsa-en-un-momento-de-incertidumbre-para-la-compania.html",
+"resumen": "El conglomerado británico planea que su firma de moda, cuyas ventas se han estancado, empiece a cotizar. España es su segundo mercado, con ingresos de 1.900 millones de euros",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/EMSJOECCTZFCRAAQK7G7TLJHWQ.jpg?auth=ce16c2f59d8c659389e3e1da2684d24a9cf859767a59a5d63e2a82aba0ee09dd",
+"fecha": "2026-12-23T04:30:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "El alto precio de la energía pone en jaque a la industria",
+"enlace": "https://cincodias.elpais.com/aniversario/48-a/2026-12-23/el-alto-precio-de-la-energia-pone-en-jaque-a-la-industria.html",
+"resumen": "Las empresas reclaman medidas urgentes para recuperar competitividad ante las crecientes exigencias medioambientales para siderurgia, cemento o fertilizantes",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/QS746BQY2BGWHNCIEDYNLI6GCQ.jpg?auth=abaec365080fa53c38ff69e6d184ca8bb8f6fc2ef234d5dd6cf0b0850439b073",
+"fecha": "2026-12-23T04:30:00+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Transición da el último paso para compensar a las centrales que den respaldo al sistema eléctrico",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-23/transicion-da-el-ultimo-paso-para-compensar-a-las-centrales-que-den-respaldo-al-sistema-electrico.html",
+"resumen": "Fija los parámetros del llamado mercado de capacidad, un mecanismo de subastas de potencia firme, que beneficiará especialmente a los ciclos combinados",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/JIQ6264QN5BY7GF5MMEW3VDEFM.jpg?auth=f241f2f6e59b9c3eb42cc9f7b7d505dc17a6e1ef8b313ca3e610f5413040b068",
+"fecha": "2026-12-23T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Chinese investors pile back into US stocks",
+"enlace": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+"resumen": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T04:07:40+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "Trump says 'no immediate plan' for new military action against Iran",
 "enlace": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html",
 "resumen": "Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran.",
@@ -26588,46 +26783,6 @@
 "fecha": "2026-12-09T06:00:05+00:00",
 "temas": [
 "Inflación y empleo"
-]
-},
-{
-"titulo": "La Eurocámara presiona para sacar adelante una reforma ambiciosa de los mercados bursátiles europeos",
-"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-09/la-eurocamara-presiona-para-sacar-adelante-una-reforma-ambiciosa-de-los-mercados-bursatiles-europeos.html",
-"resumen": "El Parlamento Europeo fija los requisitos para la emisión de “stablecoins” globales en la región",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/4KFIIUF7IJEBVMTUC6OQ5YAVYA.jpg?auth=f189eb954b3ac1fbcb1198494992f670e7d496f05d46be0bf25195dc2bbe3c11",
-"fecha": "2026-12-09T04:30:01+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Soy casera de un piso. ¿Puedo seguir cobrando al inquilino la tasa de basuras?",
-"enlace": "https://elpais.com/economia/vivienda/consultorio/2026-12-09/soy-casera-de-un-piso-puedo-seguir-cobrando-al-inquilino-la-tasa-de-basuras.html",
-"resumen": "Los lectores envían sus preguntas al consultorio de vivienda de EL PAÍS en colaboración con Legálitas",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/WRFH3DWNOREIDN3BKBOCJW6MP4.jpg?auth=e138e5b96dfe282f59348232eefeecffa78e9cdba7da5453c122080b15a3a909",
-"fecha": "2026-12-09T04:30:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-"enlace": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-"resumen": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-09T04:23:09+00:00",
-"temas": [
-"Fiscal y deuda",
-"Comercio"
 ]
 }
 ]
