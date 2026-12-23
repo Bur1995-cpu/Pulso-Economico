@@ -1,5 +1,96 @@
 [
 {
+"titulo": "Trump analiza si firmará los controles a la exportación de chips avalados por el Congreso",
+"enlace": "https://www.expansion.com/economia/2026/12/23/trump-analiza-firmara-controles-exportacion-chips-avalados-congreso.html",
+"resumen": "El presidente estadounidense, Donald Trump, indicó este martes que analiza si firmará los controles a la exportación de chips de inteligencia artificial (IA), en particular de Estados Unidos a China, que aprobó el Congreso de…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17979869521420.jpg",
+"fecha": "2026-12-23T00:49:22+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Why TV prices are beating inflation",
+"enlace": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+"resumen": "When most things are getting more expensive, televisions have become better value. Why is that?",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+"fecha": "2026-12-23T00:01:37+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+"enlace": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+"resumen": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T23:56:51+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "Cramer's lightning round: Buy IBM",
+"enlace": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+"resumen": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T23:55:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
+"enlace": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
+"resumen": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/46ce/live/5dd45750-fe4d-11f1-a920-f130f17cd0c3.jpg",
+"fecha": "2026-12-22T23:49:28+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+"enlace": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+"resumen": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-22T23:45:21+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "De cada salario que supere $5,78 millones, las empresas pagarán una tarifa del 23 % sobre ese exceso desde 2027",
+"enlace": "https://www.portafolio.co/economia/reforma-tributaria/de-cada-salario-que-supere-5-78-millones-las-empresas-pagaran-una-tarifa-del-23-sobre-ese-exceso-desde-508850",
+"resumen": "El pago corresponde a parafiscales de salud, Sena e ICBF, tras reducirse el umbral de exoneración de 10 a 3 SMMLV.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/11/22/67408f88df1e1.jpeg",
+"fecha": "2026-12-22T23:39:27+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
 "titulo": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
 "enlace": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
 "resumen": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking.",
@@ -26471,19 +26562,6 @@
 "region": "EE. UU.",
 "imagen": "",
 "fecha": "2026-12-09T02:19:47+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "A resurgence for the soap that grows on trees",
-"enlace": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-"resumen": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc94/live/e2d6b600-e8db-11f1-a094-5fdc692f3e33.jpg",
-"fecha": "2026-12-09T00:00:08+00:00",
 "temas": [
 "Economía"
 ]
