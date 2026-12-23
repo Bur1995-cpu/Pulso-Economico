@@ -1,5 +1,112 @@
 [
 {
+"titulo": "Pet owners given more information on vet costs as reforms kick in",
+"enlace": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+"resumen": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+"fecha": "2026-12-23T10:39:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+"enlace": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
+"resumen": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T10:32:56+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+"enlace": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+"resumen": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-81259084",
+"fecha": "2026-12-23T10:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Treasury yields are little changed ahead of PCE inflation data",
+"enlace": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+"resumen": "Treasury yields were little changed, as investors look to inflation data that could shape expectations for further Federal Reserve interest rate hikes in 2027.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-23T10:06:04+00:00",
+"temas": [
+"Mercados",
+"Inflación y empleo",
+"Bancos centrales"
+]
+},
+{
+"titulo": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
+"enlace": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
+"resumen": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-69378103",
+"fecha": "2026-12-23T09:59:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
+"enlace": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+"resumen": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-21330584",
+"fecha": "2026-12-23T09:59:00+00:00",
+"temas": [
+"Mercados",
+"Bancos centrales"
+]
+},
+{
+"titulo": "Why new US chip controls will be all but impossible to enforce",
+"enlace": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+"resumen": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+"fecha": "2026-12-23T09:57:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
+"enlace": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
+"resumen": "En la huelga general del pasado 11 de noviembre participaron 619.318 trabajadores, un 3,2% de los afiliados a la Seguridad Social, según las cifras publicadas ayer por el Ministerio de Trabajo. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/23/17980196019691.jpg",
+"fecha": "2026-12-23T09:53:39+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
 "enlace": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
 "resumen": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
