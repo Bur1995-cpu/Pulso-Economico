@@ -1,5 +1,110 @@
 [
 {
+"titulo": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+"enlace": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+"resumen": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+"fuente": "CNBC Economy",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "",
+"fecha": "2026-12-24T05:17:54+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Fondo Monetario Internacional celebró la aprobación de la Ley de Rescate Económico",
+"enlace": "https://www.larepublica.co/economia/el-fondo-monetario-internacional-celebro-la-aprobacion-de-la-ley-de-rescate-4553496",
+"resumen": "\"El FMI trabaja activamente para apoyar los esfuerzos que siguen haciendo las autoridades de Colombia para estabilizar la deuda al tiempo que protegen a los más vulnerables\", señalaron",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T05:01:38+00:00",
+"temas": [
+"América Latina",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Aún con Ley de Ajuste Fiscal, el déficit nacional llegaría a al menos $150 billones para 2027",
+"enlace": "https://www.larepublica.co/economia/aun-con-ley-de-ajuste-fiscal-el-deficit-nacional-llegaria-a-al-menos-150-billones-para-2027-4553471",
+"resumen": "Proyecciones de Corficolombiana afirman que el impacto de la tributaria ascendería a 1,9% del PIB en 2028, es decir, $43,4 billones, y llegaría a $47,8 billones para 2030",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T05:01:35+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "El mayor ajuste fiscal en 35 años es impulsado por el recorte del gasto público en Colombia",
+"enlace": "https://www.larepublica.co/economia/el-recorte-del-gasto-publico-impulsa-el-mayor-ajuste-fiscal-de-colombia-en-35-anos-4553439",
+"resumen": "El análisis de Investigaciones Económicas del Banco de Bogotá señala que la norma representa el mayor ajuste fiscal aprobado en al menos 35 años",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T05:01:26+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+"enlace": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
+"resumen": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T05:00:27+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Global trade: a nativity story",
+"enlace": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+"resumen": "The Markangel Carney, the three wise men and a Starlink in the east",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T05:00:17+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+"enlace": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+"resumen": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T05:00:09+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Is the world heading for a debt crisis?",
+"enlace": "https://www.ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1",
+"resumen": "Ray Dalio explains how countries 'go broke'",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T05:00:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Hacienda espera recaudar unos 160.000 millones por IRPF, casi el doble que cuando Sánchez llegó al Gobierno",
 "enlace": "https://elpais.com/economia/2026-12-24/hacienda-espera-recaudar-unos-160000-millones-por-irpf-casi-el-doble-que-cuando-sanchez-llego-al-gobierno.html",
 "resumen": "El crecimiento del empleo y los salarios, junto al efecto de la inflación, impulsa los ingresos por el impuesto de la renta hasta un nuevo máximo histórico",
@@ -22,6 +127,19 @@
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/WV6R3OBXS5FBPK2GVZI4TTW6PI.jpg?auth=3a4c9a446f7f2a5e27d462a0ffcfc0ac4730566687bdc0b7a1b131fc90c665f2",
 "fecha": "2026-12-24T04:45:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las inversiones alternativas, un fijo en las carteras de los grandes patrimonios",
+"enlace": "https://cincodias.elpais.com/extras/inversion-fondos-planes/2026-12-24/las-inversiones-alternativas-un-fijo-en-las-carteras-de-los-grandes-patrimonios.html",
+"resumen": "El capital privado gana protagonismo y crece el interés por coinversiones o infraestructuras. Ofrece nuevas fuentes de rentabilidad pero sin liquidez",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/4SUDK53HGJDLHARGCG37HT5NSI.jpg?auth=4e869d86eefb8c27cb62f39df2ac2439fa63c8f9e072725e090295f4b6ddb846",
+"fecha": "2026-12-24T04:45:00+00:00",
 "temas": [
 "Economía"
 ]
@@ -78,6 +196,32 @@
 "temas": [
 "Inflación y empleo",
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "Logista, ante el vértigo de perder el atractivo de su dividendo",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/logista-ante-el-vertigo-de-perder-el-atractivo-de-su-dividendo.html",
+"resumen": "Altria descarta una opa sobrevenida por la española en su ofensiva por Imperial Brands y los analistas advierten de los riesgos de perder los acuerdos con su principal accionista",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/H25BS5KDFZK5DPHNVG5U2DF3NE.jpg?auth=7d112fde78c0493a01df96dc9dff85f3b6291b1ad5c980edf04f5f7024942a3a",
+"fecha": "2026-12-24T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Un 2027 volátil: Kutxabank alerta del riesgo de crédito y liquidez en la IA",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/un-2027-volatil-kutxabank-alerta-del-riesgo-de-credito-y-liquidez-en-la-ia.html",
+"resumen": "La entidad mantiene una visión positiva sobre la renta variable en 2027, aunque prefiere la Bolsa europea a la estadounidense. Ve a Francia como principal foco de tensión soberana europea",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ZVVVBHINF5I4NFXSLPYGEWCDJU.jpg?auth=2ddb9807ce68011dae0741a17597dbc67c50cc0838f2fae357bcc3b9193f51cd",
+"fecha": "2026-12-24T04:30:01+00:00",
+"temas": [
+"Mercados"
 ]
 },
 {
@@ -143,6 +287,45 @@
 "fecha": "2026-12-24T04:15:00+00:00",
 "temas": [
 "Empresas"
+]
+},
+{
+"titulo": "Naturgy adapta su estructura financiera para una gran operación corporativa",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-24/naturgy-adapta-su-estructura-financiera-para-una-gran-operacion-corporativa.html",
+"resumen": "Eleva en 2.000 millones su capacidad de endeudamiento con la que ganar flexibilidad y establece cláusulas específicas para cubrirse legalmente ante la ejecución de una gran adquisición que contempla incluso poder lanzar una opa",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/WYI3EACV7NA67AOC4G4DZP6USU.jpg?auth=640c0bdd803fa87a0c250f1ecfc9ad52c1a6c01e0155a5a46c0f47c5970c3a21",
+"fecha": "2026-12-24T04:15:00+00:00",
+"temas": [
+"Empresas"
+]
+},
+{
+"titulo": "Reino Unido no deja de pasar factura a Telefónica",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+"resumen": "El veto a la compra de Netomnia y la enorme deuda de Virgin Media O2 agrava las dificultades de la operadora española en este mercado estratégico",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/J3MPILKI7REVLBKTJUIRZCYPQI.png?auth=1604ca114a63635f9fbab19a2f3e512e516202f3fa02ee4ddf03cfa190cd13bb",
+"fecha": "2026-12-24T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Elon Musk se arroga el dominio del espacio tras el retorno completo de su nuevo Starship con el respaldo del mercado",
+"enlace": "https://elpais.com/economia/2026-12-24/elon-musk-se-arroga-el-dominio-del-espacio-tras-el-retorno-completo-de-su-nuevo-starship-con-el-respaldo-del-mercado.html",
+"resumen": "El magnate recuerda que SpaceX pone en órbita el 90% de la carga total lanzada desde la Tierra. Los analistas defienden que la reutilización de cohetes reducirá costes y acelerará las misiones",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/WFSZ626CZFOPLBX7UAUPC2LZ2A.jpg?auth=06618044c438d2781ed6a31f580ecb10292ef9d2297e3445a855189fb0f3c521",
+"fecha": "2026-12-24T04:15:00+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -28495,125 +28678,6 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-10T07:16:33+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-"enlace": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-"resumen": "India is working on trade deals that will open around \"three-fourths of the global GDP\" for Indian businesses.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-10T05:41:52+00:00",
-"temas": [
-"Comercio",
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Vietnam plans Trump Tower as it pushes for trade deal",
-"enlace": "https://www.ft.com/content/30c3f324-199e-4ef3-883d-ccf24e972baa?syn-25a6b1a6=1",
-"resumen": "With leader To Lam expected to travel to Miami in the coming days, Hanoi hopes it can avoid steep tariffs",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-10T05:23:57+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Triplicar el impuesto al carbono subiría hasta 6% las tarifas de luz en hogares",
-"enlace": "https://www.larepublica.co/economia/triplicar-el-impuesto-al-carbono-subiria-hasta-6-las-tarifas-de-luz-en-los-hogares-colombianos-4543443",
-"resumen": "6% subiría la factura mensual de energía de los hogares por el aumento del impuesto al carbono",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T05:01:38+00:00",
-"temas": [
-"Fiscal y deuda",
-"Energía y materias primas"
-]
-},
-{
-"titulo": "El fenómeno de El Niño comenzaría a perder fuerza a inicios del próximo año",
-"enlace": "https://www.larepublica.co/economia/el-fenomeno-de-el-nino-comenzaria-a-perder-fuerza-a-inicios-del-proximo-ano-4543798",
-"resumen": "Aunque noviembre tuvo 43% menos lluvias que hace un año, Una predicción de la NOAA dice que la anomalía en la zona Niño 3,4 no ha subido y Se mantiene en +2,4 ºC",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T05:01:34+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Empresarios están entre 7% y 9% para el mínimo; trabajadores piden más de 10%",
-"enlace": "https://www.larepublica.co/economia/empresarios-estan-entre-7-y-9-para-el-minimo-trabajadores-piden-mas-de-10-4543609",
-"resumen": "23% fue el último aumento del salario mínimo, definido por decreto presidencial y que dejó el pago en $1,7 millones",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T05:01:29+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Más caros la luz y el mercado: estos son los riesgos de aprobar el impuesto al carbono",
-"enlace": "https://www.larepublica.co/economia/mas-caros-la-luz-y-el-mercado-los-riesgos-de-aprobar-el-impuesto-al-carbono-4543473",
-"resumen": "Los hogares enfrentarían incrementos de entre 5% y 6% en sus facturas de electricidad, mientras que para la industria el aumento sería de entre 8% y 9%, según estimaciones de Andeg",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T05:01:23+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "El ajuste con la Ley de Rescate Económico reduciría recaudación en $42 billones",
-"enlace": "https://www.larepublica.co/economia/el-ajuste-con-la-ley-de-rescate-economico-se-habria-reducido-en-42-billones-4543197",
-"resumen": "Al descuento en renta de ICA y 4x1.000 se suma el no desmonte de los subsidios al Soat para motos de bajo cilindraje y al diésel, cuyo costo rondaría $13 billones anuales",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T05:01:15+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Europe becomes net plastics importer as domestic production falls",
-"enlace": "https://www.ft.com/content/52363f4f-e124-4c4b-ae1a-701f0e7fcc38?syn-25a6b1a6=1",
-"resumen": "Industry warns EU risks becoming reliant on China in another vital industry",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-10T05:00:12+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "He cubierto la guerra en Ucrania desde el principio y este fue el momento más aterrador",
-"enlace": "https://www.bbc.com/mundo/articles/cmglrpn4yp1do?at_medium=RSS&at_campaign=rss",
-"resumen": "Durante los últimos cinco años, desde que el presidente ruso Vladimir Putin lanzó su invasión a gran escala de Ucrania, la periodista de la BBC Daria Taradai ha vivido y trabajado tanto en Lviv como en la capital, Kyiv.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3fb3/live/4c639780-f329-11f1-99b6-a35a62fa4264.jpg",
-"fecha": "2026-12-10T04:59:25+00:00",
 "temas": [
 "Economía"
 ]
