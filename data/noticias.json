@@ -1,5 +1,45 @@
 [
 {
+"titulo": "Incertidumbre fiscal y riesgo soberano presionaron el desempeño de la deuda pública colombiana en diciembre",
+"enlace": "https://www.portafolio.co/economia/incertidumbre-fiscal-y-riesgo-soberano-presionaron-el-desempeno-de-la-deuda-publica-colombiana-en-diciembre-508980",
+"resumen": "El trámite de la Ley de Rescate coincidió con episodios de desvalorización en el mercado de deuda pública.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/08/01/688cd26e93437.jpeg",
+"fecha": "2026-12-24T14:33:31+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Coviandina implementará reversible en la vía de Bogotá Villavicencio por Navidad",
+"enlace": "https://www.larepublica.co/economia/coviandina-implementara-reversible-en-la-via-de-bogota-villavicencio-por-navidad-4554036",
+"resumen": "El operativo contempla la suspensión temporal de obras y el refuerzo de personal y equipos de atención. También habrá restricciones para vehículos de carga pesada entre el 24 y el 27 de diciembre",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T14:10:43+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Ley de rescate: impuesto a los plásticos tendrá cambios tributarios según el origen de las materias primas",
+"enlace": "https://www.portafolio.co/economia/ley-de-rescate-impuesto-a-los-plasticos-tendra-cambios-tributarios-segun-el-origen-de-las-materias-primas-508971",
+"resumen": "Fabricantes nacionales podrán descontar el impuesto pagado por insumos gravados y combustibles para la producción.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/04/01/67ec131691cd6.jpeg",
+"fecha": "2026-12-24T13:52:00+00:00",
+"temas": [
+"Fiscal y deuda",
+"Energía y materias primas"
+]
+},
+{
 "titulo": "De la Espriella publicó su chequeo médico anual y aseguró estar \"totalmente sano\"",
 "enlace": "https://www.larepublica.co/economia/de-la-espriella-publico-su-chequeo-medico-anual-y-aseguro-estar-totalmente-sano-4554002",
 "resumen": "El mandatario explicó que decidió hacer públicos los resultados de sus exámenes para que los colombianos conozcan el estado de salud de su Presidente",
@@ -21,6 +61,19 @@
 "region": "Colombia",
 "imagen": "",
 "fecha": "2026-12-24T13:41:31+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Giant airship company goes into administration",
+"enlace": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+"resumen": "The company says it has been unable to secure the necessary funding to take it into production.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d17/live/d0ee0ae0-ff94-11f1-b462-6bbda1ac84cb.jpg",
+"fecha": "2026-12-24T13:34:28+00:00",
 "temas": [
 "Economía"
 ]
@@ -28966,73 +29019,6 @@
 "fecha": "2026-12-10T14:54:14+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "US inflation steady at 3.7% - here's what is happening with prices",
-"enlace": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
-"resumen": "US inflation eased slightly in November due to lower petrol prices.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd50/live/e1cf6860-c7cf-11f1-9e10-4dcbd31d4273.jpg",
-"fecha": "2026-12-10T14:37:50+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Trump says US and China will extend trade truce",
-"enlace": "https://www.ft.com/content/00375092-f1a0-47d3-bb60-4b26c3ca1de6?syn-25a6b1a6=1",
-"resumen": "US president to meet China’s Xi Jinping at G20 summit next week",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-10T14:36:18+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "La inflación de EEUU se sitúa en el 3,7% en noviembre",
-"enlace": "https://www.expansion.com/economia/2026/12/10/inflacion-eeuu-situa-3-7-noviembre.html",
-"resumen": "El repunte de los precios se sitúa en línea con lo esperado por los analistas, pero sigue lejos del objetivo del 2% marcado por la Fed. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969125691243.jpg",
-"fecha": "2026-12-10T14:22:52+00:00",
-"temas": [
-"Bancos centrales",
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
-"enlace": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
-"resumen": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
-"fecha": "2026-12-10T14:17:21+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Fed ignores Trump’s demands for deep rate cuts",
-"enlace": "https://www.ft.com/content/1c184e65-c6b5-41b0-a15f-faab9e49046f?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter, US budget watchdog chief warns of reckoning over ballooning debt",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-10T14:00:09+00:00",
-"temas": [
-"Bancos centrales",
-"Fiscal y deuda"
 ]
 }
 ]
