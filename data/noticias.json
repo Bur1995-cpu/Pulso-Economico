@@ -1,5 +1,98 @@
 [
 {
+"titulo": "Aprender haciendo, aprender ayudando",
+"enlace": "https://elpais.com/economia/formacion/2026-12-24/aprender-haciendo-aprender-ayudando.html",
+"resumen": "De los campamentos de refugiados saharauis a las aulas de Córdoba y Santa Amalia, los proyectos reconocidos en los Premios Aprendizaje-Servicio 2026 muestran cómo los conocimientos escolares pueden ponerse al servicio de los demás",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/CZ5XWIQ45BCR7NIGGKWNKLSRFY.jpg?auth=c80c4c6cb82b15e0a7a883ad053c38c5b8e0ea55821935d85087b66729a927ab",
+"fecha": "2026-12-24T06:30:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Almost four out of 10 pints are short measures",
+"enlace": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+"resumen": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a9/live/6ce3c410-fee8-11f1-b9c5-a5d8fb8034de.jpg",
+"fecha": "2026-12-24T06:25:07+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Record numbers juggling two jobs, university says",
+"enlace": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+"resumen": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d60/live/b98b1780-fecc-11f1-83aa-1be806eb3ef7.jpg",
+"fecha": "2026-12-24T06:22:37+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+"enlace": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+"resumen": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T06:07:43+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
+"enlace": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
+"resumen": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt The pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/ee58b598373919dbba11e8941d12aee749cd0ebf/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=b16a278030ad0e311b678d2e1985731e",
+"fecha": "2026-12-24T06:00:54+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "UK faces biggest drop in real wages since Liz Truss premiership, economists warn",
+"enlace": "https://www.theguardian.com/money/2026/dec/24/biggest-drop-real-wages-since-liz-truss-economists-warn",
+"resumen": "Inflation expected to outpace wage growth in 2027, adding to pressure on Andy Burnham to ease cost of living Workers in the UK are facing the biggest drop in real wages since Liz Truss was prime minister, economists have warned…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/d3d8d64d7eb06d025646776c89c30fa9fb5fdf20/22_0_2916_2333/master/2916.jpg?width=140&quality=85&auto=format&fit=max&s=b44875e3bf0ed460c7823d5f65d3da16",
+"fecha": "2026-12-24T06:00:53+00:00",
+"temas": [
+"Inflación y empleo",
+"Bancos centrales",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+"enlace": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+"resumen": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T06:00:02+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
 "enlace": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
 "resumen": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
