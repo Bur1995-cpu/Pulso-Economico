@@ -1,5 +1,32 @@
 [
 {
+"titulo": "El Rey alerta de la pérdida de poder adquisitivo y la crisis de vivienda",
+"enlace": "https://www.expansion.com/economia/2026/12/24/rey-alerta-perdida-adquisitivo-crisis-vivienda.html",
+"resumen": "Felipe VI ha comenzado este jueves su tradicional discurso de Navidad recordando a las víctimas de los accidentes de Adamuz (Córdoba) y Urda (Toledo), así como a los que sufrieron el asalto masivo a la frontera en Ceuta o los…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981431026071.png",
+"fecha": "2026-12-24T20:11:56+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Tasa de interés del Banco de la República pasó de 9,25 % a 12,5 % en 2026: por qué el Emisor la subió cinco veces",
+"enlace": "https://www.portafolio.co/economia/finanzas/tasa-de-interes-del-banco-de-la-republica-paso-de-9-25-a-12-5-en-2026-por-que-el-emisor-la-subio-cinco-veces-509008",
+"resumen": "El incremento estuvo marcado por el encarecimiento de los costos laborales, el petróleo y los riesgos climáticos.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/10/01/68dd8141ec4c8.jpeg",
+"fecha": "2026-12-24T19:44:18+00:00",
+"temas": [
+"Bancos centrales",
+"Energía y materias primas"
+]
+},
+{
 "titulo": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
 "enlace": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
 "resumen": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -29106,58 +29133,6 @@
 "fecha": "2026-12-10T21:14:11+00:00",
 "temas": [
 "Bancos centrales",
-"Inflación y empleo"
-]
-},
-{
-"titulo": "El Niño se extendería hasta 2027 y pone en alerta las reservas de agua y energía",
-"enlace": "https://www.larepublica.co/economia/el-nino-se-extenderia-hasta-2027-y-pone-en-alerta-las-reservas-de-agua-y-energia-4544170",
-"resumen": "La Noaa estima una probabilidad superior a 81% de que El Niño se extienda hasta el primer trimestre de 2027. Los embalses están en 74,69% y el Gobierno pide mantener el ahorro hasta mayo",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T20:32:26+00:00",
-"temas": [
-"Energía y materias primas"
-]
-},
-{
-"titulo": "Quién es Gadi Eisenkot, el general retirado cuyo hijo murió en Gaza y que ahora releva a Netanyahu como primer ministro de Israel",
-"enlace": "https://www.bbc.com/mundo/articles/cm4gnjx0g7ypo?at_medium=RSS&at_campaign=rss",
-"resumen": "Apenas cuatro años después de entrar en política, el exjefe del Estado Mayor del ejército israelí fue investido este jueves por el Parlamento israelí como primer ministro.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/128c/live/7b59d0b0-f4f3-11f1-a5fc-d3cea71a83a2.jpg",
-"fecha": "2026-12-10T20:30:11+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-"enlace": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-"resumen": "The U.S. budget hole grew deeper in November, putting the deficit at more than half a trillion dollars just two months into the fiscal year.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-10T19:51:51+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Construction jobs shielded as visa rules tightened further",
-"enlace": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-"resumen": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a6/live/83ee98f0-f4c6-11f1-9328-4b2948afd13d.png",
-"fecha": "2026-12-10T19:49:11+00:00",
-"temas": [
 "Inflación y empleo"
 ]
 }
