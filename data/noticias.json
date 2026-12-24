@@ -1,5 +1,44 @@
 [
 {
+"titulo": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+"enlace": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+"resumen": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T23:09:22+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
+"titulo": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+"enlace": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+"resumen": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2189/live/3ba4a3d0-feb4-11f1-9254-ef00a0bb8b1e.png",
+"fecha": "2026-12-24T22:54:03+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump set to impose export controls on AI chips to China",
+"enlace": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+"resumen": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T22:09:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
 "enlace": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
 "resumen": "El Observatorio Chandra detectó las estrellas, que parecían adornos centelleantes de colores, brillando a través de una nube de gas y polvo.",
@@ -154,6 +193,20 @@
 "fecha": "2026-12-24T18:24:00+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Treasury yields are little changed as investors weigh the level of inflation and the state of the economy",
+"enlace": "https://www.cnbc.com/2026/12/24/us-treasury-yields-holiday-week.html",
+"resumen": "Treasury yields are little changed on Thursday as investors weigh the level of inflation and the state of the economy. Trading ends early for Christmas Eve.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-24T18:05:01+00:00",
+"temas": [
+"Mercados",
+"Inflación y empleo"
 ]
 },
 {
@@ -29051,99 +29104,6 @@
 "fecha": "2026-12-10T23:37:59+00:00",
 "temas": [
 "Inflación y empleo"
-]
-},
-{
-"titulo": "La 'era Sánchez' deja en herencia una presión fiscal récord del 37,6%",
-"enlace": "https://www.expansion.com/economia/2026/12/11/sanchez-deja-herencia-presion-fiscal-record-37-6.html",
-"resumen": "En 2025, el peso de los ingresos fiscales sobre el PIB creció en España al triple de ritmo que en el promedio de los países de la OCDE, ensanchando una brecha que ya alcanza los 3,4 puntos Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969450789782.jpg",
-"fecha": "2026-12-10T23:24:46+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Healey refuses to pledge public sector pay rises in line with inflation next year",
-"enlace": "https://www.theguardian.com/politics/2026/dec/10/healey-refuses-to-pledge-public-sector-pay-rises-in-line-with-inflation-next-year",
-"resumen": "Chancellor says he is confident of beating growth forecasts but there will be no more money for Whitehall departments John Healey has refused to guarantee that the government can afford pay rises for millions of public sector…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/80b3a69bbf934e670997d1467e3551f89b922751/1037_1086_2878_2303/master/2878.jpg?width=140&quality=85&auto=format&fit=max&s=df190f428e83dba364a10d2e48aa680f",
-"fecha": "2026-12-10T23:21:48+00:00",
-"temas": [
-"Inflación y empleo",
-"Mercados"
-]
-},
-{
-"titulo": "El 60% de trabajadores en convenio pierde poder adquisitivo en 2026",
-"enlace": "https://www.expansion.com/economia/2026/12/11/60-trabajadores-convenio-pierde-adquisitivo-2026.html",
-"resumen": "Las alzas de sueldos pactadas en convenio crecen un 3,08% hasta noviembre, un punto por debajo del IPC actual y cerca de 6 millones de asalariados no cuentan con cláusula de garantía salarial. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969439389098.jpg",
-"fecha": "2026-12-10T23:05:46+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Bruselas plantea otro golpe al comercio electrónico con una nueva tasa a los envíos",
-"enlace": "https://www.expansion.com/economia/2026/12/11/bruselas-plantea-golpe-comercio-electronico-nueva-tasa-envios.html",
-"resumen": "La Comisión Europea propone cobrar una tercera tasa a las ventas digitales procedentes de terceros países ante la avalancha de productos que no cumplen la legalidad. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969438281967.jpg",
-"fecha": "2026-12-10T23:04:01+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Ley de Rescate se frena por falta de publicación del texto aprobado en primer debate",
-"enlace": "https://www.larepublica.co/economia/ley-de-rescate-economico-se-frena-por-falta-de-publicacion-del-texto-aprobado-en-primer-debate-4544372",
-"resumen": "La falta de publicación del articulado definitivo mantiene pendiente la continuidad del trámite en las plenarias del Congreso",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T23:01:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-"enlace": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-"resumen": "The CPI was expected to show an annual inflation rate in November of 3.7% on a monthly decrease of 0.1%, according to the Dow Jones consensus forecast.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-10T22:57:36+00:00",
-"temas": [
-"Inflación y empleo",
-"Mercados"
-]
-},
-{
-"titulo": "Jorge Yarur, el millonario chileno que compró el \"vestido de la venganza\" de la princesa Diana de Gales por US$5,8 millones",
-"enlace": "https://www.bbc.com/mundo/articles/cqwy4evk4dl9o?at_medium=RSS&at_campaign=rss",
-"resumen": "El comprador planea exhibir el icónico vestido que la princesa Diana lució en 1994 como parte de una exposición en París el próximo año.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d0e3/live/931d94b0-f4ea-11f1-8b27-0d794c29198a.jpg",
-"fecha": "2026-12-10T22:55:15+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
