@@ -1,5 +1,84 @@
 [
 {
+"titulo": "Se registró incendio en San Cristóbal que generó gran columna de humo en Bogotá",
+"enlace": "https://www.larepublica.co/economia/se-registro-incendio-en-san-cristobal-que-genero-gran-columna-de-humo-en-bogota-4554206",
+"resumen": "La emergencia se registró en el sector de Aguas Claras, donde unidades de Bomberos adelantaron labores para controlar las llamas",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T17:37:15+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Bogotá registra una de las temperaturas más altas en su historia según el Ideam",
+"enlace": "https://www.larepublica.co/economia/bogota-registra-una-de-las-temperaturas-mas-altas-en-su-historia-segun-el-ideam-4554190",
+"resumen": "Ciudades como Valledupar, Sincelejo o Montería registrarían temperaturas de hasta 40 grados, seguida de Urumita, con 37,8 grados, El Guamo con 37,6, San Sebastián de Buenavista registrando 37,4",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-24T17:31:31+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Estas serán las economías más grandes de 2027 en América Latina ¿En qué puesto quedó Colombia en proyecciones?",
+"enlace": "https://www.portafolio.co/economia/gobierno/estas-seran-las-economias-mas-grandes-de-2027-en-america-latina-en-que-puesto-quedo-colombia-en-proyecciones-509002",
+"resumen": "Brasil, México y Argentina encabezarán las economías de América Latina en 2027",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/08/15/689ff65472762.jpeg",
+"fecha": "2026-12-24T17:10:45+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Banco de la República: El Emisor proyecta un 2027 complejo en varios frentes",
+"enlace": "https://www.portafolio.co/economia/banco-de-la-republica-el-emisor-proyecta-un-2027-complejo-en-varios-frentes-509000",
+"resumen": "Alza del salario mínimo de 11,1% podría sumar nuevas presiones a la inflación colombiana durante 2027.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/21/6b29254997a9f.r_d.672-378-0.jpeg",
+"fecha": "2026-12-24T17:00:47+00:00",
+"temas": [
+"Inflación y empleo",
+"Bancos centrales"
+]
+},
+{
+"titulo": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+"enlace": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+"resumen": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-29429589",
+"fecha": "2026-12-24T16:55:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Euro cae este 24 de diciembre: la divisa cotiza por debajo de $3.700 y sigue la tendencia de las últimas semanas",
+"enlace": "https://www.portafolio.co/economia/finanzas/euro-cae-este-24-de-diciembre-la-divisa-cotiza-por-debajo-de-3-700-y-sigue-la-tendencia-de-las-ultimas-semanas-508998",
+"resumen": "Este nivel representa un retroceso diario del 1,56 % para la moneda europea.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/01/19/696e5a6e3d591.jpeg",
+"fecha": "2026-12-24T16:46:36+00:00",
+"temas": [
+"Divisas y cripto"
+]
+},
+{
 "titulo": "Cyberattacks are driving the next big AI trade",
 "enlace": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
 "resumen": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
@@ -29069,34 +29148,6 @@
 "fecha": "2026-12-10T17:44:48+00:00",
 "temas": [
 "Bancos centrales"
-]
-},
-{
-"titulo": "Inflation Eased in November, but Price Increases Remain Widespread",
-"enlace": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
-"resumen": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-gjzp/10biz-inflation-gjzp-mediumSquareAt3X.jpg",
-"fecha": "2026-12-10T17:36:52+00:00",
-"temas": [
-"Energía y materias primas",
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-"enlace": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-"resumen": "Implan estimates fewer entry-level hires in AI-exposed fields could reduce U.S. GDP by about $11 billion a year.",
-"fuente": "CNBC Economy",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "",
-"fecha": "2026-12-10T16:51:27+00:00",
-"temas": [
-"Inflación y empleo",
-"Fiscal y deuda"
 ]
 }
 ]
