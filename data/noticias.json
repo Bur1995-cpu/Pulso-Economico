@@ -1,5 +1,83 @@
 [
 {
+"titulo": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+"enlace": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+"resumen": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-85477992",
+"fecha": "2026-12-24T18:33:00+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+"enlace": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+"resumen": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-14624165",
+"fecha": "2026-12-24T18:24:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+"enlace": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+"resumen": "The U.S. retail price for diesel dips amid increases for gasoline and diesel stockpiles.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-36129012",
+"fecha": "2026-12-24T17:59:00+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+"enlace": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+"resumen": "Rates have been stuck in a narrow range and above 7% for several months.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-85477479",
+"fecha": "2026-12-24T17:53:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+"enlace": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
+"resumen": "La superluna de diciembre, conocida como la Luna Fría, fue la más grande del año y la mayor desde 2018.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+"fecha": "2026-12-24T17:52:38+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Procuraduría pide al Fondo Milagro evaluar la suspensión de nuevos contratos con su firma asesora en demoliciones",
+"enlace": "https://www.portafolio.co/economia/gobierno/procuraduria-pide-al-fondo-milagro-evaluar-la-suspension-de-nuevos-contratos-con-su-firma-asesora-en-demoliciones-509005",
+"resumen": "La decisión sobre una eventual suspensión corresponde a las entidades responsables de la contratación del fondo.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/02/10/698bf2faa32ca.jpeg",
+"fecha": "2026-12-24T17:43:48+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Se registró incendio en San Cristóbal que generó gran columna de humo en Bogotá",
 "enlace": "https://www.larepublica.co/economia/se-registro-incendio-en-san-cristobal-que-genero-gran-columna-de-humo-en-bogota-4554206",
 "resumen": "La emergencia se registró en el sector de Aguas Claras, donde unidades de Bomberos adelantaron labores para controlar las llamas",
@@ -10,6 +88,19 @@
 "fecha": "2026-12-24T17:37:15+00:00",
 "temas": [
 "América Latina"
+]
+},
+{
+"titulo": "Procuraduría pide frenar nuevos contratos del Fondo Milagro con firma cuestionada",
+"enlace": "https://www.portafolio.co/economia/gobierno/procuraduria-pide-frenar-nuevos-contratos-del-fondo-milagro-con-firma-cuestionada-509004",
+"resumen": "El organismo de control solicitó evaluar la suspensión de nuevas asignaciones a Cortés y Mora Ingenieros.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/09/25/66f4819226bca.jpeg",
+"fecha": "2026-12-24T17:34:43+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -29068,86 +29159,6 @@
 "fecha": "2026-12-10T18:49:07+00:00",
 "temas": [
 "Comercio"
-]
-},
-{
-"titulo": "Gremios propusieron un aumento de 6,77% para el salario mínimo en 2027",
-"enlace": "https://www.larepublica.co/economia/gremios-propusieron-un-aumento-de-6-77-para-el-salario-minimo-en-2027-4544144",
-"resumen": "Los representantes del empresariado se concentraron en la fórmula técnica de IPC + productividad para determinar el tamaño del ajuste propuesto",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T18:37:51+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "El cómico danés al que engañaron para que protagonizara un 'Show de Truman' real: \"Me sentí enfadado y avergonzado\"",
-"enlace": "https://www.bbc.com/mundo/articles/c6n904231lxvo?at_medium=RSS&at_campaign=rss",
-"resumen": "Al humorista danés Rasmus Wallbridge le dijeron que iba a ser el protagonista de un documental, pero se trataba de una elaborada broma.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-10T18:21:42+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Los vestidos más caros jamás subastados antes del récord de Diana de Gales",
-"enlace": "https://www.expansion.com/sociedad/album/2026/12/10/vestidos-caros-jamas-subastados-record-diana-gales.html",
-"resumen": "El vestido de la \"venganza\" que lució Diana de Gales el mismo día que el príncipe Carlos confesó en televisión que le había sido infiel alcanzó esta semana el récrod del más caro jamas subastado. Pero tiene varios precedentes que…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/10/17969258388934.jpg",
-"fecha": "2026-12-10T18:04:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Medio millón de muertos, 130.000 desaparecidos y un país militarizado: el alto costo de la guerra contra el narco iniciada hace 20 años en México",
-"enlace": "https://www.bbc.com/mundo/articles/cq9vw2ggj2lno?at_medium=RSS&at_campaign=rss",
-"resumen": "Hace 20 años el gobierno mexicano puso al ejército en las calles para combatir el narcotráfico con resultados que todavía causan un fuerte debate en el país.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4fd4/live/07dac260-f4ae-11f1-99bd-dd77511731ba.jpg",
-"fecha": "2026-12-10T17:57:10+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Fitch mantuvo la calificación de Colombia en BB, pero advierte por déficit fiscal y deuda",
-"enlace": "https://www.larepublica.co/economia/fitch-mantuvo-la-calificacion-de-colombia-en-bb-pero-advierte-por-deficit-fiscal-y-deuda-4544107",
-"resumen": "La calificadora prevé que la deuda pública llegue a 64,9% del PIB en 2028 y advierte sobre los riesgos de la Ley de Rescate y la inflación",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-10T17:54:28+00:00",
-"temas": [
-"Fiscal y deuda",
-"Inflación y empleo",
-"América Latina"
-]
-},
-{
-"titulo": "Divided Fed Finalizes Looser Capital Rules for Banks",
-"enlace": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
-"resumen": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-banks-deregulation-hgwq/10biz-banks-deregulation-hgwq-mediumSquareAt3X.jpg",
-"fecha": "2026-12-10T17:44:48+00:00",
-"temas": [
-"Bancos centrales"
 ]
 }
 ]
