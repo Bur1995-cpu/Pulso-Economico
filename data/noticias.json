@@ -1,5 +1,19 @@
 [
 {
+"titulo": "Reforma tributaria sancionada por De La Espriella: estos son los cambios en impuestos, salud y gasto público",
+"enlace": "https://www.portafolio.co/economia/reforma-tributaria-sancionada-por-de-la-espriella-estos-son-los-cambios-en-impuestos-salud-y-gasto-publico-509012",
+"resumen": "La nueva ley contempla recortes en entidades estatales y beneficios para deudores de la Dian.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/15/6b2163ae13bc3.jpeg",
+"fecha": "2026-12-25T13:33:54+00:00",
+"temas": [
+"Fiscal y deuda",
+"Empresas"
+]
+},
+{
 "titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
 "enlace": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
 "resumen": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
@@ -21,6 +35,19 @@
 "region": "Global",
 "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab35/live/599acf30-fd43-11f1-846a-eb263a05727a.jpg",
 "fecha": "2026-12-25T12:03:36+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "AI is accelerating cyberattacks. The playbook looks familiar",
+"enlace": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+"resumen": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-25T12:00:01+00:00",
 "temas": [
 "Economía"
 ]
@@ -28579,71 +28606,6 @@
 "fecha": "2026-12-11T13:53:36+00:00",
 "temas": [
 "Energía y materias primas"
-]
-},
-{
-"titulo": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-"enlace": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-"resumen": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/c0151830-f576-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-11T13:47:05+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "NHS contract with Palantir to cost three times original estimate",
-"enlace": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-"resumen": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6459/live/b936a460-f554-11f1-a3b0-edb0cfb0b68a.png",
-"fecha": "2026-12-11T13:44:53+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Así funciona el euro digital al que la UE ha dado luz verde y que podría estar disponible en 2029",
-"enlace": "https://www.expansion.com/economia/2026/12/11/asi-funciona-euro-digital-ue-dado-luz-verde-podria-disponible-2029.html",
-"resumen": "El euro digital será una realidad en el día a día de los ciudadanos europeos. Se trata de un nuevo medio de pago adicional que se sumará a las opciones que ya ofrecen las tarjetas de crédito o débito, Bizum, los billetes y las…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969955133606.jpg",
-"fecha": "2026-12-11T13:25:30+00:00",
-"temas": [
-"Divisas y cripto"
-]
-},
-{
-"titulo": "CGT propone un ajuste al mínimo de 15% con aportes de 3% a un \"salario solidario\"",
-"enlace": "https://www.larepublica.co/economia/cgt-propone-un-ajuste-al-minimo-de-15-con-aportes-para-un-fondo-de-bienestar-social-4544662",
-"resumen": "El planteamiento que coincide con la iniciativa de \"salario solidario\" impulsada por el presidente De La Espriella retomando una propuesta de la propia CGT",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T13:17:55+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Los rubros indexados al mínimo acumularon una inflación de 9,5% hasta noviembre",
-"enlace": "https://www.larepublica.co/economia/los-rubros-indexados-al-salario-minimo-acumularon-una-inflacion-de-9-5-a-noviembre-4544736",
-"resumen": "Un informe del centro de estudios Anif plantea que el aumento de los precios debería estar en el centro de la negociación salarial para 2027",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T12:56:32+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
