@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Abelardo de la Espriella tendrá seis meses para reorganizar el Estado: estos son los cambios que podrá realizar",
+"enlace": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
+"resumen": "El Congreso vigilará el cumplimiento de las medidas.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/08/6af0893ca7f9f.r_d.1755-830-0.jpeg",
+"fecha": "2026-12-25T20:10:31+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Homicidios en Colombia disminuyeron 22% durante Nochebuena, según el balance de seguridad de la Policía Nacional",
+"enlace": "https://www.portafolio.co/economia/regiones/homicidios-en-colombia-disminuyeron-22-durante-nochebuena-segun-el-balance-de-seguridad-de-la-policia-nacional-509024",
+"resumen": "Las autoridades atendieron 38.894 llamadas durante el 24 de diciembre, un promedio de 1.621 reportes por hora.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2ec85ddc55e.r_d.301-158-1.png",
+"fecha": "2026-12-25T19:56:27+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "Gobierno destinará $295.202 millones para mejorar viviendas afectadas por el terremoto",
 "enlace": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
 "resumen": "A través de la Resolución 1075 del 24 de diciembre de 2026, el Fondo Nacional de Vivienda, Fonvivienda, estableció los recursos disponibles",
@@ -28223,98 +28249,6 @@
 "fecha": "2026-12-11T20:37:45+00:00",
 "temas": [
 "Mercados"
-]
-},
-{
-"titulo": "Así quedaron los grupos para el Mundial Femenino de Fútbol Brasil 2027: ¿contra quién se enfrenta tu selección?",
-"enlace": "https://www.bbc.com/mundo/articles/c6kgv4gy2w31o?at_medium=RSS&at_campaign=rss",
-"resumen": "Un total de 32 selecciones disputarán la edición femenina del Mundial FIFA del 24 de junio al 25 de julio del año que viene en Brasil.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b28f/live/1a752d30-f5a2-11f1-a91c-e19c4d862283.jpg",
-"fecha": "2026-12-11T20:33:40+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-"enlace": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-"resumen": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T20:23:20+00:00",
-"temas": [
-"Energía y materias primas"
-]
-},
-{
-"titulo": "On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX",
-"enlace": "https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html",
-"resumen": "A options trader placed a low probability bet that the VIX will make a record high in February",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T20:15:33+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
-"enlace": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
-"resumen": "El Gobierno busca ampliar la oferta habitacional para los hogares afectados por el sismo del 10 de agosto. Los constructores podrán postular proyectos VIS y VIP que estén próximos a terminarse",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T20:01:26+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-"enlace": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-"resumen": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T19:52:02+00:00",
-"temas": [
-"Inflación y empleo",
-"Bancos centrales"
-]
-},
-{
-"titulo": "La informalidad laboral se redujo hasta 54,5% entre agosto y octubre, según el Dane",
-"enlace": "https://www.larepublica.co/economia/la-informalidad-laboral-se-redujo-hasta-54-5-entre-agosto-y-octubre-segun-el-dane-4545046",
-"resumen": "La proporción de ocupados informales bajó 0,9 puntos porcentuales frente a 2025. En las 23 principales ciudades la reducción fue de 2 puntos",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T19:49:25+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "\"Las crisis fiscales no se anuncian y son crueles\", viceministro de Hacienda",
-"enlace": "https://www.larepublica.co/economia/las-crisis-fiscales-no-se-anuncian-y-son-crueles-viceministro-de-hacienda-4544996",
-"resumen": "En otras apariciones públicas, Betancur ya ha venido destacando la gravedad de la situación fiscal.",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T19:44:30+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
