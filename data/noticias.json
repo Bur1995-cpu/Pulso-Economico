@@ -1,5 +1,31 @@
 [
 {
+"titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
+"enlace": "https://www.bbc.com/mundo/articles/cmy99qd3jznxo?at_medium=RSS&at_campaign=rss",
+"resumen": "Rob y Dianne Parsons invitaron a un hombre a su casa y vivió con ellos durante 45 años.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ae5d/live/bb007490-ffec-11f1-83aa-1be806eb3ef7.png",
+"fecha": "2026-12-25T22:28:14+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Nuevos impuestos comenzarán a regir desde enero de 2027 y este será su calendario",
+"enlace": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
+"resumen": "La Ley 2646 de 2026 fue sancionada el 24 de diciembre y establece fechas distintas para la entrada en vigor de sus medidas",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T22:10:37+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
 "titulo": "Abelardo de la Espriella tendrá seis meses para reorganizar el Estado: estos son los cambios que podrá realizar",
 "enlace": "https://www.portafolio.co/economia/gobierno/abelardo-de-la-espriella-tendra-seis-meses-para-reorganizar-el-estado-estos-son-los-cambios-que-podra-realizar-509025",
 "resumen": "El Congreso vigilará el cumplimiento de las medidas.",
@@ -28105,110 +28131,6 @@
 "fecha": "2026-12-11T23:06:27+00:00",
 "temas": [
 "Fiscal y deuda"
-]
-},
-{
-"titulo": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-"enlace": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-"resumen": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T22:29:18+00:00",
-"temas": [
-"Empresas"
-]
-},
-{
-"titulo": "Maryland Declares Emergency Amid Cyberattack on Unemployment Systems",
-"enlace": "https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html",
-"resumen": "The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-unemployment-cvpj/11dc-unemployment-cvpj-mediumSquareAt3X.jpg",
-"fecha": "2026-12-11T22:01:55+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "La próxima semana podría haber mínimo concertado entre sindicatos y gremios",
-"enlace": "https://www.larepublica.co/economia/ya-habria-acuerdo-para-definir-el-aumento-del-salario-minimo-para-2027-segun-mintrabajo-4545057",
-"resumen": "La ministra Natalia López afirmó que durante las reuniones bilaterales desarrolladas el viernes 11 de diciembre,se dio un paso importante en la negociación, y espera \"dar buenas noticias a los colombianos el lunes\"",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T22:00:37+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-"enlace": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-"resumen": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
-"fecha": "2026-12-11T21:49:15+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "¿Es el final político de Netanyahu? Los momentos clave de la carrera del polémico \"rey Bibi\"",
-"enlace": "https://www.bbc.com/mundo/watch/c64gnj5ez9p1o?at_medium=RSS&at_campaign=rss",
-"resumen": "Netanyahu deja el poder aún bajo la sombra de los ataques de Hamás del 7 de octubre de 2023.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/be4a/live/2889cd30-f5a3-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-11T21:47:10+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-"enlace": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-"resumen": "The agency first cleared Foundayo for weight management in April.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T21:43:24+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Principal outage: What to know as millions of customers can’t access 401(k)s",
-"enlace": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-"resumen": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T21:42:31+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-"enlace": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-"resumen": "Multiple companies issued notices to their employees after experiencing disruptions from an outage with their 401(k) provider, Principal Financial Group.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T21:41:41+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
