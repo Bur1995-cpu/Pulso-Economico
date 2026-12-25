@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Gobierno destinará $295.202 millones para mejorar viviendas afectadas por el terremoto",
+"enlace": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
+"resumen": "A través de la Resolución 1075 del 24 de diciembre de 2026, el Fondo Nacional de Vivienda, Fonvivienda, estableció los recursos disponibles",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T19:23:32+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Nivel de los embalses de Chingaza cayó más de seis puntos porcentuales en 15 días",
+"enlace": "https://www.larepublica.co/economia/nivel-de-los-embalses-de-chingaza-cayo-mas-de-seis-puntos-porcentuales-en-15-dias-4554569",
+"resumen": "Siete de los ocho embalses monitoreados por la CAR registraron una tendencia descendente. Tominé y Chuza presentan los menores niveles de almacenamiento, con 56,12% y 59,85%, respectivamente",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T19:07:16+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Por qué el fenómeno de El Niño se llama así (incluso en inglés) y cuál es su vínculo con la Navidad",
 "enlace": "https://www.bbc.com/mundo/articles/c6d00gelp2myo?at_medium=RSS&at_campaign=rss",
 "resumen": "Los cambios observados a finales de año por los pescadores peruanos los llevaron a relacionar dichas alteraciones con el nacimiento del niño Jesús.",
@@ -28287,45 +28313,6 @@
 "region": "Colombia",
 "imagen": "",
 "fecha": "2026-12-11T19:44:30+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Tras ratificarse la nota de Fitch, Gobierno dice que es indispensable la Ley de Rescate",
-"enlace": "https://www.larepublica.co/economia/tras-ratificarse-nota-de-fitch-gobierno-dice-que-es-indispensable-la-ley-de-rescate-4545047",
-"resumen": "MinHacienda citó a la firma calificadora y advirtió que sin el ajuste fiscal, la deuda del país llegará a 64,9% del PIB",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T19:33:24+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-"enlace": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
-"resumen": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T19:25:30+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
-"enlace": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
-"resumen": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T19:00:01+00:00",
 "temas": [
 "Economía"
 ]
