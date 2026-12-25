@@ -1,5 +1,18 @@
 [
 {
+"titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
+"enlace": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
+"resumen": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking, entre otras",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/UHU2BXELLZKWHMLZPSRGKHXVGU.jpg?auth=11197589678fe6f5e1e0f352e475b9cc001b0176ea861e50d05e74c4718f1376",
+"fecha": "2026-12-25T11:05:43+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "El fundador de Konecta toma de nuevo el control tras una quita total de la deuda de 1.150 millones",
 "enlace": "https://cincodias.elpais.com/companias/2026-12-25/el-fundador-de-konecta-toma-de-nuevo-el-control-tras-una-quita-total-de-la-deuda-de-1150-millones.html",
 "resumen": "José María Pacheco recupera la mayoría del capital de la firma de ‘call center’ ocho años después de venderla al fondo británico ICG",
@@ -28681,123 +28694,6 @@
 "region": "España",
 "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969891832367.jpg",
 "fecha": "2026-12-11T11:39:52+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Aprobar primero, corregir después",
-"enlace": "https://www.expansion.com/opinion/2026/12/11/aprobar-primero-corregir-despues.html",
-"resumen": "Hoja de ruta para el transporte eléctrico hasta 2030: en torno a 2.000 millones se destinan a conectar nueva demanda en las redes de distribución, prácticamente lo mismo que los 2.010 millones de las interconexiones…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969890721969.jpg",
-"fecha": "2026-12-11T11:38:11+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Britain and Europe need grand strategy, not micromanagement",
-"enlace": "https://www.ft.com/content/4699ae25-97a9-4f8f-b582-9b5a16e786a6",
-"resumen": "We must work together to protect our interests in a world of much greater disorder",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T11:28:04+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Cómo se reconfigura el cerebro tras el parto y cómo esos cambios se mantienen durante años",
-"enlace": "https://www.bbc.com/mundo/articles/cmy0xdw90q0wo?at_medium=RSS&at_campaign=rss",
-"resumen": "Las madres experimentan profundos cambios en su cerebro durante el embarazo y después del parto, que despejan su materia gris para prepararlas para la maternidad.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f103/live/f9f46f00-f554-11f1-a3b0-edb0cfb0b68a.jpg",
-"fecha": "2026-12-11T11:21:20+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-"enlace": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-"resumen": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-"fecha": "2026-12-11T11:15:53+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Fira de Barcelona acelera el crecimiento y cierra 2026 con un récord de ingresos de 380 millones",
-"enlace": "https://www.expansion.com/catalunya/2026/12/11/fira-barcelona-acelera-crecimiento-cierra-2026-record-ingresos-380-millones.html",
-"resumen": "Las obras del nuevo edificio Zero culminarán en julio y su primera gran prueba será, en 2028, el MWC. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969875070404.jpg",
-"fecha": "2026-12-11T11:11:51+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "AI is about to bestow income inequality we’ve never seen before",
-"enlace": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-"resumen": "It’s becoming apparent that the distribution of income in the AI era will be shaped in a battle of workers v machines Are Americans ready for the wave of inequality that is about to overcome them? The burst in income inequality…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/5e56a06c8f69a24970ea798c875d539935199750/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=cdd8fea0dccd1a2de5967b019885726a",
-"fecha": "2026-12-11T11:00:04+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "FirstFT: Investors bet against ‘the house’",
-"enlace": "https://www.ft.com/content/d4c838ac-6443-4d6e-ad47-88dd5a71d62d?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter: Eisenkot ousts Netanyahu and Nvidia’s ‘significant’ change to its business model",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T10:59:59+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "La UE acuerda una subida de los impuestos mínimos al tabaco",
-"enlace": "https://www.expansion.com/fiscal/2026/12/11/ue-acuerda-subida-impuestos-minimos-tabaco.html",
-"resumen": "Los ministros de Finanzas de la UE acuerdan actualizar la presión fiscal sobre el tabaco tras 15 años sin cambios y llevan la tasa mínima en los cigarrillos a los 200 euros por cada 1.000 unidades frente a los 90 euros…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/07/17965980241664.jpg",
-"fecha": "2026-12-11T10:58:00+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "South African envoy pitches metals deal in bid for invitation to Trump’s G20",
-"enlace": "https://www.ft.com/content/3fcd023e-6dfd-4b60-ba8b-7f2ea4b99f70?syn-25a6b1a6=1",
-"resumen": "Ambassador Roelf Meyer offers Washington sweeping mineral concessions and up to $31bn worth of LNG purchases",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T10:53:52+00:00",
 "temas": [
 "Economía"
 ]
