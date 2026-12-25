@@ -1,5 +1,31 @@
 [
 {
+"titulo": "La verdadera historia de Nicolas Flamel y la piedra filosofal, una de las mayores leyendas de la química",
+"enlace": "https://www.bbc.com/mundo/articles/c39wzq97grnjo?at_medium=RSS&at_campaign=rss",
+"resumen": "El mito de Nicolás y Pernelle Flamel, parisinos medievales que supuestamente fabricaron oro con una «piedra filosofal», desató una obsesión que duró siglos.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20ea/live/3d8afbe0-d3c6-11f1-a701-fddedf244c16.jpg",
+"fecha": "2026-12-25T12:31:34+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "La niña de 8 años que hace más de un siglo logró que un diario de EE.UU. afirmara que Papá Noel existe",
+"enlace": "https://www.bbc.com/mundo/articles/ck987z0m3ejeo?at_medium=RSS&at_campaign=rss",
+"resumen": "En 1897 un periódico de Nueva York recibió una carta con una pregunta comprometedora. La respuesta que publicó fue mucho más allá de alimentar un mito: ofreció razones para seguir creyendo.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/ab35/live/599acf30-fd43-11f1-846a-eb263a05727a.jpg",
+"fecha": "2026-12-25T12:03:36+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Ikea se suma a la oleada de ciberataques que golpea a las grandes empresas españolas",
 "enlace": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html",
 "resumen": "La lista de intrusiones informáticas en las últimas semanas ha afectado a Endesa, Renfe, Aena, la Agencia Tributaria, Red.es, Redsys, la DGT, HM Hospitales, Sanitas, Seur, Indra, LaLiga, Nestlé y Booking, entre otras",
@@ -28618,84 +28644,6 @@
 "fecha": "2026-12-11T12:56:32+00:00",
 "temas": [
 "Inflación y empleo"
-]
-},
-{
-"titulo": "La IA se queda rezagada en el trabajo: solo un 6% de empleados la usan a diario en su entorno laboral",
-"enlace": "https://elpais.com/economia/2026-12-11/la-ia-se-queda-rezagada-en-el-trabajo-solo-un-6-de-empleados-la-usan-a-diario-su-entorno-laboral.html",
-"resumen": "Una macroencuesta de la OCDE avisa del riesgo de una creciente brecha entre economías desarrolladas y de bajos ingresos",
-"fuente": "El País Economía",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/I4KT64GSCZI4FGAAF6YJ6XKLCY.jpg?auth=26bba7bfa3850495e117885b20adfbd909221a2c900d240cf5a496eb73ab1e32",
-"fecha": "2026-12-11T12:49:07+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-"enlace": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-"resumen": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T12:42:27+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "\"Nos dijeron que nos iban a desaparecer\": sindicalistas en Venezuela denuncian una detención que abre interrogantes sobre la apertura política",
-"enlace": "https://www.bbc.com/mundo/articles/cw0k6y1453k0o?at_medium=RSS&at_campaign=rss",
-"resumen": "Un grupo de dirigentes sindicales dicen que fue detenido por hombres armados y encapuchados en medio de una huelga en Ferrominera Orinoco.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8ce9/live/2eecea60-f560-11f1-a67a-55122d942ca0.jpg",
-"fecha": "2026-12-11T12:20:21+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Bogotá restringirá el uso de ciclorrutas para vehículos eléctricos desde enero de 2027",
-"enlace": "https://www.larepublica.co/economia/bogota-restringira-el-uso-de-ciclorrutas-para-vehiculos-electricos-desde-enero-de-2027-4544648",
-"resumen": "Patinetas y bicicletas eléctricas deberán cumplir requisitos técnicos para circular por estas vías y los demás vehículos tendrán que usar corredores mixtos",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T12:12:41+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-"enlace": "https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html",
-"resumen": "About $107 billion in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T12:03:29+00:00",
-"temas": [
-"Bancos centrales"
-]
-},
-{
-"titulo": "Tecnología para unas redes eléctricas tensionadas",
-"enlace": "https://www.expansion.com/economia/2026/12/11/tecnologia-redes-electricas-tensionadas.html",
-"resumen": "Los operadores utilizan sensores y software sofisticado para extraer más capacidad de las redes ya instaladas. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/11/17969891832367.jpg",
-"fecha": "2026-12-11T11:39:52+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
