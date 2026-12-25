@@ -1,5 +1,84 @@
 [
 {
+"titulo": "La Ley de Rescate tendría un impacto fiscal de $204 billones entre 2027 y 2030",
+"enlace": "https://www.larepublica.co/economia/la-ley-de-rescate-tendria-un-impacto-fiscal-de-204-billones-entre-2027-y-2030-4554161",
+"resumen": "Renglones como la reducción del Estado, mayores aportes a seguridad social y el IVA serían los que más aportarían a las arcas estatales",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T05:02:57+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Conozca los siete factores que pondrán a prueba la economía colombiana en 2027",
+"enlace": "https://www.larepublica.co/economia/conozca-los-siete-factores-que-pondran-a-prueba-la-economia-colombiana-en-2027-4554151",
+"resumen": "Banco de Bogotá proyecta un crecimiento de 1,5% para 2027 e identifica siete factores que incidirán en la economía, entre ellos el ajuste fiscal, El Niño, la inversión, las tasas de interés y el panorama electoral",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T05:01:10+00:00",
+"temas": [
+"Bancos centrales",
+"América Latina"
+]
+},
+{
+"titulo": "Quienes ganan un salario mínimo en el país son cerca de 1,1 millones de ocupados",
+"enlace": "https://www.larepublica.co/economia/personas-que-ganan-un-salario-minimo-en-el-pais-son-cerca-de-1-1-millones-4554191",
+"resumen": "Quienes ganan menos de un salario mínimo llegaron a 12,68 millones de ocupados, lo que representa 53,4% del total; en 2025 eran 11,44 millones, equivalentes a 49,3%",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-25T05:01:04+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Energy-importing countries paid $680bn extra for fuel in 2026",
+"enlace": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+"resumen": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-25T05:00:18+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+"enlace": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+"resumen": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-25T05:00:09+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+"enlace": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+"resumen": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/733d/live/a49b50d0-fd71-11f1-877b-65256a03e0ed.jpg",
+"fecha": "2026-12-25T04:58:43+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Las comunidades que aplican los topes al alquiler buscan vías para blindar la medida",
 "enlace": "https://elpais.com/economia/vivienda/2026-12-25/las-comunidades-que-aplican-los-topes-al-alquiler-buscan-vias-para-blindar-la-medida.html",
 "resumen": "Navarra confía en su autogobierno para preservar los límites, mientras Cataluña y el País Vasco estudian alternativas ante la posible derogación por PP y Vox",
@@ -28852,86 +28931,6 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-11T06:00:01+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Mi Casa en Bogotá buscar ampliar las alternativas para acceder a vivienda propia",
-"enlace": "https://www.larepublica.co/economia/mi-casa-en-bogota-amplia-las-alternativas-para-acceder-a-vivienda-propia-y-mejorar-las-condiciones-4544401",
-"resumen": "Secretaría de Hábitat de Bogotá, la apuesta es conectar la capacidad económica de los hogares con una oferta de vivienda bien localizada",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T05:01:57+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "El mínimo para 2027 estaría entre $2,13 y $2,32 millones con auxilio de transporte",
-"enlace": "https://www.larepublica.co/economia/el-minimo-en-2027-estaria-entre-2-1-y-2-3-millones-con-auxilio-de-transporte-4543854",
-"resumen": "Mientras los gremios empresariales plantean un salario base de no más de $1,86 millones, los sindicatos piden un alza de 16%, es decir, un mínimo de $2,03 millones sin auxilios",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T05:01:55+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Fitch ratificó la nota de Colombia en BB, aunque alertó por el aumento del déficit fiscal",
-"enlace": "https://www.larepublica.co/economia/fitch-ratifico-la-nota-de-colombia-en-bb-aunque-alerto-por-el-aumento-del-deficit-fiscal-4544388",
-"resumen": "La calificadora prevé que la deuda pública llegue a 64,9% del PIB en 2028 y alerta sobre riesgos si se sigue recortando la Ley de Rescate y sube más la inflación",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T05:01:42+00:00",
-"temas": [
-"Fiscal y deuda",
-"Inflación y empleo",
-"América Latina"
-]
-},
-{
-"titulo": "La generación térmica ya superó a la hidráulica en medio de la sequía generada por El Niño",
-"enlace": "https://www.larepublica.co/economia/generacion-termica-ya-supero-a-la-hidraulica-en-medio-de-la-sequia-de-el-nino-4544438",
-"resumen": "Con base en métricas de XM, se observó que el 6 de diciembre las plantas a combustible pusieron 46% de los givatios consumidos. El pico llegará en febrero",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T05:01:05+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "UK to agree increased tariffs on Chinese EVs",
-"enlace": "https://www.ft.com/content/d0d85644-b592-4146-a8b6-80965496d2fa?syn-25a6b1a6=1",
-"resumen": "Move would almost certainly lead to customers paying more for Chinese cars",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-11T05:00:30+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Cámara designó a los ocho congresistas que liderarán debate de la Ley de Rescate",
-"enlace": "https://www.larepublica.co/economia/camara-designo-a-los-ocho-congresistas-que-lideraran-el-segundo-debate-de-la-ley-de-rescate-economico-4544271",
-"resumen": "Guillermo Ignacio Alvira y David Pinilla fueron nombrados coordinadores de la iniciativa, mientras que seis representantes conformarán el equipo de ponentes",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-11T05:00:18+00:00",
 "temas": [
 "Economía"
 ]
