@@ -1,5 +1,45 @@
 [
 {
+"titulo": "Los regalos que nadie quiere",
+"enlace": "https://www.expansion.com/economia/2026/12/26/regalos-nadie-quiere.html",
+"resumen": "Una prenda de la talla equivocada, un juego de mesa repetido o la colonia que nunca usarías. Pasadas la Navidad, los regalos que ha dejado Papá Noel y que nadie quiere inician un segundo viaje y ese camino de vuelta también es un…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982657184073.jpg",
+"fecha": "2026-12-26T06:15:22+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+"enlace": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+"resumen": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-26T06:00:01+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
+"titulo": "Mexico’s drive to build a chip sector on back of AI boom",
+"enlace": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+"resumen": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-26T05:00:10+00:00",
+"temas": [
+"Comercio",
+"América Latina"
+]
+},
+{
 "titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
 "enlace": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
 "resumen": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan…",
@@ -27946,19 +27986,6 @@
 "fecha": "2026-12-12T07:25:38+00:00",
 "temas": [
 "Mercados"
-]
-},
-{
-"titulo": "Europe is betting on homegrown energy startups to power its AI ambitions",
-"enlace": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-"resumen": "European startups are raising capital for batteries, storage and synthetic fuels as AI power demand and clean-tech supply risks grow.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-12T06:00:01+00:00",
-"temas": [
-"Energía y materias primas"
 ]
 }
 ]
