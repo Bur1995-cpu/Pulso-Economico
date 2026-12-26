@@ -1,5 +1,31 @@
 [
 {
+"titulo": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
+"enlace": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
+"resumen": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan…",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8f8/live/e9fda270-f87d-11f1-9aef-8f395e25563d.jpg",
+"fecha": "2026-12-26T04:59:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
+"resumen": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/WTHCT3BRINHFTBPKD5VK2CYZEY.jpg?auth=dfd3ec62ca197319b157cb6822966250cd639f7679ce1d043485c579980bb34a",
+"fecha": "2026-12-26T04:45:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "La falta de electricidad amenaza con desenchufar la fiebre de la IA",
 "enlace": "https://cincodias.elpais.com/opinion/2026-12-26/la-falta-de-electricidad-amenaza-con-desenchufar-la-fiebre-de-la-ia.html",
 "resumen": "Microsoft, Amazon, Alphabet, Oracle y Meta se exponen a mayores costes y retrasos por las largas esperas para conectar sus centros de datos",
@@ -650,6 +676,19 @@
 "fecha": "2026-12-25T02:26:05+00:00",
 "temas": [
 "Energía y materias primas"
+]
+},
+{
+"titulo": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+"enlace": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+"resumen": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-25T01:00:01+00:00",
+"temas": [
+"Empresas"
 ]
 },
 {
@@ -27920,58 +27959,6 @@
 "fecha": "2026-12-12T06:00:01+00:00",
 "temas": [
 "Energía y materias primas"
-]
-},
-{
-"titulo": "Embalses podrían caer a 42,4% de su capacidad si se intensifica el fenómeno de El Niño en 2027",
-"enlace": "https://www.larepublica.co/economia/embalses-podrian-caer-a-42-4-de-su-capacidad-si-se-intensifica-el-fenomeno-de-el-nino-en-2027-4545324",
-"resumen": "42,4% sería el nivel de los embalses al que llegaría Colombia el 31 de marzo de 2027, según la simulación realizada",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-12T05:01:48+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Cerca de 600.000 trabajadores salieron de la informalidad según informe del Dane",
-"enlace": "https://www.larepublica.co/economia/cerca-de-600-000-trabajadores-salieron-de-la-informalidad-laboral-en-octubre-4545342",
-"resumen": "El más reciente informe del Dane reveló que de los 24 millones de ocupados, 13 millones están en la informalidad, un 54,5%. La cifra bajó en 598.000 frente a octubre de 2025",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-12T05:01:41+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "La próxima semana podría haber salario mínimo concertado para 2027",
-"enlace": "https://www.larepublica.co/economia/la-proxima-semana-podria-haber-salario-minimo-concertado-para-2027-4545325",
-"resumen": "Desde el Ministerio de Trabajo afirman que se dio un paso importante en la negociación, y esperan “dar buenas noticias a los colombianos el próximo lunes”",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-12T05:01:24+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Augusto Beltrán llega a presidir Fedegán tras la salida de José Félix Lafaurie del gremio",
-"enlace": "https://www.larepublica.co/economia/augusto-beltran-llega-a-fedegan-tras-la-salida-de-jose-felix-lafaurie-del-gremio-4545281",
-"resumen": "22 años, José Félix Lafaurie dirigió Fedegán. Su salida se suma a los relevos de los gremios durante este año",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-12T05:01:00+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
