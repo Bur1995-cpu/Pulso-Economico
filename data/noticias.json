@@ -1,5 +1,87 @@
 [
 {
+"titulo": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+"enlace": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
+"resumen": "Los mayores impuestos a los combustibles y la nueva contribución parafiscal a la energía eléctrica explicarían cerca de 60% del impacto directo sobre los precios al consumidor",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-26T15:23:42+00:00",
+"temas": [
+"Inflación y empleo",
+"Energía y materias primas",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+"enlace": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+"resumen": "El nuevo año traerá subidas en las pensiones, el salario mínimo y los sueldos públicos, pero también en los peajes, la energía, las cuotas sociales y las tarifas de telefonía",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/BMOUAX2PUZBDJP3R4S7P6GDOH4.jpg?auth=73ae706951476909c0e8484fb0c80062f5c4afdda79a250fc1d612b663006734",
+"fecha": "2026-12-26T15:19:50+00:00",
+"temas": [
+"Inflación y empleo",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Diciembre y enero, una oportunidad para cuidar los ojos: estos son los controles que no debería postergar",
+"enlace": "https://www.portafolio.co/economia/regiones/diciembre-y-enero-una-oportunidad-para-cuidar-los-ojos-estos-son-los-controles-que-no-deberia-postergar-509030",
+"resumen": "La disponibilidad de tiempo facilita consultas, controles y planificación de tratamientos..",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2fd849bbcb8.r_d.714-505-0.jpeg",
+"fecha": "2026-12-26T15:09:47+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "¿Le ofrecen un lote barato en Bogotá? Estas son las señales de alerta para evitar una estafa",
+"enlace": "https://www.portafolio.co/economia/infraestructura/le-ofrecen-un-lote-barato-en-bogota-estas-son-las-senales-de-alerta-para-evitar-una-estafa-509029",
+"resumen": "Conozca cómo identificar estas ofertas y evitar perder su dinero.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/26/6b2fd639e3978.jpeg",
+"fecha": "2026-12-26T15:03:49+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Los destinos internacionales que disparan las búsquedas de los colombianos para viajar en 2027: ¿cuáles son?",
+"enlace": "https://www.portafolio.co/economia/los-destinos-internacionales-que-disparan-las-busquedas-de-los-colombianos-para-viajar-en-2027-cuales-son-509028",
+"resumen": "Las consultas crecieron hasta 123% frente a 2026, con destinos de América, Asia y Europa entre los más buscados.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/04/6b12b7ded4b4a.r_d.631-335-0.png",
+"fecha": "2026-12-26T14:57:56+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Los nuevos impuestos de la Ley de Rescate podrían elevar la inflación de 2027 entre 0,65 y 0,70 puntos porcentuales",
+"enlace": "https://www.portafolio.co/economia/impuestos/los-nuevos-impuestos-de-la-ley-de-rescate-podrian-elevar-la-inflacion-de-2027-entre-0-65-y-0-70-puntos-porcentuales-509027",
+"resumen": "El exviceministro de Hacienda Andrés Pardo estimó el efecto directo de los cambios tributarios sobre los precios.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/05/21/664ccb19e0a77.png",
+"fecha": "2026-12-26T14:39:16+00:00",
+"temas": [
+"Inflación y empleo",
+"Fiscal y deuda"
+]
+},
+{
 "titulo": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
 "enlace": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
 "resumen": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
@@ -28039,19 +28121,6 @@
 "fecha": "2026-12-12T15:40:29+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Defensoría pidió que el ahorro de energía por El Niño no afecte el consumo de hogares",
-"enlace": "https://www.larepublica.co/economia/defensoria-pidio-que-el-ahorro-de-energia-por-el-nino-no-afecte-el-consumo-de-hogares-4545643",
-"resumen": "Las proyecciones del Ideam dan 81% de probabilidad de que el fenómeno climático se mantenga con intensidad fuerte a muy fuerte hasta el primer trimestre de 2027",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-12T14:41:09+00:00",
-"temas": [
-"Energía y materias primas"
 ]
 }
 ]
