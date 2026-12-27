@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
+"enlace": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
+"resumen": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1fdb/live/cb436f90-0098-11f2-a51a-1587727b1656.jpg",
+"fecha": "2026-12-27T05:02:38+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Esto es lo que le costaría llenar el morral con la lista básica de útiles",
+"enlace": "https://www.larepublica.co/economia/esto-es-lo-que-le-costaria-llenar-el-morral-con-la-lista-basica-de-utiles-escolares-en-2027-4554771",
+"resumen": "El mayor peso en la factura recae sobre los cuadernos cosidos de 100 hojas, pues las 12 unidades típicas del listado concentran más de la mitad de todo el gasto",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-27T05:01:46+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "España ya no vende casas solo a jubilados británicos o alemanes",
 "enlace": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
 "resumen": "Los extranjeros compran más vivienda que nunca, pero el perfil del comprador está cambiando: marroquíes, holandeses, rumanos, italianos y polacos ganan peso",
@@ -27766,59 +27792,6 @@
 "fecha": "2026-12-13T06:00:01+00:00",
 "temas": [
 "Empresas"
-]
-},
-{
-"titulo": "Nicosia, la última capital del mundo que sigue dividida y separada por alambres de púas y torres de vigilancia",
-"enlace": "https://www.bbc.com/mundo/articles/c5vgjzk3d0nmo?at_medium=RSS&at_campaign=rss",
-"resumen": "Décadas después de la caída del Muro de Berlín, la capital de Chipre sigue dividida en dos... ¿qué pasó y qué sigue pasando?",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/1a7a/live/8ba5ef80-da2c-11f1-ab60-69d917fc430c.jpg",
-"fecha": "2026-12-13T05:19:41+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
-"enlace": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
-"resumen": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T05:00:17+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Kremlin-backed fintech laundered $10bn using Tether",
-"enlace": "https://www.ft.com/content/524aa3d7-77c6-4ad4-b5ca-db953a6f5328?syn-25a6b1a6=1",
-"resumen": "Moscow’s A7 scheme leaned heavily on stablecoin USDT to help Russian businesses pay for imports despite western sanctions",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T05:00:09+00:00",
-"temas": [
-"Comercio",
-"Divisas y cripto"
-]
-},
-{
-"titulo": "AI boom drives record rise in computer prices",
-"enlace": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06?syn-25a6b1a6=1",
-"resumen": "Prices are rising at more than twice the rate of overall inflation in the US, Eurozone, Canada and UK",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T05:00:09+00:00",
-"temas": [
-"Inflación y empleo"
 ]
 }
 ]
