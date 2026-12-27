@@ -1,5 +1,18 @@
 [
 {
+"titulo": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+"enlace": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+"resumen": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-27T06:00:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Por qué las superpotencias del mundo son más frágiles de lo que parecen",
 "enlace": "https://www.bbc.com/mundo/articles/cw1llnn0jyqzo?at_medium=RSS&at_campaign=rss",
 "resumen": "¿Podría un cambio repentino producirse más rápidamente de lo que nadie piensa?, pregunta el editor de asuntos internacionales de la BBC.",
@@ -21,6 +34,34 @@
 "region": "Colombia",
 "imagen": "",
 "fecha": "2026-12-27T05:01:46+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+"enlace": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+"resumen": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-27T05:00:20+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+"enlace": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+"resumen": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-27T05:00:11+00:00",
 "temas": [
 "Economía"
 ]
@@ -27753,45 +27794,6 @@
 "fecha": "2026-12-13T07:12:23+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "Palace warning over Andrew bankers' North Korea links",
-"enlace": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-"resumen": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-13T06:01:25+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-"enlace": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-"resumen": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T06:00:01+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "Auto industry slump gives booming defense sector a hiring boost",
-"enlace": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-"resumen": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T06:00:01+00:00",
-"temas": [
-"Empresas"
 ]
 }
 ]
