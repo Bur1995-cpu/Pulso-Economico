@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+"enlace": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+"resumen": "Desde que iniciaron los ataques al Líbano por parte de Israel han muerto más de 4.000 personas entre civiles y militantes del grupo radical islamista.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/66d6/live/b04883d0-01fe-11f2-83aa-1be806eb3ef7.jpg",
+"fecha": "2026-12-27T15:54:58+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Gobierno proyecta ahorrar $88.983 millones al año con el desmonte de MinIgualdad",
+"enlace": "https://www.larepublica.co/economia/gobierno-proyecta-ahorrar-88-983-millones-al-ano-con-el-desmonte-de-minigualdad-4554848",
+"resumen": "El balance se conoció un día después de que el presidente Abelardo de la Espriella anunciara su plan de austeridad",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-27T15:40:54+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "¿Colombia en riesgo de racionamiento eléctrico? Aportes hídricos caen al 38 % del promedio histórico",
 "enlace": "https://www.portafolio.co/economia/regiones/colombia-en-riesgo-de-racionamiento-electrico-aportes-hidricos-caen-al-38-del-promedio-historico-509061",
 "resumen": "El fenómeno de El Niño aumenta la preocupación por el abastecimiento de energía en 2027.",
@@ -27525,138 +27551,6 @@
 "region": "Colombia",
 "imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/10/6b1b21b49b0d5.jpeg",
 "fecha": "2026-12-13T16:40:48+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "De \"El gran debut\" a \"La bola negra\": las 26 mejores películas de 2026, según los críticos de la BBC",
-"enlace": "https://www.bbc.com/mundo/articles/c6j9mg9ermrdo?at_medium=RSS&at_campaign=rss",
-"resumen": "Los críticos de cine de la BBC Caryn James y Nicholas Barber eligen lo más destacado del año en el ámbito cinematográfico: desde una comedia dramática con Julianne Moore que ha cautivado al público, hasta una épica histórica…",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/dcb6/live/da7610c0-f577-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-13T16:30:21+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-"enlace": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-"resumen": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-56326553",
-"fecha": "2026-12-13T16:25:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Regiones Andina y Pacífica concentran los mayores saldos de microcrédito en Colombia",
-"enlace": "https://www.portafolio.co/economia/regiones/regiones-andina-y-pacifica-concentran-los-mayores-saldos-de-microcredito-en-colombia-508168",
-"resumen": "La cartera bruta de ese segmento es $28,4 billones y atiende a más de 2,6 millones de microempresarios.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/02/20/699897cef0e2c.jpeg",
-"fecha": "2026-12-13T16:22:53+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "¿Busca regalos económicos para Navidad? Así puede aprovechar el madrugón de San Victorino para comprar regalos",
-"enlace": "https://www.portafolio.co/economia/regiones/busca-regalos-economicos-para-navidad-asi-puede-aprovechar-el-madrugon-de-san-victorino-para-comprar-regalos-508217",
-"resumen": "La ruta comercial reúne 10 paradas en el centro de la capital y ofrece productos al por mayor y al detal.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/26/6b086b2090b32.jpeg",
-"fecha": "2026-12-13T16:07:52+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Bogotá ofrece descuentos de hasta el 60% en deudas tributarias: estos son los requisitos y el plazo para acceder",
-"enlace": "https://www.portafolio.co/economia/impuestos/bogota-ofrece-descuentos-de-hasta-el-60-en-deudas-tributarias-estos-son-los-requisitos-y-el-plazo-para-acceder-508216",
-"resumen": "Personas y empresas tienen hasta el 21 de diciembre para acceder a los alivios en intereses y sanciones.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/11/26/6b0888052e4e2.jpeg",
-"fecha": "2026-12-13T16:04:13+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
-"enlace": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-"resumen": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-86144657",
-"fecha": "2026-12-13T15:56:00+00:00",
-"temas": [
-"Inflación y empleo",
-"Bancos centrales"
-]
-},
-{
-"titulo": "Galán admite retrasos en estaciones del metro de Bogotá: operación podría iniciar con solo 14 de las 16 previstas",
-"enlace": "https://www.portafolio.co/economia/infraestructura/galan-admite-retrasos-en-estaciones-del-metro-de-bogota-operacion-podria-iniciar-con-solo-14-de-las-16-previstas-508214",
-"resumen": "El alcalde confirmó que el espacio público no estará terminado en septiembre de 2027 y defendió el avance del 85%.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/08/6ac7fb862ec39.jpeg",
-"fecha": "2026-12-13T15:49:43+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
-"enlace": "https://www.cnbc.com/2026/12/13/anthropic-dario-amodei-ai-safety.html",
-"resumen": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T15:46:31+00:00",
-"temas": [
-"Empresas"
-]
-},
-{
-"titulo": "Álvaro Uribe propone reducir el impuesto predial en Colombia: ¿qué cambiaría para los propietarios?",
-"enlace": "https://www.portafolio.co/economia/gobierno/alvaro-uribe-propone-reducir-el-impuesto-predial-en-colombia-que-cambiaria-para-los-propietarios-508213",
-"resumen": "El Centro Democrático buscará que municipios y ciudades puedan aplicar rebajas al cobro.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/10/14/68eec0c37fe06.png",
-"fecha": "2026-12-13T15:46:20+00:00",
-"temas": [
-"América Latina",
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Expresidente de la Andi, Bruce Mac Master, advierte que ley de rescate perdió alcance fiscal",
-"enlace": "https://www.portafolio.co/economia/gobierno/expresidente-de-la-andi-bruce-mac-master-advierte-que-ley-de-rescate-perdio-alcance-fiscal-508212",
-"resumen": "Para Mac Master, el punto de partida es claro: Colombia necesita con urgencia atender su grave problema fiscal.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/04/6aeb65afe6bdf.r_d.958-408-0.jpeg",
-"fecha": "2026-12-13T15:37:58+00:00",
 "temas": [
 "América Latina"
 ]
