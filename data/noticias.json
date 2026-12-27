@@ -1,5 +1,70 @@
 [
 {
+"titulo": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+"enlace": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+"resumen": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+"fecha": "2026-12-27T22:34:25+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Crece la tensión por la posible intervención de EEUU en Cuba",
+"enlace": "https://www.expansion.com/economia/2026/12/27/crece-tension-posible-intervencion-eeuu-cuba.html",
+"resumen": "El despliegue de medios militares estadounidenses en Florida y las maniobras navales en las inmediaciones de Cuba han elevado la tensión en el Caribe y alimentado los temores de una posible intervención militar de Washington en…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984106270451.jpg",
+"fecha": "2026-12-27T22:30:30+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump cambia de opinión y no firmará la ley de control de chips que rechaza China",
+"enlace": "https://www.expansion.com/economia/2026/12/27/trump-cambia-opinion-firmara-ley-control-chips-rechaza-china.html",
+"resumen": "El presidente de Estados Unidos, Donald Trump, cambió de opinión y anunció este domingo que no firmará la ley de control de las exportaciones de chips avanzados, aprobada por unanimidad en el Congreso y rechazada por China, al…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/27/17984100084486.jpg",
+"fecha": "2026-12-27T22:20:15+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "Trump says China export controls bill will become law without his signature",
+"enlace": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+"resumen": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-27T22:18:51+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "De la Espriella convocó al sector privado para reubicar a funcionarios que salgan del Estado",
+"enlace": "https://www.larepublica.co/economia/de-la-espriella-convoco-al-sector-privado-para-reubicar-a-funcionarios-que-salgan-del-estado-4554904",
+"resumen": "Mediante un memorando, el mandatario pidió articular a la Andi, Fenalco, Confecámaras y otros gremios con el Sena y el sector público",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-27T22:03:50+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Estos son los funcionarios públicos que ganan más que el presidente Abelardo de la Espriella",
 "enlace": "https://www.portafolio.co/economia/gobierno/estos-son-los-funcionarios-publicos-que-ganan-mas-que-el-presidente-abelardo-de-la-espriella-509087",
 "resumen": "Mientras el Gobierno prepara una reducción del tamaño del Estado, algunos altos cargos públicos ganan $87 millones.",
@@ -27564,45 +27629,6 @@
 "fecha": "2026-12-13T22:47:31+00:00",
 "temas": [
 "Bancos centrales"
-]
-},
-{
-"titulo": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall",
-"enlace": "https://www.expansion.com/catalunya/2026/12/13/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall.html",
-"resumen": "Pasqual Maragall, exalcalde de Barcelona y expresidente de la Generalitat, ha fallecido este domingo a los 85 años, tras casi dos décadas de lucha contra el Alzheimer, según han informado la Fundación Pasqual Maragall y la…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/13/17972007962301.png",
-"fecha": "2026-12-13T22:26:45+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "FirstFT: Glitz and low expectations at Trump’s Miami G20 summit",
-"enlace": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter: Kremlin-backed fintech laundered $10bn using Tether and Serbia steps up security after arms factory explosions",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-13T21:42:57+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
-"enlace": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
-"resumen": "‘President’ de la Generalitat entre 2003 y 2006, pasará a la historia como un exitoso alcalde de Barcelona y el impulsor del Estatuto de Autonomía que trató de ensanchar la idea de España",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/XVU2RXGSQFDJVIEUDHGB63LPFE.jpg?auth=9f7da7245373f432e250f6bd2c22614789b61a6416272ff5ef1341754f5520f6",
-"fecha": "2026-12-13T21:41:46+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
