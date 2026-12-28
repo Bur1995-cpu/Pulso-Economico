@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+"enlace": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
+"resumen": "",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T07:21:25+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La Bolsa y el Ibex 35",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-28/la-bolsa-y-el-ibex-35.html",
+"resumen": "Sigue la última hora sobre los mercados, la actualidad bursátil y el Ibex 35",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/FMXIJVQYZRKO7E6SEP7LQAVE2M.jpg?auth=f24f2994d35d3ee7b647bd1f89cea61d0ced8fb12d02c3519f9d6ee67b505e44",
+"fecha": "2026-12-28T07:17:30+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
 "enlace": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
 "resumen": "The world’s wealthiest investors are turning selective on AI bets for 2027, while private credit is dividing opinion.",
@@ -10,6 +36,45 @@
 "fecha": "2026-12-28T06:00:01+00:00",
 "temas": [
 "Mercados"
+]
+},
+{
+"titulo": "America the unexceptional",
+"enlace": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+"resumen": "The things that made the country unique are slowly but surely changing",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T05:00:12+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+"enlace": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+"resumen": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T05:00:02+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "China puts brakes on infrastructure spending splurge",
+"enlace": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+"resumen": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T05:00:02+00:00",
+"temas": [
+"Comercio"
 ]
 },
 {
@@ -62,6 +127,32 @@
 "fecha": "2026-12-28T04:30:01+00:00",
 "temas": [
 "Fiscal y deuda"
+]
+},
+{
+"titulo": "El Rey comienza la ronda de consultas sin acuerdo cerrado entre PP y Vox",
+"enlace": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html",
+"resumen": "Felipe VI recibe entre este lunes y mañana a nueve líderes y portavoces antes de formalizar la propuesta de candidato al debate de investidura previsto para enero",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/GTTG5ZX3GFMP5H4JYUDWSZBBFM.jpg?auth=16ef402dd1fce71d2d561fa8f2f8a58dd7f722790e34db40fa4de33b80b71cbe",
+"fecha": "2026-12-28T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Dos altos cargos, sus esposas y un cuñado: así maniobró la red de Forestalia para aprobar el mayor parque eólico de España",
+"enlace": "https://elpais.com/clima-y-medio-ambiente/2026-12-28/dos-altos-cargos-sus-esposas-y-un-cunado-asi-maniobro-la-red-de-forestalia-para-aprobar-el-mayor-parque-eolico-de-espana.html",
+"resumen": "El informe de la Guardia Civil que precipitó las últimas detenciones destapa la estructura de corrupción medioambiental en Aragón para la concesión de permisos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SXBZYPSUGBP6NH2N7DVHMQRFVE.jpg?auth=77d1a41b225811b0b27410eef07067fc4e9477d2a6e4c91a20611ebfc7bcba06",
+"fecha": "2026-12-28T04:30:01+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -335,6 +426,19 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-27T22:18:51+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump dice que no firmará la ley que restringe la exportación de chips, pero tampoco impedirá que entre en vigor",
+"enlace": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html",
+"resumen": "La ley controla la venta de microprocesadores que podrían terminar en manos de China",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/YMHNGBMEEZKXHB5C7AZVFE56GY.jpg?auth=e6a6bc158fc52af85df5c8cdedbbf26fa61b643d207865443fd6566bd22651bd",
+"fecha": "2026-12-27T22:15:19+00:00",
 "temas": [
 "Economía"
 ]
@@ -27250,84 +27354,6 @@
 "temas": [
 "Energía y materias primas",
 "Mercados"
-]
-},
-{
-"titulo": "La cesta de la compra de Navidad, en máximos: qué alimentos han subido más este año y cuáles dan un respiro",
-"enlace": "https://www.expansion.com/economia/2026/12/14/cesta-compra-navidad-maximos-alimentos-han-subido-ano-dan-respiro.html",
-"resumen": "Mariscos, aves, turrones y una buena botella para brindar: la mesa de Navidad es el gran capricho del año. Pero este diciembre, llenar la cesta de la compra para estos días cuesta más que nunca, y no todos los productos se han…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972322293392.jpg",
-"fecha": "2026-12-14T07:10:35+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Instagram, WhatsApp y Facebook sufren una caída que afecta a miles de usuarios",
-"enlace": "https://elpais.com/tecnologia/2026-12-14/instagram-whatsapp-y-facebook-sufren-una-caida-que-afecta-a-miles-e-usuarios.html",
-"resumen": "Meta, matriz de las empresas afectadas, no ha dado explicaciones del fallo",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/4EYVVR35GJKR7LMJEAFVPQFHAY.jpg?auth=a03afb990c59e75991e8d45535b9e612a5131115e200d5a1005cbf9c02f272fe",
-"fecha": "2026-12-14T06:43:01+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-"enlace": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
-"resumen": "Images were unable to be sent via WhatsApp, while Instagram profiles were refreshing into what a new user would see.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-14T06:41:02+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Key Nvidia China partner cuts financing for chip purchases",
-"enlace": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
-"resumen": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-14T06:28:40+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-"enlace": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-"resumen": "The trade wins with Canada and the EU have strengthened Modi's position in the run-up to the finalization of a trade deal with the U.S.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-14T06:27:40+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Would you charge guests for a Christmas meal?",
-"enlace": "https://www.bbc.co.uk/news/videos/c52e8yze8477o?at_medium=RSS&at_campaign=rss",
-"resumen": "Hosting friends and family at Christmas can be expensive. We ask Londoners how they split the costs.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77e4/live/746fc720-f4b0-11f1-a177-cdd300155b36.jpg",
-"fecha": "2026-12-14T06:25:50+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
