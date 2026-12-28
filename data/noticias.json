@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Arrancan sin misterio las consultas para la investidura de Feijóo",
+"enlace": "https://www.expansion.com/economia/politica/2026/12/29/arrancan-misterio-consultas-investidura-feijoo.html",
+"resumen": "Vox sigue forzando la máquina en las negociaciones para definir el programa de gobierno. Al PP le interesa formar un gobierno de coalición que asegure una etapa de estabilidad. Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985006483984.jpg",
+"fecha": "2026-12-28T23:31:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Arroz en Colombia: Gobierno y gremios acuerdan hoja de ruta para bajar los costos de producción",
+"enlace": "https://www.portafolio.co/economia/agro/arroz-en-colombia-gobierno-y-gremios-acuerdan-hoja-de-ruta-para-bajar-los-costos-de-produccion-509171",
+"resumen": "La agenda también incluye revisar la tasa por uso del agua y fortalecer la comercialización del cereal.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/07/6ac659cee9419.r_d.1680-373-0.png",
+"fecha": "2026-12-28T22:37:33+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "De la Espriella pidió investigar si drones usados contra el país tienen origen en Cuba",
 "enlace": "https://www.larepublica.co/economia/de-la-espriella-pidio-investigar-si-drones-usados-contra-el-pais-tienen-origen-en-cuba-4555535",
 "resumen": "A través de su cuenta de X, el mandatario manifestó su apoyo a las acciones del Gobierno estadounidense contra el régimen cubano",
@@ -221,6 +247,19 @@
 "fecha": "2026-12-28T20:17:04+00:00",
 "temas": [
 "Mercados"
+]
+},
+{
+"titulo": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+"enlace": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
+"resumen": "U.S. strikes on Cuba disrupted flights on Monday. Travel insurance might not help recoup costs for impacted travelers.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T19:49:20+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -890,6 +929,19 @@
 "fecha": "2026-12-28T13:05:31+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+"enlace": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+"resumen": "President Donald Trump announced the Jan. 1 deadline in a Truth Social post in August amid a lack of progress in trade talks between the countries.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-28T13:00:41+00:00",
+"temas": [
+"Comercio"
 ]
 },
 {
@@ -26785,71 +26837,6 @@
 "fecha": "2026-12-14T23:41:35+00:00",
 "temas": [
 "Comercio"
-]
-},
-{
-"titulo": "What really makes people happy? After analysing 1m data points, these researchers think they know",
-"enlace": "https://www.theguardian.com/environment/2026/dec/14/what-makes-people-happy-research",
-"resumen": "By prioritising human needs rather than economic growth, countries can increase wellbeing, Lausanne team say Lea Tamberg was 19 when she read The Limits to Growth, a seminal 1972 report by the Club of Rome thinktank that found…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/8a5473f5c1bf0b010523a0b1cc6a9ed32a120304/947_0_5192_4154/master/5192.jpg?width=140&quality=85&auto=format&fit=max&s=e2a5b68c78df9df7315fd70b0326bc19",
-"fecha": "2026-12-14T23:30:04+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "El encuentro Sánchez-Feijóo: ¿Es el final de los desencuentros?",
-"enlace": "https://www.expansion.com/opinion/2026/12/15/encuentro-sanchez-feijoo-final-desencuentros.html",
-"resumen": "Feijóo quiere un Gobierno de centroderecha, reformista y europeísta, pero eso puede chocar con las intenciones de Vox, porque ni la prioridad nacional ni la remigración forman parte del ideario de un Ejecutivo de centroderecha…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17972909547464.jpg",
-"fecha": "2026-12-14T23:29:19+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-"enlace": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-"resumen": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-14T23:29:10+00:00",
-"temas": [
-"Empresas"
-]
-},
-{
-"titulo": "Billionaire Warren Buffett leaves millions for longtime employees",
-"enlace": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-"resumen": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
-"fecha": "2026-12-14T23:27:58+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-"enlace": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-"resumen": "The final tally of his estate reads much like his investment decisions.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-69082425",
-"fecha": "2026-12-14T23:12:00+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
