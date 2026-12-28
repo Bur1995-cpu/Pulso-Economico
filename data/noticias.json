@@ -1,5 +1,57 @@
 [
 {
+"titulo": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar",
+"enlace": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
+"resumen": "Estados Unidos y Cuba están enfrentados desde que triunfó la revolución socialista de Fidel Castro, hace más de seis décadas. Tras meses de gran tensión, el gobierno de Donald Trump atacó la isla en la madrugada del lunes.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e75c/live/d15dc7f0-029a-11f2-83aa-1be806eb3ef7.jpg",
+"fecha": "2026-12-28T08:59:15.787400+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El ataque de Cuba, en vivo | Rubio asegura que el pueblo cubano “merece libertad”",
+"enlace": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+"resumen": "EE UU ataca la isla para “eliminar su programa de drones y misiles” | El Gobierno cubano responde: “¡Patria o muerte, venceremos!”",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/R7QR4VXXOJPDHGRBQIYI4IBIYY.jpg?auth=79e331bd09339a7d48229e9f89d0cfd0f4fdd11f2a6a9311243bdb9b8426c49c",
+"fecha": "2026-12-28T08:56:58+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Qué se sabe sobre el ataque de \"precisión\" que EE.UU. lanzó contra Cuba",
+"enlace": "https://www.bbc.com/mundo/articles/cr200pdvzd2jo?at_medium=RSS&at_campaign=rss",
+"resumen": "El ataque de EE.UU. contra Cuba ocurre tras semanas de tensión entre ambos países y la movilización de equipos, personal y naves militares estadounidenses.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7254/live/72f9a950-028f-11f2-8618-17d6bf156cc2.jpg",
+"fecha": "2026-12-28T08:34:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump asegura que EE UU ha atacado Cuba",
+"enlace": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+"resumen": "El presidente estadounidense habla de un “ataque de precisión” y afirma que el objetivo era eliminar el “programa de drones”. Califica la operación de “éxito absoluto”",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/KZZUMKDUG5DPBJ6WAMT7MVGKUQ.jpeg?auth=40d7fa857e70b65acc989cc14dac65b55ff603464ca79d75a624d7d6660543ab",
+"fecha": "2026-12-28T07:30:33+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Trump says U.S. launched a ‘precision strike’ against Cuba",
 "enlace": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
 "resumen": "",
@@ -27275,85 +27327,6 @@
 "fecha": "2026-12-14T09:10:06+00:00",
 "temas": [
 "Empresas"
-]
-},
-{
-"titulo": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
-"enlace": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
-"resumen": "Para millones de jubilados, la Navidad empieza antes que para el resto. Su paga extra llega en noviembre, justo cuando los hogares empiezan a pensar en regalos, cenas y reuniones familiares. Este año, la cifra bate un nuevo…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972386162491.jpg",
-"fecha": "2026-12-14T08:57:10+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-"enlace": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
-"resumen": "El Ejecutivo avanzó hace dos semanas que el aumento general de las nóminas será del 3,5%. Las mínimas y las no contributivas crecerán entre el 8,8% y el 14,2%",
-"fuente": "El País Economía",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/5QTKDG7XRRCOXL7OAP5WMYDAA4.jpg?auth=8857cda1d1adf349542455bea555dd4fedcc0ec3f6706a5085755ffd5ae7c6f2",
-"fecha": "2026-12-14T08:52:32+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Cuando la oficina cabe en una mochila",
-"enlace": "https://cincodias.elpais.com/extras/2026-12-14/cuando-la-oficina-cabe-en-una-mochila.html",
-"resumen": "En este nuevo entorno de trabajo marcado por la flexibilidad, los profesionales necesitan ordenadores con autonomía, rendimiento y seguridad para el día a día",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/2MSV4HD6H5D7VO2SZ2CQ4JOPX4.jpg?auth=aa8c566a8fe40482fc9e0bcfad96344ecc07ac79b12954300c5a3e989a94386b",
-"fecha": "2026-12-14T08:46:26+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "La autoridad de competencia británica prohíbe la compra de Netomnia por Telefónica",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-14/la-autoridad-de-competencia-britanica-prohibe-la-compra-de-netomnia-por-telefonica.html",
-"resumen": "La operadora y sus socios estudian recurrir ante el tribunal de apelaciones la decisión, que supone un revés para la primera compra de Murtra al frente de la compañía",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/XXTFAEPMQ5AP3KTZCZYJCDIGFE.png?auth=f562422265f60263996cb0735b570dbed83261d30b0c296a54da9993d07a337d",
-"fecha": "2026-12-14T08:10:43+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Facebook, Instagram and WhatsApp outages reported; BP exits North Sea after 60 years – business live",
-"enlace": "https://www.theguardian.com/business/live/2026/dec/14/bp-exits-north-sea-deal-meta-outages-facebook-instagram-whatsapp-latest-news-updates",
-"resumen": "Rolling coverage of the latest economic and financial news Is Meta down? Instagram, Facebook and WhatsApp outage reported by users in US and Australia Users are still reporting problems accessing WhatsApp, although not in such…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/85935c968a4f64d74abcb732c47cf1354f814039/93_0_2525_2019/master/2525.jpg?width=140&quality=85&auto=format&fit=max&s=7f34d772a6b7b671208d0e407593a0ba",
-"fecha": "2026-12-14T08:02:06+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Indecisión en las Bolsas europeas ante el aluvión de reuniones de bancos centrales",
-"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-14/la-bolsa-y-el-ibex-35.html",
-"resumen": "Asia recupera posiciones gracias a las tecnológicas. El precio del petróleo ‘brent’ repunta tras caer un 7,5% la pasada semana",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/6FYZRGWM6NOEXP5BTXARDHRQIM.jpg?auth=b4faea6f26727cdb9d8075133fcb50662e63f59bf699808a34c146cfd73bb899",
-"fecha": "2026-12-14T08:02:04+00:00",
-"temas": [
-"Energía y materias primas",
-"Mercados"
 ]
 }
 ]
