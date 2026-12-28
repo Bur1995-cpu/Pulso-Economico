@@ -1,5 +1,98 @@
 [
 {
+"titulo": "¿Debe trabajar este 1 de enero? Así quedó el día festivo con el aumento del salario mínimo para 2027",
+"enlace": "https://www.portafolio.co/economia/finanzas/debe-trabajar-este-1-de-enero-asi-quedo-el-dia-festivo-con-el-aumento-del-salario-minimo-para-509168",
+"resumen": "A partir del 1 de enero de 2027 comenzará a regir en Colombia el nuevo salario mínimo legal vigente.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/24/6b2d3d08b5ec0.webp",
+"fecha": "2026-12-28T21:23:33+00:00",
+"temas": [
+"Inflación y empleo",
+"América Latina"
+]
+},
+{
+"titulo": "Reforma del Estado: gremios empresariales ofrecen su experiencia para optimizar procesos y reducir trámites",
+"enlace": "https://www.portafolio.co/economia/reforma-del-estado-gremios-empresariales-ofrecen-su-experiencia-para-optimizar-procesos-y-reducir-tramites-509167",
+"resumen": "El gremio propone compartir buenas prácticas y acompañar mejoras en los servicios públicos de las regiones.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/11/19/6affb1562c00e.r_d.647-351-0.png",
+"fecha": "2026-12-28T21:13:56+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Reportan afectación de 12 millones de litros de agua en el suministro de Santa Marta",
+"enlace": "https://www.larepublica.co/economia/reportan-afectacion-de-12-millones-de-litros-de-agua-en-el-suministro-de-santa-marta-por-menos-agua-en-los-rios-y-caudales-4555368",
+"resumen": "Essmar precisó que la capacidad de producción depende directamente de la cantidad de agua disponible en las fuentes naturales, y solicitó a los habitantes maximizar el ahorro hídrico",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-28T21:06:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Pico y placa en Bogotá desde el 28 hasta el 31 de diciembre, hay cambio en algunos días, tenga en cuenta",
+"enlace": "https://www.portafolio.co/economia/regiones/pico-y-placa-en-bogota-desde-el-28-hasta-el-31-de-diciembre-hay-cambio-en-algunos-dias-tenga-en-cuenta-509166",
+"resumen": "Estas son las restricciones de movilidad que habrá en la capital del país durante los próximos días.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/23/6b2bdbe226b17.jpeg",
+"fecha": "2026-12-28T21:03:34+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
+"titulo": "Qué dicen los expertos sobre los drones de Cuba que Trump considera una amenaza (y cuál es la capacidad militar de la isla)",
+"enlace": "https://www.bbc.com/mundo/articles/c65yyv12n15no?at_medium=RSS&at_campaign=rss",
+"resumen": "Estados Unidos asegura haber destruido un programa de armamento ofensivo cubano, pero los expertos cuestionan el alcance de la amenaza y destacan el deterioro de las Fuerzas Armadas de la isla.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/70ec/live/8b05f0f0-02e7-11f2-93fb-ad5532332e86.jpg",
+"fecha": "2026-12-28T21:02:20+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+"enlace": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+"resumen": "President Donald Trump says the biggest danger to the U.S. is the Federal Reserve. But is anyone listening? Wall Street has tuned out the president’s attacks, and Democrats are vowing to block any Trump moves to exert influence.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-02068231",
+"fecha": "2026-12-28T20:59:00+00:00",
+"temas": [
+"Mercados",
+"Bancos centrales"
+]
+},
+{
+"titulo": "UPC de 2027 cambiará el cálculo de recursos para las EPS: cáncer y edad tendrán mayor peso en la financiación",
+"enlace": "https://www.portafolio.co/economia/upc-de-2027-cambiara-el-calculo-de-recursos-para-las-eps-cancer-y-edad-tendran-mayor-peso-en-la-financiacion-509164",
+"resumen": "El Ministerio de Salud ajustó los grupos de edad y sumó la carga de cáncer desde la estimación inicial.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/07/07/686be316831a4.png",
+"fecha": "2026-12-28T20:51:37+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Por qué EE.UU atacó a Cuba y otras preguntas sobre la operación militar contra la isla",
 "enlace": "https://www.bbc.com/mundo/watch/cv988380jre2o?at_medium=RSS&at_campaign=rss",
 "resumen": "Tras meses de creciente tensión, Estados Unidos lanzó una operación militar contra instalaciones militares en La Habana. Pero ¿qué llevó a Washington a dar este paso y qué puede pasar ahora?",
@@ -8,6 +101,19 @@
 "region": "Global",
 "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/0186/live/30ecce30-02f7-11f2-b462-6bbda1ac84cb.jpg",
 "fecha": "2026-12-28T20:34:59+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cundinamarca entrega más de $2.000 millones para atender emergencias por incendios forestales",
+"enlace": "https://www.portafolio.co/economia/regiones/cundinamarca-entrega-mas-de-2-000-millones-para-atender-emergencias-por-incendios-forestales-509162",
+"resumen": "La Defensa Civil, la Cruz Roja, el Ejército y Ponalsar recibirán equipos para fortalecer su capacidad de respuesta.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/11/08/672e29dce8aaf.jpeg",
+"fecha": "2026-12-28T20:32:42+00:00",
 "temas": [
 "Economía"
 ]
@@ -26858,59 +26964,6 @@
 "region": "EE. UU.",
 "imagen": "https://images.mktw.net/im-44020216",
 "fecha": "2026-12-14T21:39:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Oracle’s shares jump after earnings beat and new cloud deals",
-"enlace": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
-"resumen": "New cloud contracts with Google and Meta are giving investors confidence in Oracle’s AI push",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-49193114",
-"fecha": "2026-12-14T21:30:00+00:00",
-"temas": [
-"Mercados",
-"Empresas"
-]
-},
-{
-"titulo": "Regalos de Navidad entregados por Petro desatan controversia diplomática entre China y el Gobierno colombiano",
-"enlace": "https://www.portafolio.co/economia/gobierno/china-responde-a-la-cancilleria-de-colombia-por-los-regalos-de-navidad-y-rechaza-manipulaciones-politicas-508292",
-"resumen": "La Embajada china sostiene que sus donaciones navideñas \"no tienen ninguna connotación política específica\".",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/09/20/6ab00943cba97.r_d.791-633-0.png",
-"fecha": "2026-12-14T21:19:19+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Salario mínimo de 2027: empresarios ofrecen 8,86% y sindicatos piden 14,4%, pero no logran un acuerdo",
-"enlace": "https://www.portafolio.co/economia/salario-minimo-gremios-y-sindicatos-presentan-contrapropuestas-pero-no-se-llega-a-un-acuerdo-para-el-incremento-508283",
-"resumen": "Empresarios y centrales obreras ajustaron sus posiciones, pero la brecha de 5,54 puntos mantiene abierto el pulso.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/14/6b203bd3990d2.jpeg",
-"fecha": "2026-12-14T21:09:09+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Mínimo estaría entre $1,90 millones y $2,0 millones con las contrapropuestas",
-"enlace": "https://www.larepublica.co/economia/minimo-estaria-entre-1-90-millones-y-2-0-millones-con-las-contrapropuestas-4546594",
-"resumen": "Por parte de los gremios empresariales, la contrapropuesta fue de 8,86%, del lado de las centrales obreras esta se ubicó en 14,4%",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-14T20:43:29+00:00",
 "temas": [
 "Economía"
 ]
