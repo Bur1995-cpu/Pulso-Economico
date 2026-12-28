@@ -1,5 +1,44 @@
 [
 {
+"titulo": "CIE acelera en su estrategia inorgánica y compra Zanini por 230 millones",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-28/cie-acelera-en-su-estrategia-inorganica-y-compra-zanini-por-230-millones.html",
+"resumen": "La nueva participada tiene catorce fábricas en diez países y esta especializada en el diseño personalizado de componentes de automoción",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/DBZJOXVMHJPRBLB7TPINWOXD6E.jpg?auth=fb78b815a695c3fbc73affe8330599de6203aa62f1ebefc254b93be143c1e526",
+"fecha": "2026-12-28T09:44:34+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia",
+"enlace": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+"resumen": "La Fiscalía acusa de contrabando de chips a la empresa para la que trabajó la presunta espía china y amante de Jensen Huang",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/GYWGXFUZGRKIHI3273VOZH43BI.jpg?auth=2f5e430179eabc87982cde3246191acc111d1c9e0e3140741a5805da93fb2619",
+"fecha": "2026-12-28T09:32:33+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Análisis de la BBC: \"El ataque de EE.UU. contra Cuba no tiene precedentes desde el momento más álgido de la Guerra Fría\"",
+"enlace": "https://www.bbc.com/mundo/articles/cqvggez55kj3o?at_medium=RSS&at_campaign=rss",
+"resumen": "\"Ha habido momentos de tensión y escaramuzas entre ambos viejos enemigos desde que la Revolución cubana llegó al poder en 1959. Pero nada de esta magnitud desde la invasión de Bahía de Cochinos en 1961\", comenta el corresponsal…",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/fcef/live/a4316f00-02a1-11f2-842d-97e6dbca8917.jpg",
+"fecha": "2026-12-28T09:18:12+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Trump dice que EE.UU. lanzó un \"ataque de precisión\" contra Cuba y destruyó una instalación militar",
 "enlace": "https://www.bbc.co.uk/mundo/live/cmy00g5rjdent?at_medium=RSS&at_campaign=rss",
 "resumen": "Estados Unidos y Cuba están enfrentados desde que triunfó la revolución socialista de Fidel Castro, hace más de seis décadas. Tras meses de gran tensión, el gobierno de Donald Trump atacó la isla en la madrugada del lunes.",
@@ -27262,71 +27301,6 @@
 "fecha": "2026-12-14T10:04:00+00:00",
 "temas": [
 "Mercados"
-]
-},
-{
-"titulo": "Cuando viajar a un pueblo también significa contribuir a su futuro",
-"enlace": "https://elpais.com/sociedad/2026-12-14/cuando-viajar-a-un-pueblo-tambien-significa-contribuir-a-su-futuro.html",
-"resumen": "El Compromiso Rural de Airbnb abre su segunda convocatoria para impulsar proyectos que recuperan viviendas, patrimonio y economía local en la España campestre. Se trata de crear las condiciones para que lugareños y viajeros…",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/QOPPIA773JAL7FRK6RX563K4ZM.png?auth=df99080d75ef047606c690c2008be11a7a44d9f690d181c9b6a9206eb920bd0e",
-"fecha": "2026-12-14T09:54:37+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-"enlace": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-"resumen": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-"fecha": "2026-12-14T09:52:15+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "The Triple-A slice of a bond is supposed to be Wall Street’s safest bet. A struggling Syracuse mall proves otherwise.",
-"enlace": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-"resumen": "All five principal-bearing classes of the $430 million commercial property bond backed by the Destiny USA mall in Syracuse were wiped out by its developer, Pyramid Management Group.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-25586558",
-"fecha": "2026-12-14T09:49:00+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
-"enlace": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
-"resumen": "El Consejo de Ministros tiene previsto aprobar mañana la subida de las pensiones para 2027, según confirman fuentes del Ministerio de Inclusión, Seguridad Social y Migraciones a EXPANSIÓN. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/14/17972411187756.jpg",
-"fecha": "2026-12-14T09:38:39+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Logista compra el negocio de transporte aéreo y marítimo de Sesé",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-14/logista-compra-el-negocio-de-transporte-aereo-y-maritimo-de-sese.html",
-"resumen": "La operación supone la compra inicial del 75% del grupo aragonés y la progresiva adquisición del 25% restante",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/UU6ZVVXO5VBVHHCMWHKDUJQU6Y.jpg?auth=4923a675c70e3a15d8ac248d4a53c1ace6fb55c33dec97ddc9e17e2628d4942e",
-"fecha": "2026-12-14T09:10:06+00:00",
-"temas": [
-"Empresas"
 ]
 }
 ]
