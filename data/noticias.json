@@ -1,5 +1,45 @@
 [
 {
+"titulo": "El Sabadell paga un dividendo de 325 millones a sus accionistas",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/el-sabadell-paga-un-dividendo-de-325-millones-a-sus-accionistas.html",
+"resumen": "La entidad reparte hoy siete céntimos brutos por acción tras destinar más de 2.400 millones a recompras desde 2023",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/SKTBJ24WXJNDVPT2MAT2OBBBXA.jpg?auth=cfe15d0932f6c1be0b611f6728dd81c715c4aa652c8864cea6455fa9519a1631",
+"fecha": "2026-12-29T08:28:41+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La vivienda sigue sin dar tregua con una subida media del 14,5% en 2026",
+"enlace": "https://elpais.com/economia/vivienda/2026-12-29/la-vivienda-sigue-sin-dar-tregua-con-una-subida-media-del-145-en-2026.html",
+"resumen": "La escasez de oferta amenaza con prolongar el encarecimiento en 2027, según la tasadora Tinsa",
+"fuente": "El País Economía",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/WGNHJIWWXVBI3O56B3LBGMRWCU.JPG?auth=d621b61788ec1d910672891bb30f390faa808252042dbad3f629a90536b02555",
+"fecha": "2026-12-29T08:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Alzas moderadas en las Bolsas europeas, que esquivan las tensiones geopolíticas y comerciales",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-29/la-bolsa-y-el-ibex-35.html",
+"resumen": "Los chips sostienen las subidas bursátiles mientras el dólar y los bonos estadounidenses retroceden",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/NNPSAVBF7NJ4BKMJFINVW2ZOSI.jpg?auth=9d169dcc9d358e59a95cf5c59f07cdffbe6e47446dea725d2f60188141967120",
+"fecha": "2026-12-29T08:11:14+00:00",
+"temas": [
+"Mercados",
+"Divisas y cripto"
+]
+},
+{
 "titulo": "Man who sofa surfed for two years calls for housing action",
 "enlace": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
 "resumen": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
@@ -37,6 +77,19 @@
 "temas": [
 "Energía y materias primas",
 "Mercados"
+]
+},
+{
+"titulo": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+"enlace": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+"resumen": "War in Iran hindered accurate forecasts for central bank rate paths",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-29T05:30:02+00:00",
+"temas": [
+"Bancos centrales"
 ]
 },
 {
@@ -273,6 +326,19 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/56LE62HIKNAENM2YPBRISSIKSM.jpg?auth=314711636dae5a9acff16b66f127e2fe7ca5a0d7bb83a723e9ba8a8b7b91a51a",
+"fecha": "2026-12-29T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Feijóo llega ante el Rey con la investidura encarrilada pero sin acuerdo de Gobierno con Vox",
+"enlace": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
+"resumen": "Tras el previsible encargo de Felipe VI al líder del PP, Álvarez de Toledo deberá fijar el pleno de investidura, aunque no tiene que hacerlo de forma inmediata y puede dar más tiempo a la negociación",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/63DFE3ALEFH5XEMYF4OGPRIQI4.jpg?auth=59dfebbdfc96c54941af78a2af4488165e91adff928e43aa32bb31de510377fe",
 "fecha": "2026-12-29T04:30:01+00:00",
 "temas": [
 "Economía"
@@ -26417,168 +26483,6 @@
 "fecha": "2026-12-15T09:18:40+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "A winning European hedge fund shares its top five stock picks — and the high-flying pharma it’s betting against",
-"enlace": "https://www.marketwatch.com/story/a-winning-european-hedge-fund-shares-its-top-five-stock-picks-and-the-high-flying-pharma-its-betting-against-0e7143cf?mod=mw_rss_topstories",
-"resumen": "This fund manager will avoid sectors whose revenues are determined by externalities — and bet against the stocks his firm has researched on the long side.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-48941551",
-"fecha": "2026-12-15T08:51:00+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
-"enlace": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
-"resumen": "Pese a la moderación, se encadenan cuatro meses consecutivos con una tasa superior o igual al 4%. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973220677186.jpg",
-"fecha": "2026-12-15T08:07:57+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
-"enlace": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
-"resumen": "La pensión máxima aumentará ligeramente por encima de la revalorización general del 3,5% prevista para las pensiones contributivas. El límite máximo pasará a 3.481 euros (48.735 euros anuales). Las mínimas y no contributivas…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973216568863.jpg",
-"fecha": "2026-12-15T08:01:10+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
-"enlace": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
-"resumen": "El Consejo de Ministros aprueba este martes el incremento, que se situará entre el 8,8% y el 14,2% para las mínimas y las no contributivas",
-"fuente": "El País Economía",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/G2MF2RW5PBIDJIKO3V6C5WH2BY.jpg?auth=ea3ba4cf9bc29da762d6ce14726a282f3f3473b5bef48ef2347b3108ca72524c",
-"fecha": "2026-12-15T08:00:04+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Telefónica cierra la venta a Ontime del 100% de su filial Zeleris tras obtener luz verde de la CNMC",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-15/telefonica-cierra-la-venta-a-ontime-del-100-de-su-filial-zeleris-tras-obtener-luz-verde-de-la-cnmc.html",
-"resumen": "El acuerdo, valorado en unos 100 millones de euros, contempla la incorporación de los 1.200 profesionales de Zeleris a Ontime",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/T4LJDYR4M5GM7ETGVQKMHSNMBE.png?auth=4935f267a7136f77e56616069d9ebb3695c2fd5ac283617caf4410c68e97c61d",
-"fecha": "2026-12-15T07:57:16+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Pay growth fails to outstrip price rises for first time in more than three years",
-"enlace": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-"resumen": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5d0/live/07b2a940-f7d5-11f1-b390-bfacab8ed0b3.jpg",
-"fecha": "2026-12-15T07:42:31+00:00",
-"temas": [
-"Inflación y empleo",
-"Empresas"
-]
-},
-{
-"titulo": "UK unemployment rises to 4.7% as real wages stagnate – business live",
-"enlace": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates",
-"resumen": "Rolling coverage of the latest economic and financial news The number of UK employees on company payrolls has fallen by 57,000 in the year to October, today’s jobs report shows. But in November, the ONS estimates payrolls rose…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/8750e67350b1874e4e968987458006a8a000e0c3/0_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=7679660bde8a0aae2bf89c9e9a22abbd",
-"fecha": "2026-12-15T07:40:55+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "UK wage growth slows over autumn",
-"enlace": "https://www.ft.com/content/ed44fc87-7f44-49fb-ae80-bea4d91fd530?syn-25a6b1a6=1",
-"resumen": "Labour market snapshot comes ahead of Bank of England interest rate decision this week",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T07:39:36+00:00",
-"temas": [
-"Bancos centrales",
-"Inflación y empleo"
-]
-},
-{
-"titulo": "UK wage growth grinds to halt and unemployment rises",
-"enlace": "https://www.theguardian.com/business/2026/dec/15/uk-wage-growth-unemployment-interest-rates",
-"resumen": "Data comes in week Bank of England is expected to raise interest rates to combat rising inflation Business live – latest updates Wage growth after inflation has ground to a halt and unemployment has risen, underlining the tough…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/024000e72698222af5d97d4f80d4392c8da1d4cc/192_42_6749_5400/master/6749.jpg?width=140&quality=85&auto=format&fit=max&s=3b942ce3b808020f1c557fbfc6bc22c1",
-"fecha": "2026-12-15T07:35:48+00:00",
-"temas": [
-"Inflación y empleo",
-"Bancos centrales",
-"Empresas"
-]
-},
-{
-"titulo": "Burnham plans to embed AI across UK public services and economy",
-"enlace": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-"resumen": "NHS, schools and councils would use technology more widely under proposals that also seek to ensure human oversight Burnham begins push for G20 deal on AI but says getting US and China onboard will be ‘challenge’ AI must be…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/41e566c2989d63a34bb98f7ddc7a50d69bfc144c/479_0_4793_3834/master/4793.jpg?width=140&quality=85&auto=format&fit=max&s=ccb3c81d7e73de451f6889233b2c23a2",
-"fecha": "2026-12-15T07:33:37+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Treasury yields steady as traders brace for wholesale inflation data",
-"enlace": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
-"resumen": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T07:26:04+00:00",
-"temas": [
-"Mercados",
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Tono negativo en las Bolsas por las negativas perspectivas en el sector de la IA",
-"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-15/la-bolsa-y-el-ibex-35.html",
-"resumen": "Los futuros del EuroStoxx 50 pierden alrededor de medio punto porcentual y el petróleo está estable",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/JLTPUJRGMRJMLPXZPAE73HMRAY.jpg?auth=ed0ec355af437eb238fa78b5b5587564602f65993a5d166bec654c157ae1e1cb",
-"fecha": "2026-12-15T07:23:52+00:00",
-"temas": [
-"Mercados",
-"Energía y materias primas"
 ]
 }
 ]
