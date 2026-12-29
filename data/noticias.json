@@ -1,5 +1,97 @@
 [
 {
+"titulo": "TransMiCable de San Cristóbal inicia operaciones y conectará a 400.000 habitantes",
+"enlace": "https://www.larepublica.co/economia/transmicable-de-san-cristobal-inicia-operaciones-y-conectara-a-400-000-habitantes-4555913",
+"resumen": "El sistema de transporte tiene un recorrido de 2,87 kilómetros entre Altamira y el 20 de Julio, que podrá completarse en aproximadamente 10 minutos",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-29T16:45:37+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+"enlace": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+"resumen": "“I have a $700,000 investment account.”",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-82315530",
+"fecha": "2026-12-29T16:35:00+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Colpensiones retomará la atención presencial, telefónica y virtual el 4 de enero tras mantenimiento tecnológico",
+"enlace": "https://www.portafolio.co/economia/colpensiones-retomara-la-atencion-presencial-telefonica-y-virtual-el-4-de-enero-tras-mantenimiento-tecnologico-509210",
+"resumen": "La entidad confirmó que desde el lunes 4 de enero volverán a operar con normalidad todos sus canales de servicio.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/23/6adbb6e462871.r_d.745-102-0.jpeg",
+"fecha": "2026-12-29T16:16:18+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Restrepo viajó a EE.UU. para participar en la cena de líderes del Escudo de las Américas",
+"enlace": "https://www.larepublica.co/economia/restrepo-viajo-a-ee-uu-para-participar-en-la-cena-de-lideres-del-escudo-de-las-americas-4555892",
+"resumen": "El vicepresidente asistirá por delegación del presidente Abelardo de la Espriella al encuentro, que reúne a representantes de 19 países del continente para abordar temas de seguridad",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-29T16:09:19+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Feijóo plantea su investidura la semana del 11 de enero y abrirá una ronda con partidos: \"La puerta está abierta\"",
+"enlace": "https://www.expansion.com/economia/politica/2026/12/29/feijoo-plantea-investidura-semana-11-enero-abrira-ronda-partidos-puerta-abierta.html",
+"resumen": "Invitará a todas las formaciones, menos a Bildu, a \"sumarse a la reconstrucción nacional\" y a \"recomponer lo que se ha roto\". Leer",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/29/17985596893017.jpg",
+"fecha": "2026-12-29T15:54:53+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Amper gana un contrato de comunicaciones críticas en Omán y se dispara en Bolsa un 23% en una semana",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-29/amper-gana-un-contrato-de-comunicaciones-criticas-en-oman-y-se-dispara-en-bolsa-un-23-en-una-semana.html",
+"resumen": "La empresa obtiene las primeras adjudicaciones de las compañías adquiridas en los últimos meses. La firma, que acelera la concesión de contratos en defensa y energía, supera los 600 millones de capitalización bursátil",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/ZBBY5N4ORJEQNGHRIEOC2GUAIE.jpg?auth=897834a0cdeb048948438522e4c114dc590de36850315f77073d41cc29adf08d",
+"fecha": "2026-12-29T15:49:55+00:00",
+"temas": [
+"Mercados",
+"Energía y materias primas"
+]
+},
+{
+"titulo": "José Manuel Restrepo viaja a E.E. U.U para representar a Colombia en el Escudo de las Américas",
+"enlace": "https://www.portafolio.co/economia/gobierno/jose-manuel-restrepo-viaja-a-e-e-u-u-para-representar-a-colombia-en-el-escudo-de-las-americas-509204",
+"resumen": "El vicepresidente anunció que participará en el encuentro para impulsar la lucha contra el narcotráfico y el crimen",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/23/6adbfad993e51.r_d.489-360-0.png",
+"fecha": "2026-12-29T15:39:19+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "Empresa con menos de seis meses obtuvo contratos por $2.520 millones en hospital de San Andrés: la SIC ya investiga",
 "enlace": "https://www.portafolio.co/economia/regiones/empresa-con-menos-de-seis-meses-obtuvo-contratos-por-2-520-millones-en-hospital-de-san-andres-la-sic-ya-investiga-509203",
 "resumen": "La Superintendencia revisará cómo acreditó su experiencia y si hubo favorecimiento en la contratación.",
@@ -25869,176 +25961,6 @@
 "fecha": "2026-12-15T16:49:11+00:00",
 "temas": [
 "Fiscal y deuda"
-]
-},
-{
-"titulo": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-"enlace": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-"resumen": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T16:42:27+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "¿Qué sigue para Colpensiones tras perder batalla legal ante la Corte?: desde cuándo regirá la reforma pensional",
-"enlace": "https://www.portafolio.co/economia/gobierno/que-sigue-para-colpensiones-tras-perder-batalla-legal-ante-la-corte-desde-cuando-regira-la-reforma-pensional-508352",
-"resumen": "Corte negó aplazar un año la aplicación de la reforma. Minhacienda aún tiene una vía para modificar el calendario.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/15/6b2166a4ced27.r_d.600-71-0.webp",
-"fecha": "2026-12-15T16:38:13+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Rescate Económico: comerciantes proponen bajar la renta del 40% al 35% de forma gradual en cuatro años",
-"enlace": "https://www.portafolio.co/economia/gobierno/rescate-economico-comerciantes-proponen-bajar-la-renta-del-40-al-35-de-forma-gradual-en-cuatro-anos-508354",
-"resumen": "La propuesta busca más inversión y competitividad con una transición gradual de la tarifa corporativa.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/29/6ae375745fe13.r_d.630-423-0.jpeg",
-"fecha": "2026-12-15T16:29:24+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Impuesto al carbono del combustible de aviación pasaría de $286 a $1.257 por galón en 2030 con la Ley de Rescate",
-"enlace": "https://www.portafolio.co/economia/impuesto-al-carbono-del-combustible-de-aviacion-pasaria-de-286-a-1-257-por-galon-en-2030-con-la-ley-de-rescate-508349",
-"resumen": "El sobrecosto para el sector aéreo ascendería a unos $328.000 millones, según las cifras que divulgó la Iata.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/06/10/6a2984fbb922c.png",
-"fecha": "2026-12-15T16:25:00+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
-"enlace": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-"resumen": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-97968200",
-"fecha": "2026-12-15T16:25:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "El costo pensional de subir el salario mínimo sería de $61 billones",
-"enlace": "https://www.larepublica.co/economia/el-costo-pensional-de-subir-el-salario-minimo-seria-de-61-billones-en-30-anos-4547313",
-"resumen": "Fedesarrollo advirtió que un incremento de cinco puntos porcentuales por encima de la inflación y la productividad tendría un impacto fiscal equivalente a 3% del PIB y 19% del recaudo tributario de 2026",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-15T16:23:15+00:00",
-"temas": [
-"Inflación y empleo",
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Centro Democrático anunció acuerdos para un bloque de la Ley de Rescate",
-"enlace": "https://www.larepublica.co/economia/centro-democratico-anuncio-acuerdos-para-un-bloque-de-la-ley-de-rescate-4547337",
-"resumen": "La sobretasa en el impuesto de renta se eliminaría en 2029, no en 2030, si la economía tiene crecimiento de 5%",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-15T16:21:59+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-"enlace": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-"resumen": "Airbus is expanding its factory footprint in North Carolina and will increase production of fuselages for its A350 wide-body airplanes.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T16:13:49+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Salario mínimo de 2027: sector de vigilancia advierte que podrían perderse cerca de 20.000 empleos",
-"enlace": "https://www.portafolio.co/economia/empleo/salario-minimo-de-2027-sector-de-vigilancia-advierte-que-podrian-perderse-cerca-de-20-000-empleos-508351",
-"resumen": "FedeSeguridad explica que los mayores costos laborales están llevando a la cancelación y reducción de contratos.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/15/6b21652e8fa84.jpeg",
-"fecha": "2026-12-15T16:12:29+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
-"enlace": "https://www.expansion.com/economia/2026/12/15/cuerpo-presenta-alegaciones-ultima-amenaza-arancelaria-trump-confia-sortearla.html",
-"resumen": "El Gobierno en funciones trata de evitar que EEUU aplique a España una nueva batería de aranceles y vetos sobre las exportaciones de aceite y otros productos tras negar el atraque a barcos cargados de armamento con destino a…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/15/17973509670404.jpg",
-"fecha": "2026-12-15T16:09:34+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Trump-Xi bonhomie conceals deep US-China tensions",
-"enlace": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-"resumen": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T16:04:23+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "¡Ultimátum a Cuba! Abelardo de la Espriella da plazo hasta las 6:00 p. m. para que embajador salga de Colombia",
-"enlace": "https://www.portafolio.co/economia/gobierno/ultimatum-a-cuba-abelardo-de-la-espriella-da-plazo-hasta-las-6-00-p-m-para-que-embajador-salga-de-colombia-508353",
-"resumen": "De la Espriella endureció su postura frente al embajador cubano, Carlos de Céspedes, y le exigió abandonar el país.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/15/6b2163ae13bc3.jpeg",
-"fecha": "2026-12-15T16:02:51+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Proteger a la infancia como ventaja competitiva",
-"enlace": "https://cincodias.elpais.com/extras/2026-12-15/proteger-a-la-infancia-como-ventaja-competitiva.html",
-"resumen": "El programa Hoteles Amigos de UNICEF España pone en evidencia la necesidad de que el sector turístico refuerce su pata social",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/TYQ2Y3UYFBBANCWVP2XD6TMPLM.jpg?auth=600430b05b9a42eb219f4585e82fe048e913b45900952c306476af8da4970b5d",
-"fecha": "2026-12-15T16:02:19+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
