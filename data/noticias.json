@@ -1,5 +1,31 @@
 [
 {
+"titulo": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+"enlace": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+"resumen": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-29T23:23:27+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+"enlace": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+"resumen": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-22719879",
+"fecha": "2026-12-29T23:11:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "'Pasamos del Gobierno de la traba al Gobierno del destrabe!: De La Espriella pide plan de importación agrícola",
 "enlace": "https://www.portafolio.co/economia/gobierno/pasamos-del-gobierno-de-la-traba-al-gobierno-del-destrabe-de-la-espriella-pide-plan-de-importacion-agricola-509246",
 "resumen": "La propuesta deberá incluir un análisis de impacto fiscal, económico y productivo y una ruta de implementación.",
@@ -23,6 +49,19 @@
 "fecha": "2026-12-29T22:01:20+00:00",
 "temas": [
 "Inflación y empleo"
+]
+},
+{
+"titulo": "FirstFT: Russia, China condemn Trump’s Cuba strikes in emergency UN meeting",
+"enlace": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
+"resumen": "Also in today’s newsletter: FBI investigates cyber attack at Google and Anthropic disables hidden Claude fraud test",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-29T22:00:17+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -25471,123 +25510,6 @@
 "region": "Colombia",
 "imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/03/04/69a83e95c1e93.r_d.325-213-1.jpeg",
 "fecha": "2026-12-15T23:51:48+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Sánchez estudia renovar las ayudas por la guerra de Irán en su último Consejo de Ministros el lunes",
-"enlace": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
-"resumen": "Moncloa asegura que los decretos aprobados el próximo lunes serán llevados al Pleno resultante del 29-N, que se constituirá el miércoles. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973776380785.jpg",
-"fecha": "2026-12-15T23:34:03+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Jim Cramer shares three rules for navigating this brutal stock market",
-"enlace": "https://www.cnbc.com/2026/12/15/jim-cramer-shares-three-rules-for-navigating-this-brutal-stock-market.html",
-"resumen": "CNBC's Jim Cramer urged investors to exercise patience in a volatile stock market.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T23:28:08+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-"enlace": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-"resumen": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-15T23:16:17+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "El cofundador de Anthropic asegura que comenzó la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
-"enlace": "https://www.bbc.com/mundo/articles/ck7v2p8d02y0o?at_medium=RSS&at_campaign=rss",
-"resumen": "Los comentarios de Jack Clark fueron recibidos con escepticismo por otros expertos en inteligencia artificial.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/838e/live/f4521670-f8dc-11f1-bb3a-cfb239a1c471.jpg",
-"fecha": "2026-12-15T23:15:48+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Dentro del G20: Trump blinda más de 100 kilómetros de Florida para una cumbre con la que hace caja",
-"enlace": "https://www.expansion.com/economia/2026/12/16/g20-trump-blinda-100-kilometros-florida-cumbre-caja.html",
-"resumen": "El presidente de EEUU ha organizado la cumbre de líderes en su club de golf de Miami, donde todos los productos y servicios se venden bajo la marca Trump. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/16/17973764586277.jpg",
-"fecha": "2026-12-15T23:14:26+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Pequeñas y medianas cervecerías proponen impuesto escalonado de $55 en la tributaria",
-"enlace": "https://www.larepublica.co/economia/pequenas-y-medianas-cervecerias-proponen-impuesto-escalonado-de-55-en-la-tributaria-en-el-congreso-con-la-ley-de-rescate-4547685",
-"resumen": "Según la propuesta, la tarifa sería aplicada de manera escalonada según el volumen anual de cerveza comercializada en en país, mientras que las importadas pagarían 100% del gravamen",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-15T23:10:56+00:00",
-"temas": [
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-"enlace": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-"resumen": "Analysts recommend patience as Nvidia’s stock gets swept up in a tug-of-war between risks and business fundamentals.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-88850361",
-"fecha": "2026-12-15T23:07:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Bogotá propone acelerar los procesos por hurto de celulares y fleteo: así funcionaría la nueva ley",
-"enlace": "https://www.portafolio.co/economia/regiones/bogota-propone-acelerar-los-procesos-por-hurto-de-celulares-y-fleteo-asi-funcionaria-la-nueva-ley-508396",
-"resumen": "El proyecto busca reducir de dos años o más a pocos meses los procesos por delitos de alto impacto.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/05/17/6647bdad62138.png",
-"fecha": "2026-12-15T23:06:44+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Warren Buffett’s will: Radical transparency or TMI?",
-"enlace": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-"resumen": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-13449975",
-"fecha": "2026-12-15T22:48:00+00:00",
 "temas": [
 "Economía"
 ]
