@@ -1,5 +1,44 @@
 [
 {
+"titulo": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+"enlace": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+"resumen": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T03:48:39+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+"enlace": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+"resumen": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T03:26:36+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
+"enlace": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
+"resumen": "El ataque estadounidense a un astillero en La Habana ha generado incertidumbre entre los cubanos sobre lo que sucederá a continuación.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+"fecha": "2026-12-30T03:14:55+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
 "enlace": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
 "resumen": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
@@ -25381,58 +25420,6 @@
 "fecha": "2026-12-16T04:13:32+00:00",
 "temas": [
 "Empresas"
-]
-},
-{
-"titulo": "As aggressive AI tech threatens to hack global systems, is the worst yet to come – and can we stop it?",
-"enlace": "https://www.theguardian.com/technology/2026/dec/16/ai-hacking-australia-cyber-attacks-explained",
-"resumen": "While dozens of Australian companies have suffered cyber-attacks, developing threats to encryption technology could pose an even bigger risk Get our breaking news email , free app or daily news podcast The unprecedented scale of…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/b40083c28deaf2b1102445d1d3b6f36890836cf8/837_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=7dbcafe118c38e3bbbf108e449ff57ae",
-"fecha": "2026-12-16T03:48:29+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Ransomware empresarial: qué hacer legalmente ante el secuestro de datos",
-"enlace": "https://www.portafolio.co/economia/ransomware-empresarial-que-hacer-legalmente-ante-el-secuestro-de-datos-508404",
-"resumen": "Aislar los equipos comprometidos, preservar las pruebas, denunciar y revisar las obligaciones legales.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/10/19/6ad63fe8273ff.jpeg",
-"fecha": "2026-12-16T03:46:19+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Precios mayoristas en EE. UU. bajan al 5,7% en noviembre",
-"enlace": "https://www.portafolio.co/economia/precios-mayoristas-en-ee-uu-bajan-al-5-7-en-noviembre-508402",
-"resumen": "El índice de precios al productor (PPI), uno de los indicadores de la inflación mayorista en EE. UU.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/01/29/697b96803ebb9.jpeg",
-"fecha": "2026-12-16T03:07:29+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
-"enlace": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
-"resumen": "Lemme, which was co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f359/live/ee38cbf0-f8fd-11f1-ad60-719e4f161e76.jpg",
-"fecha": "2026-12-16T03:00:46+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
