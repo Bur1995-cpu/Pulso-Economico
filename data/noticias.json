@@ -1,5 +1,123 @@
 [
 {
+"titulo": "Con recorte de 50% del gasto, la Ley de Rescate podría eliminar más de 57.000 contratos",
+"enlace": "https://www.larepublica.co/economia/recortando-50-del-gasto-la-ley-de-rescate-eliminaria-cerca-de-57-000-contratos-en-2027-4556132",
+"resumen": "La ley no proyecta literalmente cancelar 88.500 contratos uno por uno, sino recortar en 50% el presupuesto destinado a ellos para la vigencia de 2027",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-30T05:02:30+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Banco de la República proyecta que crecimiento económico será de 2% en 2026",
+"enlace": "https://www.larepublica.co/economia/banco-de-la-republica-proyecta-que-crecimiento-economico-sera-de-2-en-2026-4556076",
+"resumen": "El Banco de la República presentó el balance preliminar de la economía del país; entre los principales resultados está que el consumo creció por encima de la producción",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-30T05:01:33+00:00",
+"temas": [
+"Bancos centrales",
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Embalses cerrarán el año en 70% creciendo la atención por el abastecimiento de energía",
+"enlace": "https://www.larepublica.co/economia/embalses-cerraran-el-ano-en-70-creciendo-la-atencion-por-el-abastecimiento-de-energia-4556146",
+"resumen": "Expertos advirtieron que el nivel de almacenamiento no garantiza la seguridad energética durante el próximo año. Los bajos aportes hídricos y la disponibilidad de generación térmica serán determinantes para evitar un posible…",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-30T05:01:09+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Trump is ravaging the Cuban economy — and making it more reliant on the US",
+"enlace": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+"resumen": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T05:00:24+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+"enlace": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+"resumen": "‘Insanely volatile’ trading has been triggered by geopolitics, speculators and a global race for resources",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T05:00:13+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Year in a word: Chokepoint",
+"enlace": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+"resumen": "A narrow waterway in the Gulf proved to be a source of leverage",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T05:00:13+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Tariff fears drive record traffic at critical US port for Asian imports",
+"enlace": "https://www.ft.com/content/618538c1-015b-42b5-af32-dd4cd960082d?syn-25a6b1a6=1",
+"resumen": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T05:00:13+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+"enlace": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+"resumen": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T05:00:04+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Cómo Marco Rubio, hijo de migrantes cubanos, influye en la dura política de Trump hacia América Latina",
+"enlace": "https://www.bbc.com/mundo/articles/cwlyyr1grdg5o?at_medium=RSS&at_campaign=rss",
+"resumen": "Marco Rubio fue en su momento uno de los principales críticos del presidente Trump. Ahora, como secretario de Estado, tiene la tarea de intentar negociar con Cuba.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/b2a2/live/e06c2d60-03b0-11f2-83aa-1be806eb3ef7.png",
+"fecha": "2026-12-30T04:58:22+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "Solo los dentistas solucionarán el problema de la vivienda",
 "enlace": "https://cincodias.elpais.com/opinion/2026-12-30/solo-los-dentistas-solucionaran-el-problema-de-la-vivienda.html",
 "resumen": "España necesita menos diagnósticos y más medidas aplicables para construir casas y ordenar un alquiler con reglas estables",
@@ -78,6 +196,32 @@
 ]
 },
 {
+"titulo": "Las claves: el futuro de las pensiones pasa por una economía más productiva",
+"enlace": "https://cincodias.elpais.com/opinion/2026-12-30/las-claves-el-futuro-de-las-pensiones-pasa-por-una-economia-mas-productiva.html",
+"resumen": "La factura de estas prestaciones marca un nuevo récord y rebasa los 200.000 millones al año",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/KKN723UIMNPKVHATIZJXPNDJUE.jpg?auth=78abce423057406066c3e4a4928aa0ee14f48d581cbbde2e5533d25caf2004a6",
+"fecha": "2026-12-30T04:40:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Revisiting our estimates for the Fed’s neutral rate",
+"enlace": "https://www.ft.com/content/7c2b5186-3fde-4e9c-b0d8-00eba6c6a688",
+"resumen": "Rise in AI spending is pushing US equilibrium rate up",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-30T04:30:03+00:00",
+"temas": [
+"Bancos centrales"
+]
+},
+{
 "titulo": "Las casas se encarecen al mayor ritmo en 20 años y superan los precios de la burbuja",
 "enlace": "https://elpais.com/economia/vivienda/2026-12-30/las-casas-se-encarecen-al-mayor-ritmo-en-20-anos-y-superan-los-precios-de-la-burbuja.html",
 "resumen": "El valor medio del metro cuadrado es de 2.177 euros según Tinsa, el máximo histórico en sus registros, y apunta a nuevos incrementos en 2027",
@@ -104,6 +248,47 @@
 ]
 },
 {
+"titulo": "El tortuoso camino del euro digital, la apuesta de Europa para ganar autonomía en los pagos",
+"enlace": "https://cincodias.elpais.com/criptoactivos/2026-12-30/el-tortuoso-camino-del-euro-digital-la-apuesta-de-europa-para-ganar-autonomia-en-los-pagos.html",
+"resumen": "Tras superar las reticencias de la banca y alcanzar un acuerdo político, el BCE trabaja ya en los aspectos técnicos para emitir la divisa. El nuevo reto es transmitir su utilidad a los ciudadanos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/5BUIUHK4U5LMHI3CAATHVYEL4I.jpg?auth=5fa2c10f85d7b11350380277e3a5b46f08007e464fcf77e17e612cc2ab38e691",
+"fecha": "2026-12-30T04:30:01+00:00",
+"temas": [
+"Divisas y cripto",
+"Bancos centrales"
+]
+},
+{
+"titulo": "2026, el año en el que las mega OPV cambiaron las reglas del juego",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/2026-el-ano-en-el-que-las-mega-opv-cambiaron-las-reglas-del-juego.html",
+"resumen": "Las megacolocaciones de SpaceX y Anthropic marcan el ejercicio en los parqués, pese a que persiste la tendencia global de exclusiones de empresas ya cotizadas",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/AFODWVJKMZMJXPAKNKSA3ZG2OA.jpg?auth=0da0288d498865e93e1f1f9520b9189446d2bf23e3d07efd355780ecba743089",
+"fecha": "2026-12-30T04:30:01+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Ciberataques, burbuja de la IA o crisis climáticas: por dónde pueden venir los sobresaltos para el inversor en 2027",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/ciberataques-burbuja-de-la-ia-o-crisis-climaticas-por-donde-pueden-venir-los-sobresaltos-para-el-inversor-en-2027.html",
+"resumen": "La persistencia de la inflación y la política de la Fed abren interrogantes junto con el elevado endeudamiento de las economías desarrolladas",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/PDRA5ZFGBVBCNNYCUAUYJ6WBRM.jpg?auth=f3fd9852a340d9ff5ad24a321107898640fdc355c4a1a62953f47322096ef2a9",
+"fecha": "2026-12-30T04:30:01+00:00",
+"temas": [
+"Bancos centrales",
+"Inflación y empleo"
+]
+},
+{
 "titulo": "L’Oréal busca la belleza (y el dinero) con pinchazos",
 "enlace": "https://elpais.com/economia/negocios/2026-12-30/loreal-busca-la-belleza-y-el-dinero-con-pinchazos.html",
 "resumen": "La mayor empresa de cosmética del mundo apuesta por tener más exposición al sector de la estética inyectable por la creciente demanda de tratamientos",
@@ -124,6 +309,32 @@
 "idioma": "es",
 "region": "España",
 "imagen": "https://imagenes.elpais.com/resizer/v2/GECKS5EYXVDTNNMKOOCAB2R2MQ.jpg?auth=f5ce343474780b7629fdf5de6648b03f04f236f9abe8e35688879e52ba5efe9b",
+"fecha": "2026-12-30T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
+"enlace": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+"resumen": "Los comentarios sobre una posible invasión de China vuelven a los mercados. El gigante asiático también planea responder a las restricciones de EE UU a la exportación de equipos de última generación",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/YTSMLZBH3JGYHHC62VRMK4PUBM.jpg?auth=23158da5003121686039ddd2d64bd2de9d6d84c33d32053c21cb2f88de65e9a9",
+"fecha": "2026-12-30T04:15:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "El Supremo reactiva la pugna de Santa Bárbara contra los contratos de artillería de Indra y EM&E",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-30/el-supremo-reactiva-la-pugna-de-santa-barbara-contra-los-contratos-de-artilleria-de-indra-y-eme.html",
+"resumen": "El alto tribunal continúa la tramitación del recurso contra los préstamos públicos para los programas militares y rechaza nuevas pruebas solicitadas por la filial de General Dynamics",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/XDHLG4OXSRFRXBRUV7QZFHZYGE.jpg?auth=153eac25c2472d9d1820669bd2f8f5420706f69d2f8ea2f8222e745792e129a0",
 "fecha": "2026-12-30T04:15:00+00:00",
 "temas": [
 "Economía"
@@ -25103,137 +25314,6 @@
 "region": "Global",
 "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
 "fecha": "2026-12-16T05:55:59+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "FirstFT: US rebuffs Ukraine in fractious G20",
-"enlace": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter: betting on Norwegian bonds, and AI bootleggers",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:30:12+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "Nuevo impuesto a la luz en la Ley de Rescate recaudaría más de $7.000 millones diarios",
-"enlace": "https://www.larepublica.co/economia/nuevo-impuesto-a-la-luz-dentro-de-la-ley-de-rescate-recaudaria-mas-de-7-000-millones-diarios-4547795",
-"resumen": "El texto establece que la Creg deberá reconocer los recargos como costos en la tarifa, por lo que el valor terminaría trasladándose a la factura de energía",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-16T05:01:23+00:00",
-"temas": [
-"Energía y materias primas",
-"Fiscal y deuda"
-]
-},
-{
-"titulo": "Cerca de la mitad de los trabajadores informales no gana más de $15.000 al día",
-"enlace": "https://www.larepublica.co/economia/entrevista-con-jorge-luis-reyes-director-del-ipes-4547852",
-"resumen": "Jorge Luis Reyes, director del Ipes, dijo que, en los últimos 21 años, se han registrado unas 97.000 personas que viven del rebusque en Bogotá y son población en riesgo",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-16T05:01:14+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Se logró un acuerdo del salario mínimo en $2,2 millones incluyendo auxilio de transporte",
-"enlace": "https://www.larepublica.co/economia/salario-minimo-se-acordo-en-2-2-millones-incluyendo-auxilio-de-transporte-4547101",
-"resumen": "Por primera vez en tres años, el aumento salarial no se expide por decreto presidencial. Gremios y centrales acordaron un ajuste de 10,10%",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-16T05:01:07+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "How should Europe deal with a mercantilist China?",
-"enlace": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
-"resumen": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:25+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
-"enlace": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-"resumen": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:22+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
-"enlace": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
-"resumen": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:15+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
-"enlace": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
-"resumen": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:14+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "What climate change can teach us about AI",
-"enlace": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
-"resumen": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:06+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
-"enlace": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
-"resumen": "Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-16T05:00:06+00:00",
 "temas": [
 "Economía"
 ]
