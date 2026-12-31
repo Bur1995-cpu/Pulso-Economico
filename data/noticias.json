@@ -1,5 +1,31 @@
 [
 {
+"titulo": "BBC Mundo en Cuba: “Uno de los momentos más tensos en Cuba”",
+"enlace": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
+"resumen": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7ca0/live/362dab80-0572-11f2-b462-6bbda1ac84cb.jpg",
+"fecha": "2026-12-31T23:32:27+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Gobierno anunció que gasolina subirá $1.770 y Acpm $329 por galón a partir de mañana",
+"enlace": "https://www.larepublica.co/economia/gasolina-subira-1-770-y-acpm-329-por-galon-desde-el-1-de-enero-de-2027-4557474",
+"resumen": "El Gobierno calculó que no aplicar el incremento representaría un costo fiscal adicional de $4,1 billones durante 2027",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-31T22:44:17+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Trump hikes Canada auto tariffs to 35%",
 "enlace": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
 "resumen": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
@@ -23488,84 +23514,6 @@
 "fecha": "2026-12-17T23:43:40+00:00",
 "temas": [
 "Economía"
-]
-},
-{
-"titulo": "FDA approves Novo's next-generation obesity injection, Glemway",
-"enlace": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-"resumen": "It's the first approval of a product that combines GLP-1 – the active ingredient in Novo's Wegovy – with another compound that targets the amylin pathway.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-17T23:15:12+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
-"enlace": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
-"resumen": "A major semiconductor index has seen muted performance, on average, in the weeks and months after exiting a bear market, while averaging more notable gains within a year.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-20434440",
-"fecha": "2026-12-17T23:11:00+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-"enlace": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-"resumen": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
-"fecha": "2026-12-17T23:09:06+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
-"enlace": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
-"resumen": "Glemway, Novo’s newest weight-loss drug, targets GLP-1 as well as another peptide called amylin.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-63169720",
-"fecha": "2026-12-17T23:07:00+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Nueva York se convierte en la primera ciudad de EE UU en regular las operaciones de reparto de Amazon",
-"enlace": "https://elpais.com/us/2026-12-17/nueva-york-se-convierte-en-la-primera-ciudad-de-ee-uu-en-regular-las-operaciones-de-reparto-de-amazon.html",
-"resumen": "El Consejo Municipal aprueba una ley respaldada por el alcalde Mamdani para limitar la subcontratación de las entregas de la compañía",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/EODSG7XWYJHXLHJDH3IAYWEA24.JPG?auth=93978b95e3360c4b54175d4e09092bcbf042a9416749e86777322891843a2ca2",
-"fecha": "2026-12-17T22:49:26+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Moody’s cambia a negativa la perspectiva de Colombia y pone en riesgo su grado de inversión",
-"enlace": "https://www.portafolio.co/economia/moody-s-cambia-a-negativa-la-perspectiva-de-colombia-y-pone-en-riesgo-su-grado-de-inversion-508568",
-"resumen": "La firma mantuvo la nota soberana en el último escalón del grado de inversión y dio los riesgos del gasto público.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2024/09/28/66f83012add94.jpeg",
-"fecha": "2026-12-17T22:47:11+00:00",
-"temas": [
-"América Latina"
 ]
 }
 ]
