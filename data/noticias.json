@@ -1,5 +1,96 @@
 [
 {
+"titulo": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+"enlace": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+"resumen": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-31T05:39:43+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Alza del mínimo y Ley de Rescate empujan los precios y las tarifas desde el 1 de enero",
+"enlace": "https://www.larepublica.co/economia/precios-y-tarifas-que-suben-desde-el-1-de-enero-con-el-alza-del-minimo-y-la-ley-de-rescate-4556700",
+"resumen": "El alza salarial presionará servicios del hogar, salud y transporte y la reforma también sube impuestos a vehículos y bebidas azucaradas desde enero",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2026-12-31T05:01:36+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+"enlace": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+"resumen": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day falls on a Friday.",
+"fuente": "MarketWatch",
+"idioma": "en",
+"region": "EE. UU.",
+"imagen": "https://images.mktw.net/im-59909071",
+"fecha": "2026-12-31T05:01:00+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
+"titulo": "It’s time to give maverick climate technologies a chance",
+"enlace": "https://www.ft.com/content/02eb1468-3784-48ae-b550-7b6cfb2f1f18?syn-25a6b1a6=1",
+"resumen": "Sci-fi solutions are no replacement for decarbonisation, but they might help buy some time",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-31T05:00:28+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Year in a word: Middle power",
+"enlace": "https://www.ft.com/content/192edf9f-9911-4572-b393-0d09c65fb3ae?syn-25a6b1a6=1",
+"resumen": "Countries look for alliances and influence in the G2 world of China and America",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-31T05:00:19+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Predictions for the world in 2027",
+"enlace": "https://www.ft.com/content/04c9176e-7659-44b5-a141-0862b6129a28",
+"resumen": "FT writers’ predictions on topics ranging from the likelihood of a Trump impeachment to whether Manchester City will be relegated",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-31T05:00:18+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+"enlace": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
+"resumen": "La revelación de una serie de irregularidades ocurridas en los últimos años ha llevado a las autoridades del país asiático a cerrar las puertas a la adopción de niños por parte de familias extranjeras.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f3e1/live/c7873d80-045f-11f2-bf77-69cfcc2b6d8b.jpg",
+"fecha": "2026-12-31T04:58:00+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "Por algo más que un puñado de dólares",
 "enlace": "https://cincodias.elpais.com/opinion/2026-12-31/por-algo-mas-que-un-punado-de-dolares.html",
 "resumen": "La riqueza no consiste solo en acumular patrimonio, sino en disponer de la libertad necesaria para vivir la vida deseada",
@@ -104,6 +195,47 @@
 ]
 },
 {
+"titulo": "Cómo invertir en 2027: diversificación y sectores defensivos para un año exigente en Bolsa",
+"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/como-invertir-en-2027-diversificacion-y-sectores-defensivos-para-un-ano-exigente-en-bolsa.html",
+"resumen": "Los expertos prevén un ejercicio alcista, donde se esperan beneficios más modestos. El control de la inflación y una actitud prudente ante la IA serán elementos críticos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/I3YB3CXSVFNF3ED2IV422U2C4A.jpg?auth=33a4fb5ac89f839a0e9bb3647cd745a23f7eb5aae755cc8cd340eced07e38ee6",
+"fecha": "2026-12-31T04:30:01+00:00",
+"temas": [
+"Mercados",
+"Inflación y empleo",
+"Empresas"
+]
+},
+{
+"titulo": "Bomba de calor, vapor renovable o biomasa: estas son las tecnologías que reducen CO2 en la industria farmacéutica",
+"enlace": "https://cincodias.elpais.com/extras/entorno/2026-12-31/bomba-de-calor-vapor-renovable-o-biomasa-estas-son-las-tecnologias-que-reducen-co2-en-la-industria-farmaceutica.html",
+"resumen": "El sector avanza en la sustitución del gas en los procesos de producción. El principal reto es descarbonizar la cadena de suministro de fármacos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/PMH7NTBVCVEMNFCXBGJE7HD54Q.jpg?auth=9404d85f66fc518d3c835b98792f55e7d215a6a44b099d4f904bb0f7258d2f6c",
+"fecha": "2026-12-31T04:30:01+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
+"titulo": "La pérdida de biodiversidad, una amenaza latente para la solvencia de las empresas del Ibex 35",
+"enlace": "https://cincodias.elpais.com/extras/entorno/2026-12-31/la-perdida-de-biodiversidad-una-amenaza-latente-para-la-solvencia-de-las-empresas-del-ibex-35.html",
+"resumen": "Un estudio de EthiFinance sitúa a la construcción y las infraestructuras entre los sectores más expuestos al deterioro de los ecosistemas y advierte de un aumento del riesgo de impago hasta 2050",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/BV6XMSXWOVFCFMKHSRSM2PGYLE.jpg?auth=bbebfd34a1e4e07ea1da921bcac4933047d78e22f42db27016d33280ff45567f",
+"fecha": "2026-12-31T04:30:01+00:00",
+"temas": [
+"Mercados"
+]
+},
+{
 "titulo": "Denodl aplica IA al suelo para no malgastar agua",
 "enlace": "https://elpais.com/economia/negocios/2026-12-31/denodl-aplica-ia-al-suelo-para-no-malgastar-agua.html",
 "resumen": "La compañía vende sensores que analizan la humedad y facilitan ahorros para empresas agrícolas o campos de golf",
@@ -114,6 +246,33 @@
 "fecha": "2026-12-31T04:30:00+00:00",
 "temas": [
 "Economía"
+]
+},
+{
+"titulo": "El filón de la energía solar",
+"enlace": "https://elpais.com/economia/negocios/2026-12-31/el-filon-de-la-energia-solar.html",
+"resumen": "Ubora optimiza la instalación de placas, baterías o puntos de carga para coches eléctricos",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/VTAZUUFJNBFEBC2VV5OUPJ2544.jpg?auth=c16d154865d8af4c28a7d7acfd6687d6689d4075b37962443cd556f5b3234349",
+"fecha": "2026-12-31T04:30:00+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Copper jumps after Trump imposes new tariff",
+"enlace": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
+"resumen": "15% levy on refined metal to take effect in January",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2026-12-31T04:26:46+00:00",
+"temas": [
+"Comercio",
+"Energía y materias primas"
 ]
 },
 {
@@ -129,6 +288,32 @@
 "Mercados",
 "Inflación y empleo",
 "Energía y materias primas"
+]
+},
+{
+"titulo": "Naturgy frena en los tribunales a Hacienda en un litigio de 400 millones por el impuesto a las energéticas",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-31/naturgy-frena-en-los-tribunales-a-hacienda-en-un-litigio-de-400-millones-por-el-impuesto-a-las-energeticas.html",
+"resumen": "La Audiencia suspende el pago de una reclamación del fisco en la que elevaba con fuerza la cuantía a ingresar por el gravamen temporal de los años 2023 y 2024. Repsol o Moeve están dando la misma batalla",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/QOLI5J4IUVI2ND3MP4SUVA2YBU.jpg?auth=c3410cf3cc019f9611a5d80ed841f432d792d548415641296c15b404427f4535",
+"fecha": "2026-12-31T04:15:00+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Los Escribano cierran el grifo del dividendo en pleno récord de beneficios de EM&E",
+"enlace": "https://cincodias.elpais.com/companias/2026-12-31/los-escribano-cierran-el-grifo-del-dividendo-en-pleno-record-de-beneficios-de-eme.html",
+"resumen": "Los hermanos reciben 850.000 euros de la matriz, frente a los casi cinco millones de 2024 y los 16 de 2023. La filial de defensa ganó 161 millones y prevé dejarlo todo en reservas",
+"fuente": "Cinco Días",
+"idioma": "es",
+"region": "España",
+"imagen": "https://imagenes.elpais.com/resizer/v2/PYONVZGFTBEMTE3DW7SYIMATFU.jpg?auth=f01c03ce93fd83b1c3bf8fc60eb505e768d9189e11a4303f77f71fc4025ff28e",
+"fecha": "2026-12-31T04:15:00+00:00",
+"temas": [
+"Empresas"
 ]
 },
 {
@@ -24250,111 +24435,6 @@
 "fecha": "2026-12-17T06:00:01+00:00",
 "temas": [
 "Mercados"
-]
-},
-{
-"titulo": "Se reanuda la alta velocidad entre Sevilla y Madrid, con la tranquilidad entre los viajeros: “El alarmismo lo han puesto los políticos”",
-"enlace": "https://elpais.com/economia/2026-12-17/sale-el-primer-tren-ave-desde-andalucia-a-madrid-tras-el-accidente-de-urda-toledo.html",
-"resumen": "El primer tren que retoma el trayecto, tras 50 días suspendido por el accidente de Urda, sale puntual, aunque con menos pasajeros de lo habitual",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/HJTT3CAHMFCXNDJHMY2JXVVSAA.jpg?auth=05c48f3297f62e17df5f5fa77193e5a576b408ce1346181d8503dd7d91d8f841",
-"fecha": "2026-12-17T05:49:57+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "FirstFT: US and UK banks enjoy $2.2tn boost from deregulation",
-"enlace": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter: Burnham’s 10-year plan for Britain and Gulf diplomacy",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-17T05:31:26+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Small businesses are betting against their own losses. Here’s how it could pay off",
-"enlace": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-"resumen": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-17T05:07:40+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Desde el próximo año contratar un empleado va a costar $3,17 millones mensuales",
-"enlace": "https://www.larepublica.co/economia/contratar-un-empleado-costara-3-17-millones-al-mes-desde-el-proximo-ano-4548745",
-"resumen": "Al salario base se suma el auxilio de transporte de $294.254; aporte a las primas de $185.092; intereses de las cesantías de $22.200; vacaciones por $80.387; y cesantías de $185.092",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-17T05:02:37+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Luz verde de la Cámara a estos artículos de la tributaria sobre la reducción del gasto",
-"enlace": "https://www.larepublica.co/economia/estos-son-los-articulos-de-la-tributaria-sobre-la-reduccion-del-gasto-que-fueron-aprobados-en-la-camara-de-reprsentantes-4548528",
-"resumen": "Desde mayores medidas para limitar el gasto estatal hasta modificaciones al Carf, la plenaria de la cámara aprobó casi todos los artículos de la ley de rescate",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-17T05:01:42+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "El precio del gas en el mercado primario se incrementó 84% en los últimos cuatro años",
-"enlace": "https://www.larepublica.co/economia/el-precio-del-gas-en-el-mercado-primario-se-incremento-84-en-los-ultimos-cuatro-anos-4548418",
-"resumen": "La dependencia al gas importado crece aceleradamente y la molécula traída de afuera ya representa más de 40% sobre el total movilizado en el mercado nacional",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-17T05:01:34+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "“Si no se hace nada, hacia 2050 podría crecer otra Bogotá en extensión urbana”",
-"enlace": "https://www.larepublica.co/economia/entrevista-con-luis-felipe-lota-director-de-la-region-metropolitana-bogota-cundinamarca-4548039",
-"resumen": "Luis Felipe Lota, director de la Región Metropolitana Bogotá-Cundinamarca, se refirió al avance que ha tenido la integración de los municipios y la capital de la república",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-17T05:01:05+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "The ghosts of corrections past",
-"enlace": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-"resumen": "If things get worse for stocks, the Fed won’t be able to save us",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-17T05:00:16+00:00",
-"temas": [
-"Mercados",
-"Bancos centrales"
 ]
 }
 ]
