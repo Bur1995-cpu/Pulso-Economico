@@ -1,5 +1,98 @@
 [
 {
+"titulo": "Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
+"enlace": "https://www.larepublica.co/economia/tope-de-los-arriendos-podria-llegar-hasta-casi-7-el-proximo-ano-por-inflacion-4557356",
+"resumen": "De confirmarse la proyección de 6,9%, un arriendo de $2 millones pasaría a $2.138.000 mensuales. En 2026, el límite de incremento fue de 5,1%, equivalente a $102.000 para ese mismo canon",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2027-01-01T05:01:12+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
+"enlace": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+"resumen": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2027-01-01T05:00:19+00:00",
+"temas": [
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+"enlace": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+"resumen": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing…",
+"fuente": "The Guardian",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&quality=85&auto=format&fit=max&s=e761fe937f13686e827a5437b11d5314",
+"fecha": "2027-01-01T05:00:10+00:00",
+"temas": [
+"Mercados",
+"Bancos centrales"
+]
+},
+{
+"titulo": "UN tax chief pushes for global deal on digital services",
+"enlace": "https://www.ft.com/content/805e6188-5f3a-4556-a073-e886557c3410?syn-25a6b1a6=1",
+"resumen": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2027-01-01T05:00:09+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "The world in business for 2027",
+"enlace": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+"resumen": "Where power, profits and pressure points are likely to emerge across key sectors",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2027-01-01T05:00:09+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Analistas prevén menor crecimiento económico, 5,2% de inflación y tasas altas para este 2027",
+"enlace": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270",
+"resumen": "Anif estima que el PIB crecerá 1,6%, frente al 2% que proyectan Cibest y los analistas financieros. El déficit fiscal seguirá en 7,9%",
+"fuente": "La República",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "",
+"fecha": "2027-01-01T05:00:06+00:00",
+"temas": [
+"Fiscal y deuda",
+"Inflación y empleo"
+]
+},
+{
+"titulo": "Los expertos que se rebelan ante el pesimismo y creen que la humanidad puede evitar el fin del mundo",
+"enlace": "https://www.bbc.com/mundo/articles/cvx229xz670go?at_medium=RSS&at_campaign=rss",
+"resumen": "En 2026 surgieron predicciones apocalípticas sobre el fin del mundo. ¿Cuáles son las amenazas reales y dónde es que los expertos encuentran la esperanza?",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9e6f/live/aa1fb540-051a-11f2-8c99-63d4bb1b0bbe.jpg",
+"fecha": "2027-01-01T04:58:15+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
 "enlace": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
 "resumen": "El ministro de Trabajo que acordó la reforma, Valeriano Gómez, subraya que ahora se cumple “el último hito” del pacto alcanzado en 2011. La edad efectiva de retiro ya es en promedio de 65,4 años",
@@ -22999,98 +23092,6 @@
 "region": "Global",
 "imagen": "",
 "fecha": "2026-12-18T06:00:02+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Pesimismo en los parqués pese a la subida del Nasdaq",
-"enlace": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html",
-"resumen": "Los futuros estadounidenses y europeos caen. El Nikkei sube un 1% tras la subida de tipos por parte del Banco de Japón al nivel más alto en 31 años",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/NHJCWNWVAJKK3AAE5YU54VKTWI.jpg?auth=b7ebc5dac5e268ca56ecebc24a407bef04df45bbb6ad2ebbf7176c05f9b75555",
-"fecha": "2026-12-18T05:45:35+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "FirstFT: Trump’s allies turn on each other",
-"enlace": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
-"resumen": "Also in today’s newsletter: Burnham’s House of Lords plan and tech rally",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T05:31:13+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "¿Quién gana y pierde con el acuerdo arancelario entre Colombia y Estados Unidos?",
-"enlace": "https://www.larepublica.co/economia/conozca-los-detalles-del-acuerdo-arancelario-entre-colombia-y-estados-unidos-4548884",
-"resumen": "El convenio contempla eliminar el arancel adicional de 12,5% para varios productos nacionales, entre ellos las flores, textiles, confecciones y el aceite de palma",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T05:02:44+00:00",
-"temas": [
-"Comercio",
-"América Latina"
-]
-},
-{
-"titulo": "El Congreso le dio vía libre al presidente De la Espriella para reformar el Estado por decreto",
-"enlace": "https://www.larepublica.co/economia/camara-le-da-via-libre-al-presidente-de-la-espriella-para-reformar-el-estado-por-decreto-4549493",
-"resumen": "El presidente tendrá facultades para suprimir, fusionar o escindir entidades, ministerios y direcciones sin necesidad de consultarlo con el congreso",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T05:01:29+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "\"Trabajamos con el equipo técnico de Fedegan para evaluar los efectos del arancel”",
-"enlace": "https://www.larepublica.co/economia/entrevista-con-augusto-beltran-segrera-presidente-ejecutivo-de-fedegan-4548447",
-"resumen": "Augusto Beltrán Segrera, presidente ejecutivo de Fedegan, aseguró que, además del mercado de Estados Unidos, trabajan para abrir Japón y Corea del Sur en el corto plazo",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T05:01:01+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "How managers can coach their teams as AI changes the job",
-"enlace": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-"resumen": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T05:01:01+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "The fragmenting world order",
-"enlace": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
-"resumen": "Global institutions are coming apart in the G2 age",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T05:00:23+00:00",
 "temas": [
 "Economía"
 ]
