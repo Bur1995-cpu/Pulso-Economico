@@ -1,5 +1,31 @@
 [
 {
+"titulo": "Will I get the £100 energy payment and when will I receive it?",
+"enlace": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+"resumen": "Here is what you need to know about the payment that millions will receive from January.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c06e/live/66b0c920-d2ed-11f1-8d86-83eebc838351.jpg",
+"fecha": "2027-01-01T01:36:19+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "Four things to consider as energy prices soar",
+"enlace": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+"resumen": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
+"fecha": "2027-01-01T01:34:37+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
 "titulo": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
 "enlace": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
 "resumen": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
@@ -23371,32 +23397,6 @@
 "fecha": "2026-12-18T02:13:28+00:00",
 "temas": [
 "Divisas y cripto"
-]
-},
-{
-"titulo": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-"enlace": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
-"resumen": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T01:48:52+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "Cámara de Representantes reporta más de 322.000 ciberataques en solo seis horas",
-"enlace": "https://www.portafolio.co/economia/gobierno/camara-de-representantes-reporta-mas-de-322-000-ciberataques-en-solo-seis-horas-508574",
-"resumen": "Los ataques ocurrieron durante la plenaria en la que se discute la Ley de Rescate.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2026/12/17/6b240f730b7f4.png",
-"fecha": "2026-12-18T01:26:42+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
