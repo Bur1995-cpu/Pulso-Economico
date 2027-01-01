@@ -1,5 +1,44 @@
 [
 {
+"titulo": "7 momentos clave de la turbulenta relación entre EE.UU. y Cuba",
+"enlace": "https://www.bbc.com/mundo/watch/crz663184w99o?at_medium=RSS&at_campaign=rss",
+"resumen": "En 1898 estadounidenses y cubanos lucharon juntos para liberar a la isla de España, pero el siglo que siguió los encontró más veces enfrentados que aliados.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/38a6/live/33fc46f0-05fe-11f2-857b-116d6e26972c.jpg",
+"fecha": "2027-01-01T16:20:48+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "SMI, IVA para autónomos e impuesto a banca: las novedades fiscales de 2027",
+"enlace": "https://www.expansion.com/economia/2027/01/01/smi-iva-autonomos-e-impuesto-banca-novedades-fiscales-2027.html",
+"resumen": "El Gobierno en funciones ha prorrogado el impuesto especial a la banca durante un año adicional, con el objetivo de recaudar 1.400 millones de euros adicionales que se destinarán a políticas de vivienda de las comunidades…",
+"fuente": "Expansión",
+"idioma": "es",
+"region": "España",
+"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2027/01/01/17988195264118.jpg",
+"fecha": "2027-01-01T16:05:35+00:00",
+"temas": [
+"Fiscal y deuda"
+]
+},
+{
+"titulo": "Bogotá inicia 2027 con problemas de calidad del aire por uso de pólvora: cuatro localidades presentan afectaciones",
+"enlace": "https://www.portafolio.co/economia/regiones/bogota-inicia-2027-con-problemas-de-calidad-del-aire-por-uso-de-polvora-cuatro-localidades-presentan-afectaciones-509401",
+"resumen": "Secretaría de Ambiente recomendó reducir actividad física intensa al aire libre en zonas con mayor contaminación.",
+"fuente": "Portafolio",
+"idioma": "es",
+"region": "Colombia",
+"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2027/01/01/6b37ca868a049.jpeg",
+"fecha": "2027-01-01T15:48:39+00:00",
+"temas": [
+"América Latina"
+]
+},
+{
 "titulo": "\"Una escena oscura y violenta\": el cuadro de 1927 que presagió la caída de Alemania y el surgimiento del nazismo",
 "enlace": "https://www.bbc.com/mundo/articles/c8e2dz1w30wo?at_medium=RSS&at_campaign=rss",
 "resumen": "Una nueva exposición del pintor alemán Max Beckman incluye una obra perturbadora que plasma una escena caótica en un cabaret. ¿Qué auguraba?",
@@ -104,6 +143,19 @@
 "temas": [
 "Comercio",
 "Energía y materias primas"
+]
+},
+{
+"titulo": "\"No quiero bombas ni muertos, pero sí un cambio\": cómo cumplen los cubanos casi 70 años de revolución días después del ataque de EE.UU. sobre La Habana",
+"enlace": "https://www.bbc.com/mundo/articles/ck5yypej3jyqo?at_medium=RSS&at_campaign=rss",
+"resumen": "El 1 de enero los cubanos cumplen dos hitos. Entrarle a un nuevo año y vivir un año más del triunfo de la revolución, del que este enero se cumplen 68.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/09f2/live/29bd6e10-05b0-11f2-b03f-5522e3439497.jpg",
+"fecha": "2027-01-01T12:31:12+00:00",
+"temas": [
+"Economía"
 ]
 },
 {
@@ -22237,162 +22289,6 @@
 "fecha": "2026-12-18T16:52:00+00:00",
 "temas": [
 "Divisas y cripto"
-]
-},
-{
-"titulo": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
-"enlace": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-"resumen": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-67772216",
-"fecha": "2026-12-18T16:38:00+00:00",
-"temas": [
-"Energía y materias primas"
-]
-},
-{
-"titulo": "EDP vende al fondo Ares el 49% de su negocio de autoconsumo solar en España y Portugal por 100 millones",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-18/edp-vende-al-fondo-ares-el-49-de-su-negocio-de-autoconsumo-solar-en-espana-y-portugal-por-100-millones.html",
-"resumen": "La eléctrica portuguesa acuerda con la gestora estadounidense el traspaso de una participación minoritaria en 469 MW fotovoltaicos en Iberia. EDP mantendrá el control operativo, la consolidación contable y un derecho de primera…",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/AJLMXTMK47WALGEAFAS4B4UK24.jpg?auth=16fa3fbd08aaf71a0170fb31b34f8c4b0976e28caff147dfd30e571dc5352691",
-"fecha": "2026-12-18T16:32:35+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Santa pause",
-"enlace": "https://www.ft.com/content/08b3fc4b-b991-4a73-a9a0-557fa26510a3",
-"resumen": "The final rate meetings of 2026 are over and delivered a Christmas gift for UK borrowers",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T16:30:09+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "La economía creció 0,59% anual en octubre, el tercer dato más bajo en lo corrido de 2026",
-"enlace": "https://www.larepublica.co/economia/la-economia-tuvo-un-crecimiento-de-0-59-para-octubre-4549826",
-"resumen": "Minería y Agro cayeron 2,87% año contra año y fueron el principal lastre para el indicador general al restar 0,40 puntos",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T16:21:11+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Congreso reduce el IVA a servicios tecnológicos del 19% al 5% y mantiene exclusión para instituciones educativas",
-"enlace": "https://www.portafolio.co/economia/congreso-reduce-el-iva-a-servicios-tecnologicos-del-19-al-5-y-mantiene-exclusion-para-instituciones-educativas-508607",
-"resumen": "El cambio evita que colegios y universidades asuman IVA por plataformas, software y servicios digitales.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/10/19/6ad69ae718ce0.r_d.796-876-0.jpeg",
-"fecha": "2026-12-18T16:21:07+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "\"Ley de Rescate es el primer paso para recuperar la estabilidad de las finanzas públicas\"",
-"enlace": "https://www.larepublica.co/economia/miguel-gomez-ministro-de-hacienda-se-refirio-a-la-aprobacion-de-la-iniciativa-en-senado-4549935",
-"resumen": "El ministro de Hacienda, Miguel Gómez, señaló que aún no se tiene el estimativo de ingresos que se tendrán con la Ley de Rescate que ya fue aprobada en Senado",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T16:13:19+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Dane demandará a Juan Daniel Oviedo para recuperar los $584 millones que habría pagado por condena judicial",
-"enlace": "https://www.portafolio.co/economia/gobierno/dane-demandara-a-juan-daniel-oviedo-para-recuperar-los-584-millones-que-habria-pagado-por-condena-judicial-508604",
-"resumen": "La acción será radicada ante el Consejo de Estado y busca que se establezca su responsabilidad patrimonial.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/03/11/69b179a5dae89.r_d.239-271-1.jpeg",
-"fecha": "2026-12-18T16:10:06+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Línea Colectora de La Guajira permitirá integrar más de 1.000 MW de energía renovable",
-"enlace": "https://www.larepublica.co/economia/linea-colectora-de-la-guajira-permitira-integrar-mas-de-1-000-mw-de-energia-renovable-4549910",
-"resumen": "La infraestructura permitirá transportar más de 1.000 MW de energía eólica de La Guajira al sistema eléctrico nacional, con el objetivo de contribuir a reducir las tarifas de electricidad",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T16:02:59+00:00",
-"temas": [
-"Energía y materias primas"
-]
-},
-{
-"titulo": "The twisted victory of globalisation",
-"enlace": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
-"resumen": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T16:00:09+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Micron se desploma en Bolsa tras decepcionar con sus previsiones y reabre dudas con la IA",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-18/micron-se-desploma-en-bolsa-tras-decepcionar-con-sus-previsiones-y-reabre-dudas-con-la-ia.html",
-"resumen": "La empresa de chips reconoce una ralentización de la demanda en el sudeste asiático, aunque afirma que se ha compensado con otros clientes",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/TCRJ722KE5IQZNEY6NRINIGM34.jpg?auth=85662f1d616ea978cf57a93a97588559b9d8997b2493cf94d5fc52da224ad815",
-"fecha": "2026-12-18T15:57:20+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "Cámara de Representantes debate por tercer día seguido la Ley de Rescate",
-"enlace": "https://www.larepublica.co/economia/la-camara-de-representantes-debate-por-tercer-dia-seguido-la-ley-de-rescate-4549889",
-"resumen": "El Senado ya aprobó el articulado y ahora se espera que esta corporación haga lo propio durante la sesión de hoy",
-"fuente": "La República",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "",
-"fecha": "2026-12-18T15:56:15+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Bee Network fares frozen for whole of 2027",
-"enlace": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-"resumen": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-"fuente": "BBC Business",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6199/live/e371b010-fafb-11f1-ab45-c5c33df3b5a5.jpg",
-"fecha": "2026-12-18T15:54:49+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
