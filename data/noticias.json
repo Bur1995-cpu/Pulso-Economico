@@ -52,6 +52,19 @@
 ]
 },
 {
+"titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
+"enlace": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+"resumen": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+"fuente": "BBC Business",
+"idioma": "en",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+"fecha": "2026-12-31T23:49:15+00:00",
+"temas": [
+"Comercio"
+]
+},
+{
 "titulo": "BBC Mundo en Cuba: “Uno de los momentos más tensos en Cuba”",
 "enlace": "https://www.bbc.com/mundo/watch/crz66dz1d4g9o?at_medium=RSS&at_campaign=rss",
 "resumen": "José Carlos Cueto, corresponsal de BBC Mundo, llegó a Cuba poco después del ataque de EE.UU. Cuenta sus impresiones y las reacciones de cubanos en un cambio de año atípico.",
@@ -23357,20 +23370,6 @@
 "temas": [
 "Inflación y empleo",
 "Energía y materias primas"
-]
-},
-{
-"titulo": "Bank of Japan raises rates to 31-year high",
-"enlace": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-"resumen": "Quarter-point rise comes as Japanese inflation accelerates to its quickest pace in a year",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T03:00:05+00:00",
-"temas": [
-"Bancos centrales",
-"Inflación y empleo"
 ]
 }
 ]
