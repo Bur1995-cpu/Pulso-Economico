@@ -1,5 +1,18 @@
 [
 {
+"titulo": "\"Saldremos adelante y venceremos todos los obstáculos\": las primeras declaraciones de Raúl Castro tras el ataque de EE.UU. a Cuba",
+"enlace": "https://www.bbc.com/mundo/articles/cmvggqxqqld4o?at_medium=RSS&at_campaign=rss",
+"resumen": "Castro no difundió directamente el comunicado, sino que lo hizo un presentador del informativo de la televisión estatal cubana.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8518/live/eb05f590-05c1-11f2-a0fd-d55129ceb920.jpg",
+"fecha": "2027-01-01T09:12:11+00:00",
+"temas": [
+"Economía"
+]
+},
+{
 "titulo": "La pensión de viudedad se puede seguir cobrando aunque vuelvas a trabajar y tengas un buen sueldo",
 "enlace": "https://www.expansion.com/economia/2027/01/01/pension-viudedad-seguir-cobrando-vuelvas-trabajar-tengas-buen-sueldo.html",
 "resumen": "La pensión de viudedad es compatible con las rentas de trabajo, aunque en algunos casos podría reducirse su cuantía. Leer",
@@ -22918,139 +22931,6 @@
 "region": "España",
 "imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975874074845.jpg",
 "fecha": "2026-12-18T09:50:14+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "La Seguridad Social reconoce una pensión a quien cotizó al menos 1.800 días antes de 1967, aunque no llegue a los 15 años cotizados: así es la pensión del SOVI",
-"enlace": "https://www.expansion.com/economia/2026/12/18/seguridad-social-reconoce-pension-cotizo-1-800-dias-1967-llegue-15-anos-cotizados-asi-pension-sovi.html",
-"resumen": "Quienes cotizaron hace décadas pueden acceder a una pensión contributiva de jubilación sin los mismos requisitos que se exigen actualmente. Leer",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975870220791.jpg",
-"fecha": "2026-12-18T09:43:57+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-"enlace": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
-"resumen": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Retail sales unexpectedly rose again last month as a rush to get hold of Grand Theft Auto VI replaced a spike in…",
-"fuente": "The Guardian",
-"idioma": "en",
-"region": "Global",
-"imagen": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=140&quality=85&auto=format&fit=max&s=941d01f90daf7082fb29ad0adfe11093",
-"fecha": "2026-12-18T09:41:21+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-"enlace": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-"resumen": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T09:38:35+00:00",
-"temas": [
-"Bancos centrales",
-"Inflación y empleo",
-"Divisas y cripto"
-]
-},
-{
-"titulo": "Sacyr cierra una refinanciación de 1.079 millones para el ferrocarril central de Uruguay",
-"enlace": "https://cincodias.elpais.com/companias/2026-12-18/sacyr-cierra-una-refinanciacion-de-1079-millones-para-el-ferrocarril-central-de-uruguy.html",
-"resumen": "El consorcio que lidera la español emite bonos y logra crédito del BID Invest",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/FUCMMOGM55BFRDPN5WGD3NQEDM.jpg?auth=a34d01ed9aeaf149a99f5fdf290ee60f0c668d5b5b6f6a5904c16e673dd2b091",
-"fecha": "2026-12-18T09:36:04+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-"enlace": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-"resumen": "",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-96544642",
-"fecha": "2026-12-18T09:36:00+00:00",
-"temas": [
-"Empresas"
-]
-},
-{
-"titulo": "Barcelona suspende la concesión de licencias para instalar centros de datos",
-"enlace": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html",
-"resumen": "La moratoria, de un año durante el que se pensará cómo se regulan, no incluye ni el Barcelona Supercomputing Center ni universidades o centros de investigación",
-"fuente": "Cinco Días",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/XCL6WNBUDZANBN2XXPGGELVNYQ.jpg?auth=89f1837ba7e89a9656bce93c364af9f61254deef444b5dcb1ca717cc414ab74b",
-"fecha": "2026-12-18T09:32:14+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Trump dice que no tiene \"nada que ocultar\" después de que el Congreso anulara su veto a los documentos sobre Epstein",
-"enlace": "https://www.bbc.com/mundo/articles/ck0533rq9zdyo?at_medium=RSS&at_campaign=rss",
-"resumen": "El masivo rechazo a Trump se produjo horas después de que vetara el proyecto de ley, argumentando que ponía en riesgo la privacidad de las víctimas y exponía a los funcionarios a \"ataques\" legales.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-"fecha": "2026-12-18T09:25:04+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Un trabajador de 56 años se queda sin paro y sigue pagando a la Seguridad Social de su bolsillo: el convenio especial que protege su pensión de jubilación",
-"enlace": "https://www.expansion.com/economia/2026/12/18/trabajador-56-anos-queda-paro-sigue-pagando-seguridad-social-bolsillo-convenio-especial-protege-pension-jubilacion.html",
-"resumen": "Para quienes se queden sin trabajo y sin paro, existe una manera de seguir cotizando para su futura pensión. Normalmente tendrán que pagar esas cotizaciones de su propio bolsillo, pero en algunos casos se hace cargo su anterior…",
-"fuente": "Expansión",
-"idioma": "es",
-"region": "España",
-"imagen": "https://e00-expansion.uecdn.es/assets/multimedia/imagenes/2026/12/18/17975857593048.jpg",
-"fecha": "2026-12-18T09:22:40+00:00",
-"temas": [
-"Inflación y empleo"
-]
-},
-{
-"titulo": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-"enlace": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-"resumen": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
-"fuente": "MarketWatch",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://images.mktw.net/im-41304049",
-"fecha": "2026-12-18T09:07:00+00:00",
-"temas": [
-"Empresas",
-"Mercados"
-]
-},
-{
-"titulo": "Las empresas españolas apuestan por EE UU para crecer, pese a la incertidumbre geopolítica",
-"enlace": "https://elpais.com/economia/2026-12-18/las-empresas-espanolas-apuestan-por-ee-uu-para-crecer-pese-a-la-incertidumbre-geopolitica.html",
-"resumen": "Una compañía que solo opera en casa limita su potencial de crecimiento. Sin embargo, las pymes españolas muestran una vocación internacional superior a la media europea, particularmente hacia Estados Unidos y Reino Unido. Son…",
-"fuente": "El País Economía",
-"idioma": "es",
-"region": "España",
-"imagen": "https://imagenes.elpais.com/resizer/v2/F7K35DIQIBCQZNZJEZRFCXPLDI.jpg?auth=a74d098eb93d796bea26bc5676801c885d0839d975a36a803a1d9f4625677396",
-"fecha": "2026-12-18T08:51:12+00:00",
 "temas": [
 "Economía"
 ]
