@@ -1,5 +1,44 @@
 [
 {
+"titulo": "Trump says the U.S. has launched airstrikes against Iran",
+"enlace": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+"resumen": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+"fuente": "CNBC World",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2027-01-02T00:36:02+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
+"titulo": "EE.UU. e Israel lanzan nuevos ataques contra Irán con explosiones en Teherán y otras ciudades",
+"enlace": "https://www.bbc.com/mundo/articles/cwrkk2zzvnyzo?at_medium=RSS&at_campaign=rss",
+"resumen": "Una de las explosiones se registró en Isfahan, donde Irán mantiene instalaciones nucleares.",
+"fuente": "BBC Mundo",
+"idioma": "es",
+"region": "Global",
+"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cd76/live/6a80dfc0-0639-11f2-ada5-3501e4b0fefc.jpg",
+"fecha": "2027-01-01T23:31:14+00:00",
+"temas": [
+"Economía"
+]
+},
+{
+"titulo": "Explosions rock Tehran and other Iranian cities",
+"enlace": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+"resumen": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+"fuente": "Financial Times",
+"idioma": "en",
+"region": "Global",
+"imagen": "",
+"fecha": "2027-01-01T23:02:04+00:00",
+"temas": [
+"Energía y materias primas"
+]
+},
+{
 "titulo": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 29 muertos",
 "enlace": "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss",
 "resumen": "El primer operativo militar contra los grupos criminales en Colombia en 2027 se dio en el departamento de La Guajira.",
@@ -21657,110 +21696,6 @@
 "fecha": "2026-12-19T01:17:08+00:00",
 "temas": [
 "Fiscal y deuda"
-]
-},
-{
-"titulo": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
-"enlace": "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
-"resumen": "Las penas determinadas por la justicia chilena son de entre 20 y 38 años de prisión para cada uno de los condenados.",
-"fuente": "BBC Mundo",
-"idioma": "es",
-"region": "Global",
-"imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a5aa/live/c070aa00-fb3a-11f1-b2e7-37090b85b16f.png",
-"fecha": "2026-12-19T00:46:18+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Empresas en Colombia podrán pagar menos renta: Congreso aprobó beneficio tributario por 16 años",
-"enlace": "https://www.portafolio.co/economia/empresas-en-colombia-podran-pagar-menos-renta-congreso-aprobo-beneficio-tributario-por-16-anos-508635",
-"resumen": "El RUGE establece incentivos para proyectos que se adhieran en 2027 y 2028.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/08/28/68b10a2b0676f.png",
-"fecha": "2026-12-19T00:45:15+00:00",
-"temas": [
-"América Latina"
-]
-},
-{
-"titulo": "Habi lleva su negocio de créditos de vivienda al mercado de capitales: ¿cómo funcionará?",
-"enlace": "https://www.portafolio.co/economia/habi-lleva-su-negocio-de-creditos-de-vivienda-al-mercado-de-capitales-como-funcionara-508634",
-"resumen": "La operación busca diversificar las fuentes de financiación y conectar a inversionistas institucionales.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/files/fp/uploads/2026/12/18/6b25ce6f912a3.r_d.640-384-0.jpeg",
-"fecha": "2026-12-19T00:29:26+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "¿Aún no compra los regalos de Navidad? Estas son las ofertas disponibles hasta el 24 de diciembre",
-"enlace": "https://www.portafolio.co/economia/aun-no-compra-los-regalos-de-navidad-estas-son-las-ofertas-disponibles-hasta-el-24-de-diciembre-508633",
-"resumen": "Las promociones estarán disponibles del 18 al 24 de diciembre o hasta agotar existencias.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/12/11/693b62e020890.png",
-"fecha": "2026-12-19T00:13:40+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "Gasto en contratistas del Estado se multiplicó por nueve desde 2012: la Ley de Rescate no los reduciría todos",
-"enlace": "https://www.portafolio.co/economia/reforma-tributaria/gasto-en-contratistas-del-estado-se-multiplico-por-nueve-desde-2012-la-ley-de-rescate-no-los-reduciria-todos-508629",
-"resumen": "El artículo que propone este recorte ya pasó las plenarias de Senado y Cámara; así se implementaría.",
-"fuente": "Portafolio",
-"idioma": "es",
-"region": "Colombia",
-"imagen": "https://imagenes.portafolio.co/files/og_thumbnail/uploads/2025/07/28/6887de9d176fc.jpeg",
-"fecha": "2026-12-18T23:49:39+00:00",
-"temas": [
-"Economía"
-]
-},
-{
-"titulo": "U.S. Adds Dozens of Companies to Trade Blacklist",
-"enlace": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-"resumen": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-"fuente": "New York Times",
-"idioma": "en",
-"region": "EE. UU.",
-"imagen": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-"fecha": "2026-12-18T23:48:00+00:00",
-"temas": [
-"Comercio"
-]
-},
-{
-"titulo": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-"enlace": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-"resumen": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-"fuente": "Financial Times",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T23:46:30+00:00",
-"temas": [
-"Mercados"
-]
-},
-{
-"titulo": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-"enlace": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-"resumen": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-"fuente": "CNBC World",
-"idioma": "en",
-"region": "Global",
-"imagen": "",
-"fecha": "2026-12-18T23:35:23+00:00",
-"temas": [
-"Economía"
 ]
 }
 ]
